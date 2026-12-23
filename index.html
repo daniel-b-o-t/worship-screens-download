@@ -5,617 +5,856 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="canonical" href="https://worship-songs-application.github.io/">
 <meta property="og:url" content="https://worship-songs-application.github.io/">
-<title>Worship Songs Application v3.1.0 — Ghid de instalare | Install guide</title>
-<meta name="description" content="Ghid pas cu pas pentru instalarea Worship Songs Application v3.1.0 pe Windows 10/11 (x64, ARM64) și macOS 13+ (Apple Silicon, Intel). Step-by-step guide to installing Worship Songs Application v3.1.0 on Windows 10/11 (x64, ARM64) and macOS 13+ (Apple Silicon, Intel).">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3a5f'/%3E%3Crect x='12' y='16' width='40' height='26' rx='3' fill='%23f6c76b'/%3E%3Crect x='28' y='44' width='8' height='6' fill='%23f6c76b'/%3E%3C/svg%3E">
-<style>
-  :root {
-    --bg: #fbf8f3;
-    --surface: #ffffff;
-    --surface-2: #f3ede3;
-    --ink: #1d2433;
-    --muted: #5b6475;
-    --brand: #1f3a5f;
-    --brand-2: #2f5585;
-    --accent: #c8892b;
-    --accent-soft: #fbeed6;
-    --line: #e4dccf;
-    --ok: #1f7a4d;
-    --ok-soft: #e3f3ea;
-    --warn: #8a5a00;
-    --warn-soft: #fff4dc;
-    --shadow: 0 10px 30px rgba(31, 58, 95, .08);
-    --radius: 18px;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #11161f;
-      --surface: #18202c;
-      --surface-2: #1f2937;
-      --ink: #eef1f6;
-      --muted: #a9b3c4;
-      --brand: #9cc0ee;
-      --brand-2: #b9d3f5;
-      --accent: #f0b95a;
-      --accent-soft: #3a2f1b;
-      --line: #2b3647;
-      --ok: #6fd3a0;
-      --ok-soft: #163326;
-      --warn: #f0c36a;
-      --warn-soft: #3a2f17;
-      --shadow: 0 10px 30px rgba(0, 0, 0, .35);
-    }
-  }
-  * { box-sizing: border-box; }
-  [hidden] { display: none !important; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--ink);
-    font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
-    font-size: 17px;
-    line-height: 1.6;
-  }
-  a { color: var(--brand-2); }
-  .wrap { width: min(1040px, 100% - 32px); margin-inline: auto; }
-  header.top {
-    position: sticky; top: 0; z-index: 10;
-    backdrop-filter: blur(10px);
-    background: color-mix(in srgb, var(--bg) 85%, transparent);
-    border-bottom: 1px solid var(--line);
-  }
-  .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; }
-  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--ink); text-decoration: none; }
-  .brand svg { width: 34px; height: 34px; flex: none; }
-  .lang {
-    display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; background: var(--surface);
-  }
-  .lang button {
-    border: 0; background: transparent; color: var(--muted); font: inherit; font-size: 15px; font-weight: 600;
-    padding: 7px 14px; cursor: pointer;
-  }
-  .lang button[aria-pressed="true"] { background: var(--brand); color: #fff; }
-  @media (prefers-color-scheme: dark) { .lang button[aria-pressed="true"] { color: #0f1722; } }
-  .hero { padding: 56px 0 36px; }
-  .hero .wrap { display: grid; grid-template-columns: 1.2fr .8fr; gap: 36px; align-items: center; }
-  .kicker {
-    display: inline-block; font-size: 14px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
-    color: var(--accent); background: var(--accent-soft); padding: 4px 12px; border-radius: 999px;
-  }
-  h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.12; margin: 16px 0 14px; letter-spacing: -.01em; }
-  .lead { font-size: 19px; color: var(--muted); margin: 0 0 26px; }
-  .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
-  .btn {
-    display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700;
-    border-radius: 12px; padding: 14px 22px; font-size: 17px; border: 2px solid transparent;
-  }
-  .btn.primary { background: var(--brand); color: #fff; box-shadow: var(--shadow); }
-  @media (prefers-color-scheme: dark) { .btn.primary { background: #3b6aa3; } }
-  .btn.primary:hover { filter: brightness(1.08); }
-  .btn.secondary { border-color: var(--line); color: var(--ink); background: var(--surface); }
-  .btn.secondary:hover { border-color: var(--brand); }
-  .btn svg { width: 20px; height: 20px; }
-  .meta { margin-top: 14px; font-size: 14px; color: var(--muted); }
-  .status {
-    margin-top: 16px; padding: 10px 14px; border-radius: 12px; font-size: 15px;
-    background: var(--warn-soft); color: var(--warn); border: 1px solid color-mix(in srgb, var(--warn) 30%, transparent);
-    display: none;
-  }
-  .status.show { display: block; }
-  .screens {
-    background: linear-gradient(160deg, #1f3a5f, #2f5585);
-    border-radius: 22px; padding: 22px; box-shadow: var(--shadow); color: #fff;
-  }
-  .screens .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  .screen {
-    background: #0d1522; border: 2px solid #3d5a82; border-radius: 10px; aspect-ratio: 16 / 10;
-    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
-    font-size: 13px; text-align: center; padding: 8px;
-  }
-  .screen.op { grid-column: 1 / -1; aspect-ratio: 16 / 6; background: #16243a; }
-  .screen b { color: #f6c76b; font-size: 14px; }
-  .screen span { color: #c9d6ea; }
-  .nav-steps { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 28px; }
-  .nav-steps a {
-    text-decoration: none; font-size: 14px; font-weight: 600; color: var(--ink);
-    background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px;
-  }
-  .nav-steps a:hover { border-color: var(--accent); }
-  main { padding-bottom: 40px; }
-  .card {
-    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
-    padding: 28px; margin-bottom: 20px; box-shadow: var(--shadow); scroll-margin-top: 80px;
-  }
-  .card h2 { display: flex; align-items: center; gap: 14px; margin: 0 0 14px; font-size: 24px; line-height: 1.25; }
-  .num {
-    flex: none; width: 42px; height: 42px; border-radius: 12px; display: inline-flex; align-items: center; justify-content: center;
-    background: var(--accent-soft); color: var(--accent); font-weight: 800; font-size: 20px;
-  }
-  .card p { margin: 0 0 12px; }
-  .card ul, .card ol { margin: 0 0 12px; padding-left: 24px; }
-  .card li { margin: 6px 0; }
-  .fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin: 8px 0 14px; padding: 0; list-style: none; }
-  .fields li { margin: 0; background: var(--surface-2); border-radius: 10px; padding: 10px 14px; font-weight: 600; }
-  .fields li::before { content: "✓"; color: var(--ok); margin-right: 8px; font-weight: 800; }
-  .callout { border-left: 4px solid var(--accent); background: var(--accent-soft); padding: 12px 16px; border-radius: 0 12px 12px 0; margin: 12px 0; }
-  .callout.ok { border-color: var(--ok); background: var(--ok-soft); }
-  .dialog {
-    border: 1px solid var(--line); border-radius: 12px; overflow: hidden; max-width: 520px; margin: 14px 0; background: var(--surface);
-  }
-  .dialog .bar { background: #0b5cad; color: #fff; padding: 8px 14px; font-weight: 600; font-size: 14px; }
-  .dialog .body { padding: 14px 16px; }
-  .dialog .body strong { display: block; font-size: 18px; margin-bottom: 4px; }
-  .dialog .body .link { color: var(--brand-2); text-decoration: underline; font-weight: 600; }
-  .dialog .foot { display: flex; gap: 8px; padding: 0 16px 14px; }
-  .fake-btn { border: 1px solid var(--line); border-radius: 6px; padding: 4px 14px; font-size: 14px; background: var(--surface-2); font-weight: 600; }
-  .fake-btn.run { outline: 2px solid var(--accent); }
-  footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--muted); font-size: 15px; }
-  @media (max-width: 820px) {
-    .hero .wrap { grid-template-columns: 1fr; }
-    .screens { max-width: 460px; }
-    .card { padding: 22px 18px; }
-    body { font-size: 16px; }
-  }
-  .top .wrap { flex-wrap: wrap; }
-  .top-right { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
-  .top-link { font-weight: 600; font-size: 15px; text-decoration: none; color: var(--ink); padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); }
-  .top-link:hover { border-color: var(--accent); }
-  .features-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; background: linear-gradient(160deg, #1f3a5f, #2f5585); color: #fff; border-radius: var(--radius); padding: 24px 28px; margin-bottom: 20px; box-shadow: var(--shadow); }
-  .features-cta h2 { margin: 0 0 6px; font-size: 22px; }
-  .features-cta p { margin: 0; color: #dbe5f3; }
-  .features-cta .btn { background: #f6c76b; color: #1d2433; }
-  @media (max-width: 560px) { .brand span { font-size: 15px; } .top-link { font-size: 14px; padding: 5px 10px; } }
-  figure.shot { margin: 18px 0 4px; }
-  figure.shot img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); box-shadow: var(--shadow); background: var(--surface-2); cursor: zoom-in; }
-  figure.shot figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); text-align: center; }
-  .shot-grid { display: grid; gap: 16px; margin-top: 18px; }
-  .shot-grid.two { grid-template-columns: 1fr 1fr; }
-  .shot-grid figure.shot { margin: 0; }
-  .hero-shot { margin-top: 28px; }
-  .btn.features-btn { background: #f6c76b; color: #1d2433; border: 2px solid #e0a93f; font-weight: 700; }
-  .btn.features-btn:hover { background: #f2bb52; }
-  @media (max-width: 760px) { .shot-grid.two { grid-template-columns: 1fr; } }
-  .table-wrap { overflow-x: auto; }
-  table.os { width: 100%; border-collapse: collapse; margin: 4px 0 12px; }
-  table.os th, table.os td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
-  table.os th { font-size: 14px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
-  table.os td:first-child { white-space: nowrap; }
-  .os-yes { color: var(--ok); font-weight: 600; }
-  .os-no { color: #b3261e; font-weight: 600; }
-  @media (prefers-color-scheme: dark) { .os-no { color: #ff8a80; } }
-</style>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Worship Songs Application v3.1.0">
+<meta property="og:image" content="https://worship-songs-application.github.io/images/public-bilingual.png">
+<title>Worship Songs Application v3.1.0 — Proiecție sincronizată pentru biserică | Synced church projection</title>
+<meta name="description" content="Worship Songs Application v3.1.0: proiecție sincronizată pentru cântări și predică, pe trei ecrane (Operator, Ecran Conducător de Cântare, Proiecția pentru biserică), cu 151 de cântări Crede Numai și funcționare offline. Ghid de instalare și ghid de funcții. Synced worship and sermon projection for churches, with install and functions guides.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1626'/%3E%3Crect x='12' y='16' width='40' height='26' rx='3' fill='%23f2c14e'/%3E%3Crect x='28' y='44' width='8' height='6' fill='%23f2c14e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
+<a class="skip" href="#main"><span data-lang="ro">Sari la conținut</span><span data-lang="en">Skip to content</span></a>
+
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#top">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1f3a5f"/><rect x="12" y="16" width="40" height="26" rx="3" fill="#f6c76b"/><rect x="28" y="44" width="8" height="6" fill="#f6c76b"/></svg>
-      <span>Worship Songs Application</span>
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#f2c14e"/><rect x="12" y="16" width="40" height="26" rx="3" fill="#0e1626"/><rect x="28" y="44" width="8" height="6" fill="#f2c14e"/><rect x="20" y="44" width="24" height="3" fill="#f2c14e"/></svg>
+      <span class="name">Worship Songs Application</span><small>v3.1.0</small>
     </a>
-    <div class="top-right">
-      <a class="top-link" data-keeplang href="features.html"><span data-lang="ro" lang="ro">Ghid de funcții</span><span data-lang="en" lang="en" hidden>Features guide</span></a>
-      <div class="lang" role="group" aria-label="Limbă / Language">
-        <button type="button" data-set-lang="ro" aria-pressed="true">Română</button>
-        <button type="button" data-set-lang="en" aria-pressed="false">English</button>
-      </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span data-lang="ro">Meniu</span><span data-lang="en">Menu</span></button>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#why"><span data-lang="ro">De ce funcționează</span><span data-lang="en">Why it works</span></a>
+      <a href="#how"><span data-lang="ro">Cum se folosește</span><span data-lang="en">How to use</span></a>
+      <a href="#install-guide"><span data-lang="ro">Ghid de instalare</span><span data-lang="en">Install guide</span></a>
+      <a href="#functions-guide"><span data-lang="ro">Ghid funcții</span><span data-lang="en">Functions guide</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Limbă / Language">
+      <button type="button" data-set-lang="ro" aria-pressed="true" lang="ro">RO</button>
+      <button type="button" data-set-lang="en" aria-pressed="false" lang="en">EN</button>
     </div>
+    <a class="btn btn-gold btn-sm cta-top" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe"><span data-lang="ro">Descarcă</span><span data-lang="en">Download</span></a>
   </div>
 </header>
 
-<div id="top"></div>
-
-<!-- ===================== ROMÂNĂ ===================== -->
+<main id="main">
+<!-- ======================= ROMÂNĂ ======================= -->
 <div data-lang="ro" lang="ro">
-  <section class="hero">
+
+  <section class="hero" aria-labelledby="ro-h1">
     <div class="wrap">
       <div>
-        <span class="kicker">Versiunea 3.1.0 · Windows și macOS</span>
-        <h1>Instalează Worship Songs Application în câțiva pași simpli</h1>
-        <p class="lead">Ghidul pas cu pas pentru descărcarea, instalarea și prima pornire a programului de proiecție a cântărilor pentru biserică.</p>
-        <div class="actions">
-          <a class="btn primary" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe" data-dl="setup">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-            Descarcă pentru Windows (.exe)
+        <h1 id="ro-h1">Duminici mai liniștite, cu proiecția <em>sincronizată</em> pentru cântări și predică.</h1>
+        <p class="sub">Worship Songs Application este făcută pentru bisericile locale. Ține <strong>Operatorul</strong>, <strong>Ecranul Conducător de Cântare</strong> și <strong>Proiecția pentru biserică</strong> perfect sincronizate: versurile Crede Numai, negativele masterizate și slide-urile PowerPoint ale predicii. Nu mai jonglezi cu patru programe și nu mai ai emoții duminică dimineața. Instalezi aplicația în câteva minute, iar în timpul serviciului funcționează și fără internet.</p>
+        <div class="ctas">
+          <a class="btn btn-gold" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm8.5-1.25L21 3v8.5h-9.5V4.25ZM3 12.5h7.5v7.1L3 18.5v-6Zm8.5 0H21V21l-9.5-1.25V12.5Z"/></svg>
+            <span class="bt">Descarcă pentru Windows <small>Smart Installer · .exe · v3.1.0</small></span>
           </a>
-          <a class="btn secondary" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip" data-dl="mac">Descarcă pentru macOS (.zip)</a>
-          <a class="btn features-btn" data-keeplang href="features.html">✨ Ghid de funcții</a>
+          <a class="btn btn-ghost" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7 2-1.1 2.8-2.2c.9-1.3 1.2-2.5 1.3-2.6-.1 0-2.5-1-2.5-3.9ZM14.2 5.8c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3Z"/></svg>
+            <span class="bt">Descarcă pentru macOS <small>Smart Installer · .zip · v3.1.0</small></span>
+          </a>
         </div>
-        <p class="meta">Program de instalare pentru Windows · <span data-size="setup"></span></p>
-        <div class="status" data-status role="status">Versiunea 3.1.0 este publicată.</div>
-        
+        <p class="fine">Descărcare gratuită, fără cont. Smart Installer-ul recunoaște singur procesorul calculatorului tău.</p>
       </div>
-      <div class="screens" aria-hidden="true">
-        <div class="grid">
-          <div class="screen op"><b>Operator</b><span>Lista de cântări și controlul proiecției</span></div>
-          <div class="screen"><b>Congregație</b><span>Versurile pentru biserică</span></div>
-          <div class="screen"><b>Conducător</b><span>Versurile pentru conducătorul de cântare</span></div>
+      <div class="booth" aria-label="Cele trei ecrane sincronizate">
+        <figure class="scr scr-public"><img src="images/public-bilingual.png" width="1920" height="1280" alt="Proiecția pentru biserică: versuri mari, în română și engleză"><figcaption>Proiecția pentru biserică</figcaption></figure>
+        <figure class="scr scr-leader"><img src="images/leader-playing.png" width="1920" height="1280" alt="Ecran Conducător de Cântare: cuvintele cântate se colorează în auriu"><figcaption>Ecran Conducător de Cântare</figcaption></figure>
+        <figure class="scr scr-operator"><img src="images/operator-overview.png" width="2880" height="1800" alt="Ecranul Operator: lista de cântări, serviciul de cântări și redarea curentă"><figcaption>Operator</figcaption></figure>
+      </div>
+    </div>
+    <div class="proof">
+      <div class="wrap">
+        <ul>
+          <li><strong>151</strong> de cântări gata de proiectat (Biblioteca 2026.12.23-26), cu audio Original și Negativ masterizat Pure v2</li>
+          <li><strong>3</strong> ecrane sincronizate: Operator, Conducător de cântare și biserică</li>
+          <li><strong>100% offline</strong> în timpul serviciului, până la 30 de zile după autentificare</li>
+          <li><strong>Gratuit</strong> pentru biserici; contul gratuit este activ imediat</li>
+          <li><strong>Windows 10/11</strong> și <strong>macOS 13+</strong>, pe x64 și ARM64</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" aria-labelledby="ro-why-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="ro-why-h">De ce aleg bisericile Worship Songs Application</h2>
+        <p class="lead">Duminica dimineața nu ar trebui să înceapă cu căutări prin foldere. Iată ce se schimbă când toată proiecția stă într-un singur program.</p>
+      </div>
+      <div class="versus">
+        <div class="before">
+          <h3>Duminica dimineața, înainte</h3>
+          <ul>
+            <li>Cauți versurile prin fișiere, stick-uri și prezentări vechi.</li>
+            <li>Slide-ul de pe proiector rămâne în urma cântării sau se schimbă prea târziu.</li>
+            <li>Text mic și înghesuit, cu prea multe rânduri pe un singur slide.</li>
+            <li>Clipuri cu introduceri vorbite, rugăciuni sau începuturi din altă cântare.</li>
+            <li>Sari între PowerPoint și playerul audio pentru predică și cântări.</li>
+            <li>Internetul pică exact când începe serviciul.</li>
+          </ul>
+        </div>
+        <div class="after">
+          <h3>Cu Worship Songs Application</h3>
+          <ul>
+            <li><strong>O singură bibliotecă</strong> cu 151 de cântări Crede Numai, cu căutare după titlu, număr sau conducător.</li>
+            <li><strong>Versuri sincronizate</strong> cu audio; slide-ul următor apare cu aproximativ 1 secundă înainte.</li>
+            <li><strong>Slide-uri mari și clare</strong>, cu cel mult 6 rânduri, o strofă sau un refren pe slide.</li>
+            <li><strong>Audio curat</strong>, fără vorbire, cu început și final curate, masterizat Pure v2.</li>
+            <li><strong>Predica în aceeași aplicație</strong>: încarci fișierul .pptx și treci prin slide-uri cu butoane mari.</li>
+            <li><strong>Funcționează offline</strong> în timpul serviciului, până la 30 de zile după autentificare.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="roles-title">Făcută pentru fiecare rol din biserică</h3>
+      <div class="roles">
+        <div class="role"><h3>Operator media</h3><p>Toate comenzile sunt într-o singură fereastră: lista de cântări, serviciul, redarea, rândurile și ecranul gol. Vezi dinainte rândul următor și elementul următor din serviciu.</p></div>
+        <div class="role"><h3>Conducător de cântare</h3><p>Pe Ecranul Conducător de Cântare, cuvintele deja cântate rămân aurii, iar cuvântul curent se umple treptat. Trei puncte numără intrarea înainte de primul rând și după pauzele instrumentale.</p></div>
+        <div class="role"><h3>Pastor / predicator</h3><p>Încarci slide-urile predicii (.pptx) direct la momentul Predică din serviciu. Le proiectezi din aplicație cu două butoane mari, <strong>← ÎNAPOI</strong> și <strong>URMĂTORUL →</strong>.</p></div>
+        <div class="role"><h3>Biserică</h3><p>Versuri Crede Numai mari, cu 4–6 rânduri pe slide, care se schimbă cu 1 secundă înainte. Traducerea în engleză apare rând cu rând, sub textul românesc.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="ro-how-h" style="background: var(--card); border-block: 1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="ro-how-h">La ce folosește și cum se folosește</h2>
+        <p class="lead">Aplicația pregătește și proiectează tot serviciul: cântările, momentele dintre ele și predica. De la instalare până la proiecție sunt trei pași.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>Instalezi cu un clic</h3>
+          <p>Descarci Smart Installer-ul pentru Windows sau macOS. Acesta recunoaște singur procesorul (x64 sau ARM64, Apple Silicon sau Intel) și instalează versiunea v3.1.0 potrivită.</p>
+        </li>
+        <li>
+          <h3>Pregătești serviciul</h3>
+          <p>La crearea contului alegi biserica. Apoi construiești serviciul cu cântările Crede Numai și încarci slide-urile .pptx ale predicii. Toți colegii din biserica ta văd același serviciu.</p>
+          <figure class="shot"><img src="images/signup-church-picker-v310.png" width="1184" height="821" loading="lazy" alt="Crearea contului cu alegerea bisericii"><figcaption>La <strong>Creează cont</strong> alegi biserica din listă.</figcaption></figure>
+          <figure class="shot"><img src="images/service-order.png" width="2880" height="1744" loading="lazy" alt="Serviciul de cântări cu melodii și momente Predică și Anunțuri"><figcaption><strong>Serviciul de cântări:</strong> melodii și momente precum Predică sau Anunțuri.</figcaption></figure>
+        </li>
+        <li>
+          <h3>Proiectezi cu încredere</h3>
+          <p>Deschizi cele trei ecrane sincronizate: Operator, Ecran Conducător de Cântare și Proiecția pentru biserică. Apeși Play, schimbi oricând între Original și Negativ și treci prin slide-urile predicii cu butoanele mari <strong>URMĂTORUL</strong> și <strong>ÎNAPOI</strong>.</p>
+          <div class="trio">
+            <img src="images/operator-playing.png" width="2880" height="1744" loading="lazy" alt="Operator în timpul redării">
+            <img src="images/leader-countdown.png" width="1920" height="1280" loading="lazy" alt="Ecran Conducător de Cântare cu numărătoarea de intrare">
+            <img src="images/public-bilingual.png" width="1920" height="1280" loading="lazy" alt="Proiecția pentru biserică, în română și engleză">
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="screens" aria-labelledby="ro-screens-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="ro-screens-h">Trei ecrane, o singură redare</h2>
+        <p class="lead">Operatorul controlează totul de pe laptop. Conducătorul de cântare și biserica văd exact același moment al cântării.</p>
+      </div>
+      <div class="gallery">
+        <figure class="shot"><img src="images/operator-overview.png" width="2880" height="1800" loading="lazy" alt="Ecranul Operator"><figcaption><strong>Operator.</strong> Lista de cântări, serviciul de cântări și redarea curentă, cu Original / Negativ și proiecția în română sau română + engleză.</figcaption></figure>
+        <div class="col">
+          <figure class="shot"><img src="images/leader-playing.png" width="1920" height="1280" loading="lazy" alt="Ecran Conducător de Cântare"><figcaption><strong>Ecran Conducător de Cântare.</strong> Cuvintele cântate devin aurii, iar strofa următoare este afișată dedesubt.</figcaption></figure>
+          <figure class="shot"><img src="images/public-bilingual.png" width="1920" height="1280" loading="lazy" alt="Proiecția pentru biserică"><figcaption><strong>Proiecția pentru biserică.</strong> Doar versurile, cu litere mari, în română și engleză.</figcaption></figure>
         </div>
       </div>
     </div>
   </section>
 
-  <div class="wrap hero-shot"><figure class="shot"><a href="images/operator-overview.png" target="_blank" rel="noopener"><img src="images/operator-overview.png" width="2880" height="1800" loading="eager" decoding="async" alt="Worship Songs Application v3.1.0: ecranul Operator"></a><figcaption>Worship Songs Application v3.1.0 — ecranul Operator</figcaption></figure></div>
+  <section id="faq" aria-labelledby="ro-faq-h" style="background: var(--card); border-top: 1px solid var(--line);">
+    <div class="wrap faq">
+      <div>
+        <h2 id="ro-faq-h">Întrebări frecvente</h2>
+        <p class="lead">Răspunsuri la întrebările pe care și le pun bisericile înainte de instalare.</p>
+      </div>
+      <div>
+        <details open><summary>Funcționează fără internet?</summary><p>Da. Prima autentificare și sincronizarea bibliotecii au nevoie de internet. După aceea, aplicația funcționează fără internet până la 30 de zile, deci serviciul nu depinde de conexiune.</p></details>
+        <details><summary>Trebuie să aflu dacă PC-ul sau Mac-ul meu este x64 ori ARM64?</summary><p>Nu. Smart Installer-ul recunoaște singur procesorul: x64 sau ARM64 pe Windows, Apple Silicon sau Intel pe macOS. Descarcă versiunea v3.1.0 potrivită, îi verifică suma SHA-256 și o instalează.</p></details>
+        <details><summary>Ce facem dacă nu avem formație live?</summary><p>Fiecare cântare are varianta Originală, cu vocea conducătorului, și varianta Negativ, doar instrumentală. Le poți schimba oricând, iar volumul negativului se poate regla din Setări.</p></details>
+        <details><summary>Pot folosi mai mulți operatori din biserică același serviciu?</summary><p>Da. La crearea contului alegi biserica din listă sau adaugi una nouă, iar membrii aceleiași biserici împărtășesc automat serviciile de cântări.</p></details>
+        <details><summary>Este sigură și verificată?</summary><p>Smart Installer-ul verifică suma SHA-256 a versiunii descărcate înainte de instalare. Biblioteca inclusă este verificată automat înainte de fiecare publicare. Dacă Windows afișează avertismentul SmartScreen, urmează pașii din <a href="#install-guide">ghidul de instalare</a>.</p></details>
+      </div>
+    </div>
+  </section>
 
-  <main class="wrap">
-    <nav class="nav-steps" aria-label="Pași">
-      <a href="#ro-req">Sisteme de operare suportate</a>
-      <a href="#ro-smart">Descărcare inteligentă</a>
-      <a href="#ro-s1">1 · Descărcare</a>
-      <a href="#ro-s2">2 · Instalare</a>
-      <a href="#ro-s3">3 · Cont nou</a>
-      <a href="#ro-s4">4 · Prima pornire</a>
-      <a href="#ro-s5">5 · Actualizări</a>
-    </nav>
+  <section aria-label="Descarcă v3.1.0" style="padding-top: 0; background: var(--card);">
+    <div class="wrap">
+      <div class="banner">
+        <div>
+          <h2>Vrei duminici mai liniștite și mai bine organizate?</h2>
+          <p>Descarcă acum Worship Songs Application v3.1.0. Este gratuită pentru biserici și gata de folosit în câteva minute.</p>
+        </div>
+        <div class="ctas">
+          <a class="btn btn-gold" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe"><span class="bt">Descarcă pentru Windows <small>Smart Installer · .exe</small></span></a>
+          <a class="btn btn-ghost" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip"><span class="bt">Descarcă pentru macOS <small>Smart Installer · .zip</small></span></a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <section class="card" id="ro-new-310">
-      <h2>Ce este nou în versiunea 3.1.0</h2>
-      <ul>
-        <li><strong>Smart Installer pentru Windows și macOS:</strong> <strong>WorshipScreens-Smart-Installer.exe</strong> recunoaște procesorul calculatorului (Windows x64 sau ARM64) și descarcă versiunea potrivită, verificând suma SHA-256. Pentru Mac există <strong>WorshipScreens-Mac-Installer.zip</strong>, care alege versiunea pentru Apple Silicon (arm64) sau Intel (x64).</li>
-        <li><strong>Descărcare inteligentă:</strong> fiecare Smart Installer alege singur versiunea potrivită pentru procesorul calculatorului, așa că nu mai trebuie să alegi între x64 și ARM64.</li>
-        <li><strong>Alegerea bisericii la crearea contului:</strong> la <strong>Creează cont</strong> alegi biserica din listă (<strong>Alege biserica…</strong>) sau adaugi una nouă. Membrii aceleiași biserici <strong>împărtășesc automat serviciile de cântări</strong>.</li>
-        <li><strong>Slide-uri PPTX pentru Predică:</strong> la un moment <strong>Predică</strong> din serviciu apeși <strong>Încarcă PPTX</strong>. Slide-urile apar în aplicație și pe ecranul bisericii, iar două butoane mari, <strong>← ÎNAPOI</strong> și <strong>URMĂTORUL →</strong>, trec de la un slide la altul (merg și tastele ← →, PageUp, PageDown și Space). Contorul arată <strong>Slide X din Y</strong>.</li>
-        <li><strong>Fără bara de meniu Windows:</strong> meniurile <strong>Fișier</strong> și <strong>Vizualizare</strong> au fost scoase, iar toate comenzile lor se găsesc acum în <strong>Meniu</strong>, în partea de sus a ferestrei Operator.</li>
-        <li><strong>Meniu</strong> conține: <strong>Verifică actualizări aplicație</strong>, <strong>Verifică actualizări bibliotecă</strong>, <strong>Folder video melodii</strong>, <strong>Rescanează</strong>, <strong>Setări</strong>, <strong>Bibliotecă</strong>, <strong>Pornește/Oprește proiecția bisericii</strong>, <strong>Pornește/Oprește ecranul conducătorului</strong>, <strong>Resetează aranjamentul</strong> și <strong>Ieșire</strong>. Butonul <strong>Setări</strong> se află doar aici.</li>
-        <li><strong>Scurtături păstrate:</strong> <strong>Ctrl+R</strong> sau <strong>F5</strong> reîncarcă fereastra, <strong>Ctrl++</strong>, <strong>Ctrl+-</strong> și <strong>Ctrl+0</strong> măresc, micșorează sau readuc mărimea normală, <strong>F11</strong> comută ecranul complet pe ferestrele de proiecție, iar <strong>Alt+F4</strong> închide aplicația.</li>
-        <li><strong>Serviciu de cântări salvat online:</strong> serviciile se salvează automat în contul tău și rămân disponibile și fără internet (apare <strong>Salvat online</strong> sau <strong>Offline — salvat local</strong>).</li>
-        <li><strong>Actualizare reparată:</strong> verificarea găsește versiunile noi, arată o bară de progres la descărcare și afișează un mesaj clar dacă verificarea nu reușește.</li>
-        <li><strong>Biblioteca inclusă:</strong> 151 de melodii (Bibliotecă 2026.12.23-26).</li>
-      </ul>
-      <figure class="shot"><a href="images/signup-church-picker-v310.png" target="_blank" rel="noopener"><img src="images/signup-church-picker-v310.png" loading="lazy" decoding="async" alt="Worship Songs Application v3.1.0: Creează cont cu alegerea bisericii"></a><figcaption>Creează cont cu alegerea bisericii (v3.1.0).</figcaption></figure>
-      <figure class="shot"><a href="images/menu-v310.png" target="_blank" rel="noopener"><img src="images/menu-v310.png" width="2880" height="1800" loading="lazy" decoding="async" alt="Worship Songs Application v3.1.0 cu Meniu deschis: toate comenzile din fostele meniuri Fișier și Vizualizare"></a><figcaption>Meniu deschis în v3.1.0, fără bara de meniu Fișier / Vizualizare.</figcaption></figure>
-      <p><strong>Descărcări v3.1.0:</strong></p>
-      <ul>
-        <li>Windows (x64 și ARM64): <a href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe">WorshipScreens-Smart-Installer.exe</a> — Smart Installer-ul recunoaște procesorul și descarcă versiunea potrivită.</li>
-        <li>macOS (Apple Silicon și Intel): <a href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip">WorshipScreens-Mac-Installer.zip</a> — Smart Installer-ul pentru Mac alege versiunea pentru Apple Silicon sau pentru Intel.</li>
-      </ul>
-    </section>
+  <!-- ---------------- INSTALL GUIDE RO ---------------- -->
+  <section class="guide" id="install-guide" aria-labelledby="ro-install-h">
+    <div class="wrap">
+      <span class="guide-label">Ghid de instalare</span>
+      <h2 id="ro-install-h">Instalează Worship Songs Application v3.1.0</h2>
+      <p class="lead">Ghid pas cu pas pentru Windows și macOS: descărcare, instalare, cont nou, prima pornire și actualizări.</p>
 
+      <div class="smart" id="smart">
+        <div>
+          <h3>Descărcare inteligentă (Smart Installer)</h3>
+          <p>Ai nevoie de un singur fișier mic, potrivit pentru sistemul tău. Smart Installer-ul recunoaște automat procesorul calculatorului: <strong>x64</strong> sau <strong>ARM64</strong> pe Windows, <strong>Apple Silicon</strong> sau <strong>Intel</strong> pe macOS. Apoi descarcă exact versiunea v3.1.0 potrivită, îi verifică integritatea (suma SHA-256) și o instalează sau o deschide. Astfel nu trebuie să ghicești ce arhitectură să alegi.</p>
+          <div class="ctas" style="margin-top: 8px;">
+            <a class="btn btn-gold btn-sm" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe">Descarcă pentru Windows (.exe)</a>
+            <a class="btn btn-ghost btn-sm" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip">Descarcă pentru macOS (.zip)</a>
+          </div>
+        </div>
+        <div class="files">
+          <div class="file"><strong>Windows</strong><br><code>WorshipScreens-Smart-Installer.exe</code><br>aproximativ 45 KB · x64 și ARM64</div>
+          <div class="file"><strong>macOS</strong><br><code>WorshipScreens-Mac-Installer.zip</code><br>aproximativ 6 KB · Apple Silicon și Intel</div>
+        </div>
+      </div>
 
-    <section class="card" id="ro-req">
-      <h2><span class="num">✓</span>Cerințe de sistem — Sisteme de operare suportate</h2>
+      <h3 id="os">Sisteme de operare suportate</h3>
       <p>Worship Songs Application v3.1.0 funcționează pe <strong>Windows 10 și Windows 11 pe 64 de biți</strong> (procesoare <strong>x64</strong> și <strong>ARM64</strong>) și pe <strong>macOS 13 Ventura sau mai nou</strong> (Mac-uri cu <strong>Apple Silicon ARM64</strong> și Mac-uri <strong>Intel x64</strong>).</p>
-      <div class="table-wrap"><table class="os">
-        <thead><tr><th>Sistem de operare</th><th>Versiuni suportate</th><th>Procesor (arhitectură)</th><th>Fișiere pentru descărcare</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Windows 10</strong></td><td class="os-yes">✓ Suportat (64 de biți)</td><td><strong>x64</strong> (Intel / AMD) și <strong>ARM64</strong> (Windows pe ARM)</td><td>Smart Installer pentru Windows (alege singur x64 sau ARM64)</td></tr>
-          <tr><td><strong>Windows 11</strong></td><td class="os-yes">✓ Suportat (64 de biți)</td><td><strong>x64</strong> (Intel / AMD) și <strong>ARM64</strong> (Windows pe ARM)</td><td>Smart Installer pentru Windows (alege singur x64 sau ARM64)</td></tr>
-          <tr><td><strong>macOS 13 Ventura</strong></td><td class="os-yes">✓ Suportat</td><td><strong>Apple Silicon ARM64</strong> (M1, M2, M3, M4) și <strong>Intel x64</strong></td><td>Smart Installer pentru macOS (alege singur Apple Silicon sau Intel)</td></tr>
-          <tr><td><strong>macOS 14 Sonoma</strong></td><td class="os-yes">✓ Suportat</td><td><strong>Apple Silicon ARM64</strong> (M1, M2, M3, M4) și <strong>Intel x64</strong></td><td>Smart Installer pentru macOS (alege singur Apple Silicon sau Intel)</td></tr>
-          <tr><td><strong>macOS 15 Sequoia</strong></td><td class="os-yes">✓ Suportat</td><td><strong>Apple Silicon ARM64</strong> (M1, M2, M3, M4) și <strong>Intel x64</strong></td><td>Smart Installer pentru macOS (alege singur Apple Silicon sau Intel)</td></tr>
-          <tr><td><strong>macOS 26 Tahoe</strong> și versiunile macOS mai noi</td><td class="os-yes">✓ Suportat</td><td><strong>Apple Silicon ARM64</strong> și <strong>Intel x64</strong></td><td>Smart Installer pentru macOS (alege singur Apple Silicon sau Intel)</td></tr>
-          <tr><td>Windows 7, Windows 8, Windows 8.1</td><td class="os-no">✗ Nesuportat</td><td>—</td><td>—</td></tr>
-          <tr><td>Windows pe 32 de biți (x86)</td><td class="os-no">✗ Nesuportat</td><td>—</td><td>—</td></tr>
-          <tr><td>macOS 12 Monterey și versiunile macOS mai vechi</td><td class="os-no">✗ Nesuportat</td><td>—</td><td>—</td></tr>
-          <tr><td>Linux, Android, iOS / iPadOS</td><td class="os-no">✗ Nesuportat</td><td>—</td><td>—</td></tr>
-        </tbody>
-      </table></div>
-      <div class="callout">Lista de mai sus se aplică versiunii 3.1.0. macOS 12 Monterey, Windows 7, Windows 8, Windows 8.1 și Windows pe 32 de biți nu pot rula această versiune.</div>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Sistem de operare</th><th>Versiuni suportate</th><th>Procesor (arhitectură)</th><th>Fișiere pentru descărcare</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Windows 10</strong></td><td class="os-yes">✓ Suportat (64 de biți)</td><td><strong>x64</strong> (Intel / AMD) și <strong>ARM64</strong> (Windows pe ARM)</td><td>Smart Installer pentru Windows (alege singur x64 sau ARM64)</td></tr>
+            <tr><td><strong>Windows 11</strong></td><td class="os-yes">✓ Suportat (64 de biți)</td><td><strong>x64</strong> (Intel / AMD) și <strong>ARM64</strong> (Windows pe ARM)</td><td>Smart Installer pentru Windows (alege singur x64 sau ARM64)</td></tr>
+            <tr><td><strong>macOS 13 Ventura</strong></td><td class="os-yes">✓ Suportat</td><td><strong>Apple Silicon ARM64</strong> (M1, M2, M3, M4) și <strong>Intel x64</strong></td><td>Smart Installer pentru macOS (alege singur Apple Silicon sau Intel)</td></tr>
+            <tr><td><strong>macOS 14 Sonoma</strong></td><td class="os-yes">✓ Suportat</td><td><strong>Apple Silicon ARM64</strong> (M1, M2, M3, M4) și <strong>Intel x64</strong></td><td>Smart Installer pentru macOS (alege singur Apple Silicon sau Intel)</td></tr>
+            <tr><td><strong>macOS 15 Sequoia</strong></td><td class="os-yes">✓ Suportat</td><td><strong>Apple Silicon ARM64</strong> (M1, M2, M3, M4) și <strong>Intel x64</strong></td><td>Smart Installer pentru macOS (alege singur Apple Silicon sau Intel)</td></tr>
+            <tr><td><strong>macOS 26 Tahoe</strong> și versiunile macOS mai noi</td><td class="os-yes">✓ Suportat</td><td><strong>Apple Silicon ARM64</strong> și <strong>Intel x64</strong></td><td>Smart Installer pentru macOS (alege singur Apple Silicon sau Intel)</td></tr>
+            <tr><td>Windows 7, Windows 8, Windows 8.1</td><td class="os-no">✗ Nesuportat</td><td>—</td><td>—</td></tr>
+            <tr><td>Windows pe 32 de biți (x86)</td><td class="os-no">✗ Nesuportat</td><td>—</td><td>—</td></tr>
+            <tr><td>macOS 12 Monterey și versiunile macOS mai vechi</td><td class="os-no">✗ Nesuportat</td><td>—</td><td>—</td></tr>
+            <tr><td>Linux, Android, iOS / iPadOS</td><td class="os-no">✗ Nesuportat</td><td>—</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note">Lista de mai sus este valabilă pentru versiunea 3.1.0. macOS 12 Monterey, Windows 7, Windows 8, Windows 8.1 și Windows pe 32 de biți nu pot rula această versiune.</div>
       <ul>
-        <li><strong>Windows 10 sau Windows 11</strong> (64 de biți, x64 sau ARM64) ori <strong>macOS 13 Ventura sau mai nou</strong> (Apple Silicon ARM64 sau Intel x64). Vezi tabelul de mai sus pentru toate versiunile suportate.</li>
         <li><strong>Conexiune la internet</strong> pentru prima autentificare și pentru sincronizarea bibliotecii de cântări. După autentificare, aplicația funcționează și fără internet până la <strong>30 de zile</strong>.</li>
-        <li><strong>Opțional:</strong> 2–3 ecrane sau proiectoare pentru proiecție (Operator, Congregație și Conducător).</li>
+        <li><strong>Opțional:</strong> 2–3 ecrane sau proiectoare pentru proiecție (Operator, biserică și conducător de cântare).</li>
       </ul>
-    </section>
 
-    <section class="card" id="ro-smart">
-      <h2><span class="num">⚡</span>Descărcare inteligentă (Smart Installer)</h2>
-      <p>Ca să instalezi Worship Songs Application v3.1.0, ai nevoie de un singur fișier mic, potrivit pentru sistemul tău:</p>
-      <ul>
-        <li><strong>Windows:</strong> <a href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe">WorshipScreens-Smart-Installer.exe</a> (aproximativ 45 KB)</li>
-        <li><strong>macOS:</strong> <a href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip">WorshipScreens-Mac-Installer.zip</a> (aproximativ 6 KB)</li>
-      </ul>
-      <p>Smart Installer-ul recunoaște automat procesorul calculatorului: <strong>x64</strong> sau <strong>ARM64</strong> pe Windows, <strong>Apple Silicon</strong> sau <strong>Intel</strong> pe macOS. Apoi descarcă exact versiunea v3.1.0 potrivită, îi verifică integritatea (suma SHA-256) și o instalează sau o deschide. Astfel nu trebuie să ghicești ce arhitectură să alegi.</p>
-      <div class="actions">
-        <a class="btn primary" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Descarcă pentru Windows (.exe)</a>
-        <a class="btn secondary" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip">Descarcă pentru macOS (.zip)</a>
-      </div>
-    </section>
-
-    <section class="card" id="ro-s1">
-      <h2><span class="num">1</span>Pasul 1 — Descărcare</h2>
-      <p>Apasă butonul de mai jos pentru a descărca programul de instalare <strong>WorshipScreens-Smart-Installer.exe</strong>.</p>
-      <div class="actions">
-        <a class="btn primary" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe" data-dl="setup">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-          Descarcă programul de instalare
-        </a>
-      </div>
-      <div data-portable-note><p style="margin-top:14px">Ai un Mac? Descarcă <a href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip">Smart Installer-ul pentru macOS (WorshipScreens-Mac-Installer.zip)</a>.</p></div>
-      <div class="callout ok">Descărcarea este publică și gratuită. Contul este necesar doar pentru folosirea aplicației.</div>
-    </section>
-
-    <section class="card" id="ro-s2">
-      <h2><span class="num">2</span>Pasul 2 — Instalare și Windows SmartScreen</h2>
-      <ol>
-        <li>Deschide folderul <strong>Descărcări</strong> și fă dublu clic pe <strong>WorshipScreens-Smart-Installer.exe</strong>.</li>
-        <li>Dacă Windows afișează fereastra albastră <strong>„Windows protected your PC”</strong> („Windows ți-a protejat PC-ul”), nu te îngrijora: aplicația este nouă și încă nu are reputație acumulată în SmartScreen.</li>
-        <li>Apasă <strong>More info</strong> (<strong>Mai multe informații</strong>).</li>
-        <li>Apasă <strong>Run anyway</strong> (<strong>Execută oricum</strong>).</li>
-        <li>Urmează pașii asistentului de instalare și apasă <strong>Finish</strong> la final.</li>
-        <li>Pornește <strong>Worship Songs Application</strong> din meniul Start sau de pe pictograma de pe desktop.</li>
-      </ol>
-      <div class="dialog" aria-hidden="true">
-        <div class="bar">Windows protected your PC</div>
-        <div class="body">
-          <strong>Windows protected your PC</strong>
-          Microsoft Defender SmartScreen prevented an unrecognized app from starting.
-          <div style="margin-top:8px">1. <span class="link">More info</span></div>
+      <h3>Instalare pe Windows și macOS</h3>
+      <div class="two">
+        <div class="panel">
+          <h4>Windows 10 / 11</h4>
+          <ol>
+            <li>Apasă <a href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe">Descarcă pentru Windows</a> pentru a descărca <strong>WorshipScreens-Smart-Installer.exe</strong>.</li>
+            <li>Deschide folderul <strong>Descărcări</strong> și fă dublu clic pe fișier.</li>
+            <li>Dacă Windows afișează fereastra albastră <strong>„Windows protected your PC”</strong> („Windows ți-a protejat PC-ul”), nu te îngrijora: aplicația este nouă și încă nu are reputație acumulată în SmartScreen. Apasă <strong>More info</strong> (<strong>Mai multe informații</strong>), apoi <strong>Run anyway</strong> (<strong>Execută oricum</strong>).</li>
+            <li>Smart Installer-ul descarcă versiunea potrivită pentru procesorul tău (x64 sau ARM64), îi verifică integritatea și o instalează.</li>
+            <li>Urmează pașii asistentului de instalare și apasă <strong>Finish</strong> la final.</li>
+            <li>Pornește <strong>Worship Songs Application</strong> din meniul Start sau de pe pictograma de pe desktop.</li>
+          </ol>
+          <div class="smartscreen" aria-hidden="true">
+            <div class="t">Windows protected your PC</div>
+            <div>Microsoft Defender SmartScreen prevented an unrecognized app from starting.</div>
+            <ol><li><u>More info</u></li><li>Run anyway</li></ol>
+            <div class="btns"><span>Don't run</span></div>
+          </div>
         </div>
-        <div class="foot"><span class="fake-btn run">2. Run anyway</span><span class="fake-btn">Don't run</span></div>
+        <div class="panel">
+          <h4>macOS 13 Ventura sau mai nou</h4>
+          <ol>
+            <li>Apasă <a href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip">Descarcă pentru macOS</a> pentru a descărca <strong>WorshipScreens-Mac-Installer.zip</strong>.</li>
+            <li>Deschide folderul <strong>Descărcări</strong> și fă dublu clic pe fișierul .zip pentru a-l dezarhiva.</li>
+            <li>Deschide Smart Installer-ul pentru macOS. Dacă macOS spune că nu poate verifica dezvoltatorul (Gatekeeper), fă clic dreapta pe el, alege <strong>Deschide</strong> și confirmă cu <strong>Deschide</strong>, sau mergi la <strong>Configurări sistem → Confidențialitate și securitate</strong> și apasă <strong>Deschide oricum</strong>.</li>
+            <li>Smart Installer-ul recunoaște dacă Mac-ul are Apple Silicon sau Intel, descarcă versiunea v3.1.0 potrivită, îi verifică suma SHA-256 și o deschide.</li>
+            <li>Dacă ți se cere, mută aplicația în folderul <strong>Aplicații</strong>, apoi pornește <strong>Worship Songs Application</strong>.</li>
+          </ol>
+        </div>
       </div>
-      <p>Smart Installer-ul descarcă apoi versiunea potrivită pentru procesorul tău (x64 sau ARM64), îi verifică integritatea și o instalează.</p>
-    </section>
+      <p style="margin-top: 14px;">Descărcarea este publică și gratuită. Contul este necesar doar pentru folosirea aplicației.</p>
 
-    <section class="card" id="ro-s3">
-      <h2><span class="num">3</span>Pasul 3 — Crearea contului</h2>
-      <p>Folosirea aplicației necesită un cont gratuit. La prima pornire, alege fila <strong>Creează cont</strong>. După creare, <strong>contul este activ imediat</strong>, fără așteptarea unei aprobări manuale.</p>
-      <p>Completează toate câmpurile obligatorii:</p>
-      <ul class="fields">
-        <li>Email</li>
-        <li>Parolă</li>
-        <li>Confirmă parola</li>
-        <li>Nume complet</li>
-        <li>Țara</li>
-        <li>Numele bisericii</li>
-        <li>De unde ai auzit de noi?</li>
-        <li>Descriere</li>
-      </ul>
-      <ul>
-        <li>Parola trebuie să aibă cel puțin 6 caractere, iar cele două parole introduse trebuie să fie identice.</li>
-        <li>Ecranul de autentificare poate fi afișat în <strong>română (RO)</strong> sau în <strong>engleză (EN)</strong>.</li>
-        <li>După autentificare, sesiunea rămâne salvată în siguranță pe Windows, astfel încât nu trebuie să te autentifici din nou la fiecare pornire.</li>
-      </ul>
-    
-      <figure class="shot"><a href="images/signup.png" target="_blank" rel="noopener"><img src="images/signup.png" width="2880" height="1744" loading="lazy" decoding="async" alt="Formularul Creează cont din Worship Songs Application"></a><figcaption>Ecranul „Creează cont” la prima pornire</figcaption></figure>
-    </section>
-
-    <section class="card" id="ro-s4">
-      <h2><span class="num">4</span>Pasul 4 — Prima pornire și configurarea ecranelor</h2>
-      <ol>
-        <li>După autentificare, <strong>Worship Songs Application sincronizează automat biblioteca de cântări</strong>. La prima sincronizare, așteaptă finalizarea descărcării.</li>
-        <li>Conectează monitoarele sau proiectoarele. În Windows, apasă <strong>Windows + P</strong> și alege <strong>Extend</strong> (<strong>Extindere</strong>), pentru ca fiecare ecran să afișeze alt conținut.</li>
-        <li>În aplicație, deschide setările <strong>Ecrane</strong> și alege pe ce monitor se deschide fiecare fereastră:
-          <ul>
-            <li><strong>Operator</strong> — ecranul de control, unde alegi cântările și schimbi versurile.</li>
-            <li><strong>Congregație</strong> — proiectorul sau ecranul văzut de biserică.</li>
-            <li><strong>Conducător</strong> — monitorul văzut de conducătorul de cântare.</li>
-          </ul>
-        </li>
-        <li>Ferestrele se deschid separat, pentru a putea fi mutate pe alt monitor. Pentru ecran complet, folosește maximizarea, tasta <strong>F11</strong> sau opțiunea de ecran complet.</li>
-      </ol>
-      <div class="callout">Dacă ai un singur ecran, poți folosi aplicația normal: ferestrele pentru Congregație și Conducător pot fi deschise ulterior, când conectezi proiectoarele.</div>
-    
-      <div class="shot-grid two">
-        <figure class="shot"><a href="images/operator-overview.png" target="_blank" rel="noopener"><img src="images/operator-overview.png" width="2880" height="1800" loading="lazy" decoding="async" alt="Ecranul Operator după prima pornire, cu biblioteca de cântări sincronizată"></a><figcaption>După autentificare: ecranul Operator cu biblioteca de cântări</figcaption></figure>
-        <figure class="shot"><a href="images/settings.png" target="_blank" rel="noopener"><img src="images/settings.png" width="2880" height="1800" loading="lazy" decoding="async" alt="Setări, secțiunea Ecrane: alegerea monitorului pentru Congregație și pentru Conducător"></a><figcaption>Setări → Ecrane: alegerea monitorului pentru fiecare fereastră</figcaption></figure>
+      <h3>Primii pași după instalare</h3>
+      <div class="two">
+        <div>
+          <h4>Crearea contului</h4>
+          <p>La prima pornire, alege fila <strong>Creează cont</strong> și completează toate câmpurile obligatorii: nume complet, țara, biserica (o alegi din listă sau adaugi una nouă), de unde ai auzit de noi, descriere, email și parolă. Parola trebuie să aibă cel puțin 6 caractere. După creare, <strong>contul este activ imediat</strong>, fără așteptarea unei aprobări manuale. Ecranul de autentificare poate fi afișat în română (RO) sau în engleză (EN), iar sesiunea rămâne salvată în siguranță.</p>
+          <figure class="shot"><img src="images/signup-church-picker-v310.png" width="1184" height="821" loading="lazy" alt="Creează cont cu alegerea bisericii"><figcaption>Creează cont, cu alegerea bisericii (v3.1.0).</figcaption></figure>
+        </div>
+        <div>
+          <h4>Prima pornire și configurarea ecranelor</h4>
+          <p>După autentificare, aplicația <strong>sincronizează automat biblioteca de cântări</strong>; la prima sincronizare, așteaptă finalizarea descărcării. Conectează monitoarele sau proiectoarele. În Windows, apasă <strong>Windows + P</strong> și alege <strong>Extindere</strong>. În aplicație, deschide <strong>Setări → Ecrane</strong> și alege monitorul pentru biserică și monitorul pentru conducătorul de cântare. Dacă ai un singur ecran, poți folosi aplicația normal.</p>
+          <figure class="shot"><img src="images/settings.png" width="2880" height="1800" loading="lazy" alt="Setări: mărimea textului, volumul negativului și alegerea monitoarelor"><figcaption>Setări: mărimea textului, volumul negativului și alegerea monitoarelor.</figcaption></figure>
+        </div>
       </div>
-    </section>
-
-    <section class="card" id="ro-s5">
-      <h2><span class="num">5</span>Pasul 5 — Actualizări și suport</h2>
-      <ul>
-        <li>Aplicația verifică automat actualizările bibliotecii de cântări și ale aplicației. Le poți verifica și manual din meniu, prin <strong>Verifică actualizări bibliotecă</strong> și <strong>Verifică actualizări aplicație</strong>.</li>
-        <li>Dacă întâmpini o problemă, apasă butonul <strong>„Raportează o eroare”</strong> din aplicație și descrie pe scurt ce s-a întâmplat.</li>
-      </ul>
-    </section>
-    <section class="features-cta" id="ro-features">
-      <div>
-        <h2>Vrei să afli mai multe despre toate funcțiile?</h2>
-        <p>Citește ghidul de funcții: cele trei ecrane, versurile sincronizate, pistele audio, serviciul de cântări, contul, actualizările și scurtăturile de tastatură.</p>
-      </div>
-      <a class="btn" data-keeplang href="features.html">Deschide ghidul de funcții →</a>
-    </section>
-  </main>
-
-  <footer><div class="wrap">Worship Songs Application v3.1.0 · Ghid de instalare pentru Windows</div></footer>
+      <h4>Actualizări și suport</h4>
+      <p>Aplicația verifică automat actualizările bibliotecii de cântări și ale aplicației. Le poți verifica și manual din <strong>Meniu</strong>, prin <strong>Verifică actualizări bibliotecă</strong> și <strong>Verifică actualizări aplicație</strong>. Dacă întâmpini o problemă, apasă butonul <strong>„Raportează o eroare”</strong> din aplicație și descrie pe scurt ce s-a întâmplat.</p>
+      <figure class="shot" style="max-width: 760px;"><img src="images/menu-v310.png" width="2880" height="1800" loading="lazy" alt="Meniul aplicației deschis în v3.1.0"><figcaption>Meniul din partea de sus a ferestrei Operator, în v3.1.0.</figcaption></figure>
+    </div>
+  </section>
 </div>
 
-<!-- ===================== ENGLISH ===================== -->
-<div data-lang="en" lang="en" hidden>
-  <section class="hero">
+<!-- ---------------- FUNCTIONS GUIDE RO ---------------- -->
+<div data-lang="ro" lang="ro">
+  <section class="guide" id="functions-guide" aria-labelledby="ro-func-h">
+    <div class="wrap">
+      <span class="guide-label">Ghid funcții</span>
+      <h2 id="ro-func-h">Toate funcțiile din versiunea 3.1.0</h2>
+      <p class="lead">Cele trei ecrane, versurile sincronizate, pistele audio, biblioteca offline, serviciile comune ale bisericii, slide-urile predicii, raportarea erorilor și actualizările. <a href="features.html" data-keeplang>Deschide ghidul de funcții pe o pagină separată</a>.</p>
+
+      <div class="funcs">
+        <article class="func" id="f-screens">
+          <div>
+            <h3>Proiecție pe trei ecrane</h3>
+            <ul>
+              <li><strong>Operator</strong> rămâne pe laptop și este fereastra de control: lista de cântări, redare și pauză, bara pentru derulare, butoanele pentru rânduri, ecranul gol, sincronizarea versurilor și alegerea monitoarelor. Sunetul iese doar din această fereastră.</li>
+              <li><strong>Proiecția pentru biserică</strong> arată doar versurile: strofa întreagă, cu litere albe mari pe fundal negru, fără evidențiere, bară sau butoane.</li>
+              <li><strong>Ecran Conducător de Cântare</strong> arată aceeași strofă. Cuvintele deja cântate rămân aurii, iar cuvântul curent se umple cu auriu de la stânga spre dreapta. Arată și strofa următoare, timpul scurs și timpul rămas.</li>
+              <li>La pornire se deschide doar fereastra Operator. Butoanele <strong>Pornește proiecția bisericii</strong> și <strong>Pornește ecranul conducătorului</strong> deschid celelalte două ferestre.</li>
+              <li><strong>Ecran complet:</strong> maximizarea, dublu clic pe bara de titlu, tasta <kbd>F11</kbd> sau butoanele de ecran complet. Opțiunea <strong>Redeschide pe ecran complet</strong> reține alegerea.</li>
+              <li><strong>Ecran gol:</strong> <strong>Golește ecranul public</strong> sau tasta <kbd>B</kbd> face negru ecranul bisericii, fără a opri cântarea. Conducătorul vede în continuare versurile.</li>
+              <li><strong>Monitoare:</strong> în <strong>Setări → Ecrane</strong> alegi monitorul pentru fiecare fereastră. Ultima alegere este memorată.</li>
+            </ul>
+          </div>
+          <div class="func-media">
+            <figure class="shot"><img src="images/operator-overview.png" width="2880" height="1800" loading="lazy" alt="Operator"><figcaption>Operator: lista de cântări, serviciul de cântări și redarea curentă.</figcaption></figure>
+            <figure class="shot"><img src="images/leader-playing.png" width="1920" height="1280" loading="lazy" alt="Ecran Conducător de Cântare"><figcaption>Ecran Conducător de Cântare: cuvintele cântate în auriu și strofa următoare.</figcaption></figure>
+          </div>
+        </article>
+
+        <article class="func" id="f-lyrics">
+          <div>
+            <h3>Versuri sincronizate și lizibile</h3>
+            <ul>
+              <li>Aplicația arată dacă versurile sunt <strong>sincronizate pe cuvinte</strong>, <strong>sincronizate pe rânduri</strong> sau sunt doar text simplu.</li>
+              <li>Ambele ecrane de versuri arată <strong>câte o strofă sau un refren pe slide</strong>.</li>
+              <li><strong>Standardul de proiecție Crede Numai 434:</strong> fiecare slide are cel mult <strong>6 rânduri</strong>, deci textul rămâne mare și ușor de citit.</li>
+              <li>Slide-urile apar cu aproximativ <strong>1 secundă înainte</strong> de primul cuvânt cântat, pentru ca biserica să poată începe la timp.</li>
+              <li><strong>Română + Engleză:</strong> traducerea în engleză apare cu litere cursive sub fiecare rând în română. Opțiunea <strong>Proiecție biserică: Doar Română / Română + Engleză</strong> o pornește sau o oprește. Ecranul conducătorului rămâne în română.</li>
+              <li><strong>Mărimea textului:</strong> cursoarele <strong>Română</strong> și <strong>Engleză</strong> din Setări schimbă mărimea textului pe loc.</li>
+              <li><strong>Numărătoarea de intrare:</strong> pe Ecranul Conducător de Cântare, trei puncte deasupra rândului dispar câte unul pe secundă înainte de primul rând și după pauzele instrumentale.</li>
+            </ul>
+          </div>
+          <div class="func-media">
+            <figure class="shot"><img src="images/public-bilingual.png" width="1920" height="1280" loading="lazy" alt="Proiecția pentru biserică în română și engleză"><figcaption>Standardul Crede Numai 434: slide-uri scurte, cu text mare și traducere rând cu rând.</figcaption></figure>
+            <figure class="shot"><img src="images/leader-countdown.png" width="1920" height="1280" loading="lazy" alt="Numărătoarea de intrare"><figcaption>Numărătoarea de intrare: punctele dispar câte unul pe secundă.</figcaption></figure>
+          </div>
+        </article>
+
+        <article class="func" id="f-library">
+          <div>
+            <h3>Bibliotecă offline cu 151 de cântări</h3>
+            <ul>
+              <li>Biblioteca <strong>2026.12.23-26</strong> include <strong>151 de cântări</strong> Crede Numai, păstrate pe calculator pentru folosire offline.</li>
+              <li><strong>Originală</strong> și <strong>Negativ</strong> aleg între înregistrarea cu vocea conducătorului și varianta instrumentală. Audio este masterizat <strong>Pure v2</strong>, la −14 LUFS, fără vorbire și cu început și final curate.</li>
+              <li><strong>Scurtă | Versiune lungă</strong> apare când un conducător are ambele variante; pentru alte înregistrări există meniul <strong>Varianta</strong>.</li>
+              <li><strong>Mai mulți conducători:</strong> apeși pe numele unui conducător pentru a încărca înregistrările și sincronizarea lui.</li>
+              <li><strong>Căutare și filtre:</strong> cauți după titlu, număr Crede Numai, conducător sau etichetă și filtrezi după Toate, Închinare, Laudă, Fără etichetă sau Cântări speciale.</li>
+              <li><strong>Nivel volum negativ:</strong> se reglează din Setări (implicit −4 dB).</li>
+              <li><strong>Adaugă melodie…</strong> adaugă o cântare proprie (mp3, wav, m4a, ogg sau mp4), iar din Setări poți sincroniza singur rândurile unei cântări.</li>
+            </ul>
+          </div>
+          <div class="func-media">
+            <figure class="shot"><img src="images/operator-search-leaders.png" width="2880" height="1744" loading="lazy" alt="Căutare și mai mulți conducători"><figcaption>Mai mulți conducători: câte un buton pentru fiecare conducător, cu durata înregistrării.</figcaption></figure>
+            <figure class="shot"><img src="images/settings.png" width="2880" height="1800" loading="lazy" alt="Setări"><figcaption>Setări: mărimea textului, volumul negativului și alegerea monitoarelor.</figcaption></figure>
+          </div>
+        </article>
+
+        <article class="func" id="f-services">
+          <div>
+            <h3>Servicii comune ale bisericii și alegerea bisericii</h3>
+            <ul>
+              <li><strong>Alegerea bisericii (v3.1.0):</strong> la <strong>Creează cont</strong> alegi biserica din listă (<strong>Alege biserica…</strong>) sau adaugi una nouă. Membrii aceleiași biserici <strong>împărtășesc automat serviciile de cântări</strong>.</li>
+              <li><strong>Serviciu de cântări:</strong> creezi un serviciu (<strong>Nou</strong>), îl redenumești sau îl ștergi. Adaugi cântările în varianta Originală sau Negativ și le reordonezi prin tragere sau cu <strong>Sus</strong> / <strong>Jos</strong>.</li>
+              <li><strong>Momente între cântări:</strong> <strong>Rugăciune</strong>, <strong>Predică</strong>, <strong>Anunțuri</strong> sau un segment <strong>Personalizat</strong>, cu titlu și text pe ecranul bisericii.</li>
+              <li>Serviciile se salvează automat în cont și rămân disponibile și fără internet (<strong>Salvat online</strong> sau <strong>Offline — salvat local</strong>).</li>
+              <li><strong>Cont gratuit cu acces imediat</strong>, sesiune salvată criptat și până la <strong>30 de zile offline</strong> după autentificare. Interfața se poate folosi în română sau în engleză.</li>
+            </ul>
+          </div>
+          <div class="func-media">
+            <figure class="shot"><img src="images/service-order.png" width="2880" height="1744" loading="lazy" alt="Serviciul de cântări"><figcaption>Serviciul de cântări: cântări și momente între cântări (Predică, Anunțuri).</figcaption></figure>
+            <figure class="shot"><img src="images/signup-church-picker-v310.png" width="1184" height="821" loading="lazy" alt="Alegerea bisericii la crearea contului"><figcaption>Creează cont: alegi biserica, iar colegii din aceeași biserică văd aceleași servicii.</figcaption></figure>
+          </div>
+        </article>
+
+        <article class="func" id="f-pptx">
+          <div>
+            <h3>Slide-uri .pptx pentru predică</h3>
+            <ul>
+              <li>La un moment <strong>Predică</strong> din serviciu apeși <strong>Încarcă PPTX</strong> și alegi prezentarea PowerPoint a predicii.</li>
+              <li>Slide-urile apar în aplicație și pe ecranul bisericii, fără să mai deschizi PowerPoint separat.</li>
+              <li>Două butoane mari, <strong>← ÎNAPOI</strong> și <strong>URMĂTORUL →</strong>, trec de la un slide la altul. Merg și tastele <kbd>←</kbd> <kbd>→</kbd>, <kbd>PageUp</kbd>, <kbd>PageDown</kbd> și <kbd>Space</kbd>.</li>
+              <li>Contorul arată <strong>Slide X din Y</strong>, ca operatorul să vadă unde a ajuns predica.</li>
+            </ul>
+          </div>
+          <div class="func-media">
+            <figure class="shot"><img src="images/service-order.png" width="2880" height="1744" loading="lazy" alt="Momentul Predică în serviciul de cântări"><figcaption>Momentul <strong>Predică</strong> din serviciu, unde încarci slide-urile .pptx.</figcaption></figure>
+          </div>
+        </article>
+
+        <article class="func" id="f-updates">
+          <div>
+            <h3>Raportarea erorilor și actualizări automate</h3>
+            <ul>
+              <li>Aplicația verifică la deschidere, apoi la fiecare 24 de ore, dacă există o versiune nouă a aplicației, o bibliotecă nouă sau videoclipuri noi.</li>
+              <li>Cântările și înregistrările noi se adaugă automat. O modificare la o cântare existentă se aplică doar dacă o bifezi. Nimic nu se descarcă în timp ce o cântare este proiectată.</li>
+              <li>Actualizările aplicației se pot instala imediat, la închiderea aplicației sau la o oră aleasă. Biblioteca, modificările și serviciile tale rămân păstrate.</li>
+              <li><strong>„Raportează o eroare”:</strong> butonul din aplicație trimite un raport despre o problemă observată, de exemplu un conducător greșit. Fără internet, raportul este salvat și trimis automat când revine conexiunea.</li>
+              <li><strong>Meniu</strong> (în dreapta sus) adună toate comenzile: actualizări, folder video, rescanare, Setări, Bibliotecă, pornirea proiecției și Ieșire.</li>
+              <li><strong>Aspect luminos sau întunecat</strong> și <strong>aranjament operator</strong> reglabil: tragi panourile pentru a le muta și marginile pentru redimensionare.</li>
+            </ul>
+          </div>
+          <div class="func-media">
+            <figure class="shot"><img src="images/report-issue.png" width="2880" height="1744" loading="lazy" alt="Raportează o eroare"><figcaption>„Raportează o eroare”: trimite un raport despre o problemă observată.</figcaption></figure>
+            <figure class="shot"><img src="images/menu-v310.png" width="2880" height="1800" loading="lazy" alt="Meniu"><figcaption>Meniu: actualizări, Setări, Bibliotecă și pornirea proiecției.</figcaption></figure>
+          </div>
+        </article>
+      </div>
+
+      <h3>Scurtături de tastatură</h3>
+      <p>Apasă mai întâi în fereastra Operator.</p>
+      <div class="table-scroll">
+        <table class="kbd-table">
+          <thead><tr><th>Tastă</th><th>Acțiune</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>Spațiu</kbd></td><td>Redare sau pauză</td></tr>
+            <tr><td><kbd>←</kbd> / <kbd>→</kbd></td><td>Salt de 5 secunde înapoi sau înainte</td></tr>
+            <tr><td><kbd>↑</kbd> / <kbd>↓</kbd></td><td>Rândul de vers anterior sau următor</td></tr>
+            <tr><td><kbd>B</kbd></td><td>Golește ecranul bisericii (apasă din nou pentru a readuce versurile)</td></tr>
+            <tr><td><kbd>F11</kbd></td><td>Ecran complet pe fereastra bisericii sau a conducătorului</td></tr>
+            <tr><td><kbd>Esc</kbd></td><td>Ieșire din ecranul complet sau închiderea ferestrei de dialog deschise</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="banner" style="margin-top: 56px;">
+        <div>
+          <h2>Pregătește următorul serviciu cu Worship Songs Application</h2>
+          <p>Descarcă v3.1.0 pentru Windows sau macOS. Smart Installer-ul alege singur versiunea potrivită.</p>
+        </div>
+        <div class="ctas">
+          <a class="btn btn-gold" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe">Descarcă pentru Windows</a>
+          <a class="btn btn-ghost" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip">Descarcă pentru macOS</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ======================= ENGLISH ======================= -->
+<div data-lang="en" lang="en">
+
+  <section class="hero" aria-labelledby="en-h1">
     <div class="wrap">
       <div>
-        <span class="kicker">Version 3.1.0 · Windows and macOS</span>
-        <h1>Install Worship Songs Application in a few simple steps</h1>
-        <p class="lead">A step-by-step guide to downloading, installing and starting the church song projection app for the first time.</p>
-        <div class="actions">
-          <a class="btn primary" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe" data-dl="setup">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-            Download for Windows (.exe)
+        <h1 id="en-h1">Calmer Sundays, with <em>synchronized</em> projection for worship and preaching.</h1>
+        <p class="sub">Worship Songs Application is built for local churches. It keeps the <strong>Operator</strong>, the <strong>Song Leader Screen</strong> and the <strong>Church Congregation projection</strong> perfectly in sync: Crede Numai lyrics, mastered backing tracks and sermon PowerPoint slides. No more juggling four apps or worrying on Sunday morning. It installs in minutes and works offline during the service.</p>
+        <div class="ctas">
+          <a class="btn btn-gold" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm8.5-1.25L21 3v8.5h-9.5V4.25ZM3 12.5h7.5v7.1L3 18.5v-6Zm8.5 0H21V21l-9.5-1.25V12.5Z"/></svg>
+            <span class="bt">Download for Windows <small>Smart Installer · .exe · v3.1.0</small></span>
           </a>
-          <a class="btn secondary" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip" data-dl="mac">Download for macOS (.zip)</a>
-          <a class="btn features-btn" data-keeplang href="features.html">✨ Features guide</a>
+          <a class="btn btn-ghost" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7 2-1.1 2.8-2.2c.9-1.3 1.2-2.5 1.3-2.6-.1 0-2.5-1-2.5-3.9ZM14.2 5.8c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3Z"/></svg>
+            <span class="bt">Download for macOS <small>Smart Installer · .zip · v3.1.0</small></span>
+          </a>
         </div>
-        <p class="meta">Windows installer · <span data-size="setup"></span></p>
-        <div class="status" data-status role="status">Version 3.1.0 is published.</div>
-        
+        <p class="fine">Free download, no account needed. The Smart Installer detects your computer's processor by itself.</p>
       </div>
-      <div class="screens" aria-hidden="true">
-        <div class="grid">
-          <div class="screen op"><b>Operator</b><span>Song list and projection control</span></div>
-          <div class="screen"><b>Congregation</b><span>Lyrics for the church</span></div>
-          <div class="screen"><b>Song Leader</b><span>Lyrics for the song leader</span></div>
+      <div class="booth" aria-label="The three synchronized screens">
+        <figure class="scr scr-public"><img src="images/public-bilingual.png" width="1920" height="1280" alt="Church projection: large lyrics in Romanian and English"><figcaption>Church projection</figcaption></figure>
+        <figure class="scr scr-leader"><img src="images/leader-playing.png" width="1920" height="1280" alt="Song Leader Screen: sung words turn gold"><figcaption>Song Leader Screen</figcaption></figure>
+        <figure class="scr scr-operator"><img src="images/operator-overview.png" width="2880" height="1800" alt="Operator screen: song list, song service and current playback"><figcaption>Operator</figcaption></figure>
+      </div>
+    </div>
+    <div class="proof">
+      <div class="wrap">
+        <ul>
+          <li><strong>151</strong> ready-to-project songs (Library 2026.12.23-26), with Original and Negative audio mastered with Pure v2</li>
+          <li><strong>3</strong> synchronized screens: Operator, Song Leader and church</li>
+          <li><strong>100% offline</strong> during services, for up to 30 days after signing in</li>
+          <li><strong>Free</strong> for churches, with a free account that is active immediately</li>
+          <li><strong>Windows 10/11</strong> and <strong>macOS 13+</strong>, on x64 and ARM64</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" aria-labelledby="en-why-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="en-why-h">Why churches choose Worship Songs Application</h2>
+        <p class="lead">Sunday morning should not start with searching through folders. Here is what changes when all projection lives in one program.</p>
+      </div>
+      <div class="versus">
+        <div class="before">
+          <h3>Sunday morning, before</h3>
+          <ul>
+            <li>Hunting for lyrics across files, USB sticks and old presentations.</li>
+            <li>The projector slide lags behind the song or changes too late.</li>
+            <li>Small, cramped text, with too many lines on a single slide.</li>
+            <li>Clips with spoken intros, prayers or the start of another song.</li>
+            <li>Switching between PowerPoint and an audio player for the sermon and the songs.</li>
+            <li>The internet drops right when the service starts.</li>
+          </ul>
+        </div>
+        <div class="after">
+          <h3>With Worship Songs Application</h3>
+          <ul>
+            <li><strong>One library</strong> with 151 Crede Numai songs, searchable by title, number or song leader.</li>
+            <li><strong>Lyrics synchronized</strong> with the audio; the next slide appears about 1 second early.</li>
+            <li><strong>Large, clear slides</strong> with at most 6 lines, one verse or chorus per slide.</li>
+            <li><strong>Clean audio</strong> with no speaking and clean starts and endings, mastered with Pure v2.</li>
+            <li><strong>The sermon in the same app</strong>: upload the .pptx file and move through slides with big buttons.</li>
+            <li><strong>Works offline</strong> during the service, for up to 30 days after signing in.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="roles-title">Built for every role in the church</h3>
+      <div class="roles">
+        <div class="role"><h3>Media operator</h3><p>Every control is in one window: the song list, the service, playback, lyric lines and the blank screen. You see the next line and the next service item in advance.</p></div>
+        <div class="role"><h3>Song leader</h3><p>On the Song Leader Screen, words already sung stay gold and the current word fills gradually. Three dots count down the entry before the first line and after instrumental breaks.</p></div>
+        <div class="role"><h3>Pastor / preacher</h3><p>Upload the sermon slides (.pptx) straight into the Predică (Sermon) item of the service. Project them from inside the app with two big buttons, <strong>← BACK</strong> and <strong>NEXT →</strong>.</p></div>
+        <div class="role"><h3>Congregation</h3><p>Large Crede Numai lyrics with 4–6 lines per slide, switching 1 second early. The English translation appears line by line under the Romanian text.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="en-how-h" style="background: var(--card); border-block: 1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="en-how-h">What it is used for and how to use it</h2>
+        <p class="lead">The app prepares and projects the whole service: the songs, the moments between them and the sermon. From install to projection there are three steps.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>Install in 1 click</h3>
+          <p>Download the Smart Installer for Windows or macOS. It detects the processor by itself (x64 or ARM64, Apple Silicon or Intel) and installs the matching v3.1.0 build.</p>
+        </li>
+        <li>
+          <h3>Prepare your service</h3>
+          <p>Pick your church when you create your account. Then build the service with Crede Numai songs and upload your sermon .pptx slides. Everyone on your church team sees the same service.</p>
+          <figure class="shot"><img src="images/signup-church-picker-v310.png" width="1184" height="821" loading="lazy" alt="Creating an account with the church picker"><figcaption>On <strong>Creează cont</strong> (Create account) you choose your church from the list.</figcaption></figure>
+          <figure class="shot"><img src="images/service-order.png" width="2880" height="1744" loading="lazy" alt="Song service with songs and Sermon and Announcements items"><figcaption><strong>Song service:</strong> songs and items such as Predică (Sermon) or Anunțuri (Announcements).</figcaption></figure>
+        </li>
+        <li>
+          <h3>Project with confidence</h3>
+          <p>Open the 3 synchronized screens: Operator, Song Leader Screen and Public Church Projection. Click Play, switch between Original and Negative audio anytime, and move through the sermon slides with the big <strong>NEXT</strong> and <strong>BACK</strong> buttons.</p>
+          <div class="trio">
+            <img src="images/operator-playing.png" width="2880" height="1744" loading="lazy" alt="Operator during playback">
+            <img src="images/leader-countdown.png" width="1920" height="1280" loading="lazy" alt="Song Leader Screen with the entry countdown">
+            <img src="images/public-bilingual.png" width="1920" height="1280" loading="lazy" alt="Church projection in Romanian and English">
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="screens" aria-labelledby="en-screens-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="en-screens-h">Three screens, one playback</h2>
+        <p class="lead">The operator controls everything from the laptop. The song leader and the church see exactly the same moment of the song.</p>
+      </div>
+      <div class="gallery">
+        <figure class="shot"><img src="images/operator-overview.png" width="2880" height="1800" loading="lazy" alt="Operator screen"><figcaption><strong>Operator.</strong> Song list, song service and current playback, with Original / Negative and Romanian or Romanian + English projection.</figcaption></figure>
+        <div class="col">
+          <figure class="shot"><img src="images/leader-playing.png" width="1920" height="1280" loading="lazy" alt="Song Leader Screen"><figcaption><strong>Song Leader Screen.</strong> Sung words turn gold, and the next verse is shown below.</figcaption></figure>
+          <figure class="shot"><img src="images/public-bilingual.png" width="1920" height="1280" loading="lazy" alt="Church projection"><figcaption><strong>Church projection.</strong> Only the lyrics, in large letters, in Romanian and English.</figcaption></figure>
         </div>
       </div>
     </div>
   </section>
 
-  <div class="wrap hero-shot"><figure class="shot"><a href="images/operator-overview.png" target="_blank" rel="noopener"><img src="images/operator-overview.png" width="2880" height="1800" loading="eager" decoding="async" alt="Worship Songs Application v3.1.0: the Operator screen"></a><figcaption>Worship Songs Application v3.1.0 — the Operator screen</figcaption></figure></div>
-
-  <main class="wrap">
-    <nav class="nav-steps" aria-label="Steps">
-      <a href="#en-req">Supported operating systems</a>
-      <a href="#en-smart">Smart downloading</a>
-      <a href="#en-s1">1 · Download</a>
-      <a href="#en-s2">2 · Install</a>
-      <a href="#en-s3">3 · Create account</a>
-      <a href="#en-s4">4 · First launch</a>
-      <a href="#en-s5">5 · Updates</a>
-    </nav>
-
-    <section class="card" id="en-new-310">
-      <h2>What is new in version 3.1.0</h2>
-      <ul>
-        <li><strong>Smart Installer for Windows and macOS:</strong> <strong>WorshipScreens-Smart-Installer.exe</strong> detects the computer's processor (Windows x64 or ARM64) and downloads the right build, checking its SHA-256 checksum. For Mac, <strong>WorshipScreens-Mac-Installer.zip</strong> picks the Apple Silicon (arm64) or Intel (x64) build.</li>
-        <li><strong>Smart downloading:</strong> each Smart Installer picks the right build for the computer's processor by itself, so you no longer have to choose between x64 and ARM64.</li>
-        <li><strong>Church picker on sign up:</strong> on <strong>Sign up</strong> you choose your church from the list (<strong>Choose your church…</strong>) or add a new one. Members of the same church <strong>automatically share worship services</strong>.</li>
-        <li><strong>PPTX slides for the Sermon (Predică):</strong> on a <strong>Predică</strong> item in the service, click <strong>Upload PPTX</strong>. The slides show inside the app and on the church screen, and two big buttons, <strong>← BACK</strong> and <strong>NEXT →</strong>, move between slides (← →, PageUp, PageDown and Space also work). The counter shows <strong>Slide X of Y</strong>.</li>
-        <li><strong>No Windows menu bar:</strong> the <strong>File</strong> and <strong>View</strong> menus (<strong>Fișier</strong> / <strong>Vizualizare</strong>) were removed, and all of their commands are now in <strong>Menu</strong> (<strong>Meniu</strong>) at the top of the Operator window.</li>
-        <li><strong>Menu</strong> contains: <strong>Check for app updates</strong>, <strong>Check for library updates</strong>, <strong>Song video folder</strong>, <strong>Rescan</strong>, <strong>Settings</strong>, <strong>Library</strong>, <strong>Start/Stop church projection</strong>, <strong>Start/Stop song leader screen</strong>, <strong>Reset layout</strong> and <strong>Quit</strong>. The <strong>Settings</strong> button is only here.</li>
-        <li><strong>Shortcuts kept:</strong> <strong>Ctrl+R</strong> or <strong>F5</strong> reloads the window, <strong>Ctrl++</strong>, <strong>Ctrl+-</strong> and <strong>Ctrl+0</strong> zoom in, zoom out or reset the zoom, <strong>F11</strong> toggles fullscreen on the projection windows, and <strong>Alt+F4</strong> closes the app.</li>
-        <li><strong>Song services saved online:</strong> services are saved automatically to your account and still work without internet (the header shows <strong>Saved online</strong> or <strong>Offline — saved locally</strong>).</li>
-        <li><strong>Fixed updates:</strong> the update check finds new versions, shows a download progress bar, and shows a clear message if the check fails.</li>
-        <li><strong>Included library:</strong> 151 songs (Library 2026.12.23-26).</li>
-      </ul>
-      <figure class="shot"><a href="images/signup-church-picker-v310.png" target="_blank" rel="noopener"><img src="images/signup-church-picker-v310.png" loading="lazy" decoding="async" alt="Worship Songs Application v3.1.0: Sign up with the church picker"></a><figcaption>Sign up with the church picker (v3.1.0).</figcaption></figure>
-      <figure class="shot"><a href="images/menu-v310.png" target="_blank" rel="noopener"><img src="images/menu-v310.png" width="2880" height="1800" loading="lazy" decoding="async" alt="Worship Songs Application v3.1.0 with Menu open, showing all commands from the former File and View menus"></a><figcaption>Menu open in v3.1.0, without the File / View menu bar.</figcaption></figure>
-      <p><strong>Downloads v3.1.0:</strong></p>
-      <ul>
-        <li>Windows (x64 and ARM64): <a href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe">WorshipScreens-Smart-Installer.exe</a> — the Smart Installer detects the processor and downloads the matching build.</li>
-        <li>macOS (Apple Silicon and Intel): <a href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip">WorshipScreens-Mac-Installer.zip</a> — the Mac Smart Installer picks the Apple Silicon or the Intel build.</li>
-      </ul>
-    </section>
-
-
-    <section class="card" id="en-req">
-      <h2><span class="num">✓</span>System requirements — Supported operating systems</h2>
-      <p>Worship Songs Application v3.1.0 runs on <strong>64-bit Windows 10 and Windows 11</strong> (<strong>x64</strong> and <strong>ARM64</strong> processors) and on <strong>macOS 13 Ventura or newer</strong> (<strong>Apple Silicon ARM64</strong> Macs and <strong>Intel x64</strong> Macs).</p>
-      <div class="table-wrap"><table class="os">
-        <thead><tr><th>Operating system</th><th>Supported</th><th>Processor (architecture)</th><th>Downloads</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Windows 10</strong></td><td class="os-yes">✓ Supported (64-bit)</td><td><strong>x64</strong> (Intel / AMD) and <strong>ARM64</strong> (Windows on ARM)</td><td>Windows Smart Installer (picks x64 or ARM64 by itself)</td></tr>
-          <tr><td><strong>Windows 11</strong></td><td class="os-yes">✓ Supported (64-bit)</td><td><strong>x64</strong> (Intel / AMD) and <strong>ARM64</strong> (Windows on ARM)</td><td>Windows Smart Installer (picks x64 or ARM64 by itself)</td></tr>
-          <tr><td><strong>macOS 13 Ventura</strong></td><td class="os-yes">✓ Supported</td><td><strong>Apple Silicon ARM64</strong> (M1, M2, M3, M4) and <strong>Intel x64</strong></td><td>macOS Smart Installer (picks Apple Silicon or Intel by itself)</td></tr>
-          <tr><td><strong>macOS 14 Sonoma</strong></td><td class="os-yes">✓ Supported</td><td><strong>Apple Silicon ARM64</strong> (M1, M2, M3, M4) and <strong>Intel x64</strong></td><td>macOS Smart Installer (picks Apple Silicon or Intel by itself)</td></tr>
-          <tr><td><strong>macOS 15 Sequoia</strong></td><td class="os-yes">✓ Supported</td><td><strong>Apple Silicon ARM64</strong> (M1, M2, M3, M4) and <strong>Intel x64</strong></td><td>macOS Smart Installer (picks Apple Silicon or Intel by itself)</td></tr>
-          <tr><td><strong>macOS 26 Tahoe</strong> and newer macOS versions</td><td class="os-yes">✓ Supported</td><td><strong>Apple Silicon ARM64</strong> and <strong>Intel x64</strong></td><td>macOS Smart Installer (picks Apple Silicon or Intel by itself)</td></tr>
-          <tr><td>Windows 7, Windows 8, Windows 8.1</td><td class="os-no">✗ Not supported</td><td>—</td><td>—</td></tr>
-          <tr><td>32-bit Windows (x86)</td><td class="os-no">✗ Not supported</td><td>—</td><td>—</td></tr>
-          <tr><td>macOS 12 Monterey and older macOS versions</td><td class="os-no">✗ Not supported</td><td>—</td><td>—</td></tr>
-          <tr><td>Linux, Android, iOS / iPadOS</td><td class="os-no">✗ Not supported</td><td>—</td><td>—</td></tr>
-        </tbody>
-      </table></div>
-      <div class="callout">This list applies to version 3.1.0. macOS 12 Monterey, Windows 7, Windows 8, Windows 8.1 and 32-bit Windows cannot run this version.</div>
-      <ul>
-        <li><strong>Windows 10 or Windows 11</strong> (64-bit, x64 or ARM64) or <strong>macOS 13 Ventura or newer</strong> (Apple Silicon ARM64 or Intel x64). See the table above for every supported version.</li>
-        <li><strong>Internet connection</strong> for the first sign-in and for syncing the song library. After signing in, the app also works offline for up to <strong>30 days</strong>.</li>
-        <li><strong>Optional:</strong> 2–3 displays or projectors for projection (Operator, Congregation and Song Leader).</li>
-      </ul>
-    </section>
-
-    <section class="card" id="en-smart">
-      <h2><span class="num">⚡</span>Smart downloading (Smart Installer)</h2>
-      <p>To install Worship Songs Application v3.1.0 you only need one small file, depending on your system:</p>
-      <ul>
-        <li><strong>Windows:</strong> <a href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe">WorshipScreens-Smart-Installer.exe</a> (about 45 KB)</li>
-        <li><strong>macOS:</strong> <a href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip">WorshipScreens-Mac-Installer.zip</a> (about 6 KB)</li>
-      </ul>
-      <p>The Smart Installer automatically detects your computer's processor: <strong>x64</strong> or <strong>ARM64</strong> on Windows, <strong>Apple Silicon</strong> or <strong>Intel</strong> on macOS. It then downloads the exact matching v3.1.0 build, verifies its integrity (SHA-256 checksum) and installs or opens it, so you never have to guess which architecture to pick.</p>
-      <div class="actions">
-        <a class="btn primary" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Download for Windows (.exe)</a>
-        <a class="btn secondary" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip">Download for macOS (.zip)</a>
-      </div>
-    </section>
-
-    <section class="card" id="en-s1">
-      <h2><span class="num">1</span>Step 1 — Download</h2>
-      <p>Click the button below to download the installer <strong>WorshipScreens-Smart-Installer.exe</strong>.</p>
-      <div class="actions">
-        <a class="btn primary" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe" data-dl="setup">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-          Download the installer
-        </a>
-      </div>
-      <div data-portable-note><p style="margin-top:14px">On a Mac? Download the <a href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip">macOS Smart Installer (WorshipScreens-Mac-Installer.zip)</a>.</p></div>
-      <div class="callout ok">Downloading is public and free. An account is only needed to use the app.</div>
-    </section>
-
-    <section class="card" id="en-s2">
-      <h2><span class="num">2</span>Step 2 — Install &amp; Windows SmartScreen</h2>
-      <ol>
-        <li>Open your <strong>Downloads</strong> folder and double-click <strong>WorshipScreens-Smart-Installer.exe</strong>.</li>
-        <li>If Windows shows the blue <strong>“Windows protected your PC”</strong> window, don’t worry: the app is new and has not yet built up a SmartScreen reputation.</li>
-        <li>Click <strong>More info</strong>.</li>
-        <li>Click <strong>Run anyway</strong>.</li>
-        <li>Follow the steps of the installation wizard and click <strong>Finish</strong> at the end.</li>
-        <li>Start <strong>Worship Songs Application</strong> from the Start menu or from the desktop icon.</li>
-      </ol>
-      <div class="dialog" aria-hidden="true">
-        <div class="bar">Windows protected your PC</div>
-        <div class="body">
-          <strong>Windows protected your PC</strong>
-          Microsoft Defender SmartScreen prevented an unrecognized app from starting.
-          <div style="margin-top:8px">1. <span class="link">More info</span></div>
-        </div>
-        <div class="foot"><span class="fake-btn run">2. Run anyway</span><span class="fake-btn">Don't run</span></div>
-      </div>
-      <p>The Smart Installer then downloads the build that matches your processor (x64 or ARM64), checks its integrity and installs it.</p>
-    </section>
-
-    <section class="card" id="en-s3">
-      <h2><span class="num">3</span>Step 3 — Create your account (Sign Up)</h2>
-      <p>Using the app requires a free account. On first launch, choose the <strong>Create account</strong> tab. After sign-up, <strong>your account is active immediately</strong>, with no waiting for manual approval.</p>
-      <p>Fill in all required fields:</p>
-      <ul class="fields">
-        <li>Email</li>
-        <li>Password</li>
-        <li>Confirm Password</li>
-        <li>Full name</li>
-        <li>Country</li>
-        <li>Church name</li>
-        <li>Where did you hear about us?</li>
-        <li>Description</li>
-      </ul>
-      <ul>
-        <li>The password must be at least 6 characters long, and both password entries must match.</li>
-        <li>The login screen can be switched between <strong>Romanian (RO)</strong> and <strong>English (EN)</strong>.</li>
-        <li>After signing in, your session stays securely saved on Windows, so you don’t need to sign in again every time you start the app.</li>
-      </ul>
-    
-      <figure class="shot"><a href="images/signup.png" target="_blank" rel="noopener"><img src="images/signup.png" width="2880" height="1744" loading="lazy" decoding="async" alt="The Create account form in Worship Songs Application"></a><figcaption>The “Create account” screen on first launch</figcaption></figure>
-    </section>
-
-    <section class="card" id="en-s4">
-      <h2><span class="num">4</span>Step 4 — First launch &amp; 3-screen projection setup</h2>
-      <ol>
-        <li>After signing in, <strong>Worship Songs Application syncs the song library automatically</strong>. On the first sync, wait for the download to finish.</li>
-        <li>Connect your monitors or projectors. In Windows, press <strong>Windows + P</strong> and choose <strong>Extend</strong>, so each display can show different content.</li>
-        <li>In the app, open the <strong>Screens</strong> settings and choose which display each window opens on:
-          <ul>
-            <li><strong>Operator</strong> — the control screen, where you choose songs and change slides.</li>
-            <li><strong>Congregation</strong> (Public) — the projector or screen seen by the church.</li>
-            <li><strong>Song Leader</strong> — the monitor seen by the song leader.</li>
-          </ul>
-        </li>
-        <li>The windows open separately so they can be moved to another monitor. For full screen, use maximize, the <strong>F11</strong> key or the full-screen option.</li>
-      </ol>
-      <div class="callout">If you only have one screen, you can still use the app normally: the Congregation and Song Leader windows can be opened later, when you connect the projectors.</div>
-    
-      <div class="shot-grid two">
-        <figure class="shot"><a href="images/operator-overview.png" target="_blank" rel="noopener"><img src="images/operator-overview.png" width="2880" height="1800" loading="lazy" decoding="async" alt="The Operator screen after first launch, with the song library synced"></a><figcaption>After signing in: the Operator screen with the song library</figcaption></figure>
-        <figure class="shot"><a href="images/settings.png" target="_blank" rel="noopener"><img src="images/settings.png" width="2880" height="1800" loading="lazy" decoding="async" alt="Settings, Screens section: choosing the monitor for Congregation and Song Leader"></a><figcaption>Settings → Screens: choosing the monitor for each window</figcaption></figure>
-      </div>
-    </section>
-
-    <section class="card" id="en-s5">
-      <h2><span class="num">5</span>Step 5 — Updates &amp; support</h2>
-      <ul>
-        <li>The app automatically checks for song library and app updates. You can also check manually from the menu with <strong>Check library updates</strong> and <strong>Check app updates</strong>.</li>
-        <li>If you run into a problem, click the <strong>“Raportează o eroare”</strong> (Report a bug) button inside the app and briefly describe what happened.</li>
-      </ul>
-    </section>
-    <section class="features-cta" id="en-features">
+  <section id="faq" aria-labelledby="en-faq-h" style="background: var(--card); border-top: 1px solid var(--line);">
+    <div class="wrap faq">
       <div>
-        <h2>Want to learn more about every feature?</h2>
-        <p>Read the features guide: the three screens, synced lyrics, audio tracks, the song service, accounts, updates and keyboard shortcuts.</p>
+        <h2 id="en-faq-h">Frequently asked questions</h2>
+        <p class="lead">Answers to the questions churches ask before installing.</p>
       </div>
-      <a class="btn" data-keeplang href="features.html">Open the features guide →</a>
-    </section>
-  </main>
+      <div>
+        <details open><summary>Does it work without internet?</summary><p>Yes. The first sign-in and the library sync need internet. After that, the app works offline for up to 30 days, so the service does not depend on the connection.</p></details>
+        <details><summary>Do I need to know if my PC or Mac is x64 or ARM64?</summary><p>No. The Smart Installer detects the processor by itself: x64 or ARM64 on Windows, Apple Silicon or Intel on macOS. It downloads the matching v3.1.0 build, checks its SHA-256 checksum and installs it.</p></details>
+        <details><summary>What if we don't have a live band?</summary><p>Every song has the Original version, with the song leader's voice, and the Negative version, instrumental only. You can switch anytime, and the negative volume can be adjusted in Settings.</p></details>
+        <details><summary>Can several operators in our church share the same service?</summary><p>Yes. When you create your account you choose your church from the list or add a new one, and members of the same church automatically share worship services.</p></details>
+        <details><summary>Is it safe and verified?</summary><p>The Smart Installer checks the SHA-256 checksum of the downloaded build before installing. The included library is checked automatically before every release. If Windows shows the SmartScreen warning, follow the steps in the <a href="#install-guide">install guide</a>.</p></details>
+      </div>
+    </div>
+  </section>
 
-  <footer><div class="wrap">Worship Songs Application v3.1.0 · Windows install guide</div></footer>
+  <section aria-label="Download v3.1.0" style="padding-top: 0; background: var(--card);">
+    <div class="wrap">
+      <div class="banner">
+        <div>
+          <h2>Ready for calmer, smoother Sunday services?</h2>
+          <p>Download Worship Songs Application v3.1.0 now. It is free for churches and ready to use in minutes.</p>
+        </div>
+        <div class="ctas">
+          <a class="btn btn-gold" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe"><span class="bt">Download for Windows <small>Smart Installer · .exe</small></span></a>
+          <a class="btn btn-ghost" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip"><span class="bt">Download for macOS <small>Smart Installer · .zip</small></span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------- INSTALL GUIDE EN ---------------- -->
+  <section class="guide" id="install-guide" aria-labelledby="en-install-h">
+    <div class="wrap">
+      <span class="guide-label">Install guide</span>
+      <h2 id="en-install-h">Install Worship Songs Application v3.1.0</h2>
+      <p class="lead">A step-by-step guide for Windows and macOS: download, installation, new account, first launch and updates.</p>
+
+      <div class="smart" id="smart">
+        <div>
+          <h3>Smart downloading (Smart Installer)</h3>
+          <p>You only need one small file for your system. The Smart Installer automatically detects your computer's processor: <strong>x64</strong> or <strong>ARM64</strong> on Windows, <strong>Apple Silicon</strong> or <strong>Intel</strong> on macOS. It then downloads the exact matching v3.1.0 build, verifies its integrity (SHA-256 checksum) and installs or opens it, so you never have to guess which architecture to pick.</p>
+          <div class="ctas" style="margin-top: 8px;">
+            <a class="btn btn-gold btn-sm" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe">Download for Windows (.exe)</a>
+            <a class="btn btn-ghost btn-sm" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip">Download for macOS (.zip)</a>
+          </div>
+        </div>
+        <div class="files">
+          <div class="file"><strong>Windows</strong><br><code>WorshipScreens-Smart-Installer.exe</code><br>about 45 KB · x64 and ARM64</div>
+          <div class="file"><strong>macOS</strong><br><code>WorshipScreens-Mac-Installer.zip</code><br>about 6 KB · Apple Silicon and Intel</div>
+        </div>
+      </div>
+
+      <h3 id="os">Supported operating systems</h3>
+      <p>Worship Songs Application v3.1.0 runs on <strong>64-bit Windows 10 and Windows 11</strong> (<strong>x64</strong> and <strong>ARM64</strong> processors) and on <strong>macOS 13 Ventura or newer</strong> (<strong>Apple Silicon ARM64</strong> Macs and <strong>Intel x64</strong> Macs).</p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Operating system</th><th>Supported</th><th>Processor (architecture)</th><th>Download</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Windows 10</strong></td><td class="os-yes">✓ Supported (64-bit)</td><td><strong>x64</strong> (Intel / AMD) and <strong>ARM64</strong> (Windows on ARM)</td><td>Windows Smart Installer (picks x64 or ARM64 by itself)</td></tr>
+            <tr><td><strong>Windows 11</strong></td><td class="os-yes">✓ Supported (64-bit)</td><td><strong>x64</strong> (Intel / AMD) and <strong>ARM64</strong> (Windows on ARM)</td><td>Windows Smart Installer (picks x64 or ARM64 by itself)</td></tr>
+            <tr><td><strong>macOS 13 Ventura</strong></td><td class="os-yes">✓ Supported</td><td><strong>Apple Silicon ARM64</strong> (M1, M2, M3, M4) and <strong>Intel x64</strong></td><td>macOS Smart Installer (picks Apple Silicon or Intel by itself)</td></tr>
+            <tr><td><strong>macOS 14 Sonoma</strong></td><td class="os-yes">✓ Supported</td><td><strong>Apple Silicon ARM64</strong> (M1, M2, M3, M4) and <strong>Intel x64</strong></td><td>macOS Smart Installer (picks Apple Silicon or Intel by itself)</td></tr>
+            <tr><td><strong>macOS 15 Sequoia</strong></td><td class="os-yes">✓ Supported</td><td><strong>Apple Silicon ARM64</strong> (M1, M2, M3, M4) and <strong>Intel x64</strong></td><td>macOS Smart Installer (picks Apple Silicon or Intel by itself)</td></tr>
+            <tr><td><strong>macOS 26 Tahoe</strong> and newer macOS versions</td><td class="os-yes">✓ Supported</td><td><strong>Apple Silicon ARM64</strong> and <strong>Intel x64</strong></td><td>macOS Smart Installer (picks Apple Silicon or Intel by itself)</td></tr>
+            <tr><td>Windows 7, Windows 8, Windows 8.1</td><td class="os-no">✗ Not supported</td><td>—</td><td>—</td></tr>
+            <tr><td>32-bit Windows (x86)</td><td class="os-no">✗ Not supported</td><td>—</td><td>—</td></tr>
+            <tr><td>macOS 12 Monterey and older macOS versions</td><td class="os-no">✗ Not supported</td><td>—</td><td>—</td></tr>
+            <tr><td>Linux, Android, iOS / iPadOS</td><td class="os-no">✗ Not supported</td><td>—</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note">This list applies to version 3.1.0. macOS 12 Monterey, Windows 7, Windows 8, Windows 8.1 and 32-bit Windows cannot run this version.</div>
+      <ul>
+        <li><strong>Internet connection</strong> for the first sign-in and for syncing the song library. After signing in, the app also works offline for up to <strong>30 days</strong>.</li>
+        <li><strong>Optional:</strong> 2–3 displays or projectors for projection (Operator, church and song leader).</li>
+      </ul>
+
+      <h3>Installation on Windows and macOS</h3>
+      <div class="two">
+        <div class="panel">
+          <h4>Windows 10 / 11</h4>
+          <ol>
+            <li>Click <a href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe">Download for Windows</a> to download <strong>WorshipScreens-Smart-Installer.exe</strong>.</li>
+            <li>Open your <strong>Downloads</strong> folder and double-click the file.</li>
+            <li>If Windows shows the blue <strong>“Windows protected your PC”</strong> window, don't worry: the app is new and has not yet built up a SmartScreen reputation. Click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+            <li>The Smart Installer downloads the build that matches your processor (x64 or ARM64), checks its integrity and installs it.</li>
+            <li>Follow the steps of the installation wizard and click <strong>Finish</strong> at the end.</li>
+            <li>Start <strong>Worship Songs Application</strong> from the Start menu or from the desktop icon.</li>
+          </ol>
+          <div class="smartscreen" aria-hidden="true">
+            <div class="t">Windows protected your PC</div>
+            <div>Microsoft Defender SmartScreen prevented an unrecognized app from starting.</div>
+            <ol><li><u>More info</u></li><li>Run anyway</li></ol>
+            <div class="btns"><span>Don't run</span></div>
+          </div>
+        </div>
+        <div class="panel">
+          <h4>macOS 13 Ventura or newer</h4>
+          <ol>
+            <li>Click <a href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip">Download for macOS</a> to download <strong>WorshipScreens-Mac-Installer.zip</strong>.</li>
+            <li>Open your <strong>Downloads</strong> folder and double-click the .zip file to unzip it.</li>
+            <li>Open the macOS Smart Installer. If macOS says it cannot verify the developer (Gatekeeper), right-click it, choose <strong>Open</strong> and confirm with <strong>Open</strong>, or go to <strong>System Settings → Privacy &amp; Security</strong> and click <strong>Open Anyway</strong>.</li>
+            <li>The Smart Installer detects whether the Mac has Apple Silicon or Intel, downloads the matching v3.1.0 build, checks its SHA-256 checksum and opens it.</li>
+            <li>If asked, move the app to the <strong>Applications</strong> folder, then start <strong>Worship Songs Application</strong>.</li>
+          </ol>
+        </div>
+      </div>
+      <p style="margin-top: 14px;">Downloading is public and free. An account is only needed to use the app.</p>
+
+      <h3>First steps after installing</h3>
+      <div class="two">
+        <div>
+          <h4>Create your account</h4>
+          <p>On first launch, choose the <strong>Creează cont</strong> (Create account) tab and fill in all required fields: full name, country, church (choose it from the list or add a new one), where you heard about us, description, email and password. The password must be at least 6 characters. After sign-up, <strong>your account is active immediately</strong>, with no waiting for manual approval. The login screen can be switched between Romanian (RO) and English (EN), and your session stays saved securely.</p>
+          <figure class="shot"><img src="images/signup-church-picker-v310.png" width="1184" height="821" loading="lazy" alt="Create account with the church picker"><figcaption>Create account with the church picker (v3.1.0).</figcaption></figure>
+        </div>
+        <div>
+          <h4>First launch and screen setup</h4>
+          <p>After signing in, the app <strong>automatically syncs the song library</strong>; on the first sync, wait for the download to finish. Connect your displays or projectors. On Windows, press <strong>Windows + P</strong> and choose <strong>Extend</strong>. In the app, open <strong>Settings → Screens</strong> and choose the display for the church and the display for the song leader. With a single screen you can still use the app normally.</p>
+          <figure class="shot"><img src="images/settings.png" width="2880" height="1800" loading="lazy" alt="Settings: text size, negative volume and display selection"><figcaption>Settings: text size, negative volume and display selection.</figcaption></figure>
+        </div>
+      </div>
+      <h4>Updates and support</h4>
+      <p>The app automatically checks for song library and app updates. You can also check manually from <strong>Meniu</strong> (Menu), with <strong>Verifică actualizări bibliotecă</strong> (Check for library updates) and <strong>Verifică actualizări aplicație</strong> (Check for app updates). If you run into a problem, click the <strong>“Raportează o eroare”</strong> (Report an issue) button in the app and briefly describe what happened.</p>
+      <figure class="shot" style="max-width: 760px;"><img src="images/menu-v310.png" width="2880" height="1800" loading="lazy" alt="The app menu open in v3.1.0"><figcaption>The Menu at the top of the Operator window in v3.1.0.</figcaption></figure>
+    </div>
+  </section>
 </div>
+
+<!-- ---------------- FUNCTIONS GUIDE EN ---------------- -->
+<div data-lang="en" lang="en">
+  <section class="guide" id="functions-guide" aria-labelledby="en-func-h">
+    <div class="wrap">
+      <span class="guide-label">Functions guide</span>
+      <h2 id="en-func-h">Every feature in version 3.1.0</h2>
+      <p class="lead">The three screens, synchronized lyrics, audio tracks, the offline library, shared church services, sermon slides, error reporting and updates. <a href="features.html" data-keeplang>Open the functions guide on a separate page</a>.</p>
+
+      <div class="funcs">
+        <article class="func">
+          <div>
+            <h3>Projection on three screens</h3>
+            <ul>
+              <li><strong>Operator</strong> stays on the laptop and is the control window: song list, play and pause, seek bar, line buttons, blank screen, lyric sync and display selection. Sound comes only from this window.</li>
+              <li><strong>Church projection</strong> shows only the lyrics: the whole verse, in large white letters on a black background, with no highlighting, bar or buttons.</li>
+              <li><strong>Song Leader Screen</strong> shows the same verse. Words already sung stay gold, and the current word fills with gold from left to right as it is sung. It also shows the next verse, the elapsed time and the time remaining.</li>
+              <li>At startup only the Operator window opens. The buttons <strong>Pornește proiecția bisericii</strong> (Start church projection) and <strong>Pornește ecranul conducătorului</strong> (Start song leader screen) open the other two windows.</li>
+              <li><strong>Fullscreen:</strong> maximizing, double-clicking the title bar, the <kbd>F11</kbd> key or the fullscreen buttons. <strong>Redeschide pe ecran complet</strong> (Reopen in fullscreen) remembers the choice.</li>
+              <li><strong>Blank screen:</strong> <strong>Golește ecranul public</strong> (Blank public screen) or the <kbd>B</kbd> key turns the church screen black without stopping the song. The song leader still sees the lyrics.</li>
+              <li><strong>Displays:</strong> in <strong>Settings → Screens</strong> you choose the display for each window. The last choice is remembered.</li>
+            </ul>
+          </div>
+          <div class="func-media">
+            <figure class="shot"><img src="images/operator-overview.png" width="2880" height="1800" loading="lazy" alt="Operator"><figcaption>Operator: song list, song service and current playback.</figcaption></figure>
+            <figure class="shot"><img src="images/leader-playing.png" width="1920" height="1280" loading="lazy" alt="Song Leader Screen"><figcaption>Song Leader Screen: sung words in gold and the next verse.</figcaption></figure>
+          </div>
+        </article>
+
+        <article class="func">
+          <div>
+            <h3>Synchronized, readable lyrics</h3>
+            <ul>
+              <li>The app shows whether lyrics are <strong>synced by word</strong>, <strong>synced by line</strong> or plain text only.</li>
+              <li>Both lyric screens show <strong>one verse or chorus per slide</strong>.</li>
+              <li><strong>Crede Numai 434 projection standard:</strong> every slide has at most <strong>6 lines</strong>, so the text stays large and easy to read.</li>
+              <li>Slides appear about <strong>1 second before</strong> the first sung word, so the church can start on time.</li>
+              <li><strong>Romanian + English:</strong> the English translation appears in italics under each Romanian line. <strong>Proiecție biserică: Doar Română / Română + Engleză</strong> turns it on or off. The Song Leader Screen stays in Romanian.</li>
+              <li><strong>Text size:</strong> the <strong>Română</strong> and <strong>Engleză</strong> sliders in Settings change the text size instantly.</li>
+              <li><strong>Entry countdown:</strong> on the Song Leader Screen, three dots above the line disappear one per second before the first line and after instrumental breaks.</li>
+            </ul>
+          </div>
+          <div class="func-media">
+            <figure class="shot"><img src="images/public-bilingual.png" width="1920" height="1280" loading="lazy" alt="Church projection in Romanian and English"><figcaption>The Crede Numai 434 standard: short slides with large text and line-by-line translation.</figcaption></figure>
+            <figure class="shot"><img src="images/leader-countdown.png" width="1920" height="1280" loading="lazy" alt="Entry countdown"><figcaption>Entry countdown: the dots disappear one per second.</figcaption></figure>
+          </div>
+        </article>
+
+        <article class="func">
+          <div>
+            <h3>Offline library with 151 songs</h3>
+            <ul>
+              <li>Library <strong>2026.12.23-26</strong> includes <strong>151 Crede Numai songs</strong>, stored on the computer for offline use.</li>
+              <li><strong>Originală</strong> (Original) and <strong>Negativ</strong> (Negative) choose between the recording with the song leader's voice and the instrumental version. The audio is <strong>Pure v2</strong> mastered, at −14 LUFS, with no speaking and clean starts and endings.</li>
+              <li><strong>Scurtă | Versiune lungă</strong> (Short | Long version) appears when a song leader has both; other extra recordings are in the <strong>Varianta</strong> (Variant) menu.</li>
+              <li><strong>Several song leaders:</strong> click a leader's name to load that leader's recordings and lyric sync.</li>
+              <li><strong>Search and filters:</strong> search by title, Crede Numai number, song leader or tag, and filter by All, Worship, Praise, Untagged or Special songs.</li>
+              <li><strong>Negative volume level:</strong> adjusted in Settings (−4 dB by default).</li>
+              <li><strong>Adaugă melodie…</strong> (Add song…) adds your own song (mp3, wav, m4a, ogg or mp4), and from Settings you can sync the lines of a song yourself.</li>
+            </ul>
+          </div>
+          <div class="func-media">
+            <figure class="shot"><img src="images/operator-search-leaders.png" width="2880" height="1744" loading="lazy" alt="Search and several song leaders"><figcaption>Several song leaders: one button per leader, with the recording length.</figcaption></figure>
+            <figure class="shot"><img src="images/settings.png" width="2880" height="1800" loading="lazy" alt="Settings"><figcaption>Settings: text size, negative volume and display selection.</figcaption></figure>
+          </div>
+        </article>
+
+        <article class="func">
+          <div>
+            <h3>Shared church services and the church picker</h3>
+            <ul>
+              <li><strong>Church picker (v3.1.0):</strong> on <strong>Creează cont</strong> (Create account) you choose your church from the list (<strong>Alege biserica…</strong>) or add a new one. Members of the same church <strong>automatically share worship services</strong>.</li>
+              <li><strong>Song service:</strong> create a service (<strong>Nou</strong> / New), rename it or delete it. Add songs as Original or Negative and reorder them by dragging or with <strong>Sus</strong> / <strong>Jos</strong> (Up / Down).</li>
+              <li><strong>Moments between songs:</strong> <strong>Rugăciune</strong> (Prayer), <strong>Predică</strong> (Sermon), <strong>Anunțuri</strong> (Announcements) or a <strong>Personalizat</strong> (Custom) segment, with a title and text on the church screen.</li>
+              <li>Services are saved automatically to your account and stay available offline (<strong>Salvat online</strong> or <strong>Offline — salvat local</strong>).</li>
+              <li><strong>Free account with immediate access</strong>, an encrypted saved session and up to <strong>30 days offline</strong> after signing in. The interface can be used in Romanian or English.</li>
+            </ul>
+          </div>
+          <div class="func-media">
+            <figure class="shot"><img src="images/service-order.png" width="2880" height="1744" loading="lazy" alt="Song service"><figcaption>Song service: songs and moments between songs (Sermon, Announcements).</figcaption></figure>
+            <figure class="shot"><img src="images/signup-church-picker-v310.png" width="1184" height="821" loading="lazy" alt="Church picker on sign up"><figcaption>Create account: pick your church, and teammates from the same church see the same services.</figcaption></figure>
+          </div>
+        </article>
+
+        <article class="func">
+          <div>
+            <h3>Sermon .pptx slides</h3>
+            <ul>
+              <li>On a <strong>Predică</strong> (Sermon) item in the service, click <strong>Încarcă PPTX</strong> (Upload PPTX) and choose the sermon's PowerPoint file.</li>
+              <li>The slides show inside the app and on the church screen, so you no longer need to open PowerPoint separately.</li>
+              <li>Two big buttons, <strong>← BACK</strong> and <strong>NEXT →</strong>, move between slides. The <kbd>←</kbd> <kbd>→</kbd>, <kbd>PageUp</kbd>, <kbd>PageDown</kbd> and <kbd>Space</kbd> keys also work.</li>
+              <li>The counter shows <strong>Slide X of Y</strong>, so the operator knows where the sermon is.</li>
+            </ul>
+          </div>
+          <div class="func-media">
+            <figure class="shot"><img src="images/service-order.png" width="2880" height="1744" loading="lazy" alt="The Sermon item in the song service"><figcaption>The <strong>Predică</strong> (Sermon) item in the service, where you upload the .pptx slides.</figcaption></figure>
+          </div>
+        </article>
+
+        <article class="func">
+          <div>
+            <h3>Error reporting and automatic updates</h3>
+            <ul>
+              <li>The app checks at startup, then every 24 hours, for a new app version, a new song library or new videos.</li>
+              <li>New songs and recordings are added automatically. A change to an existing song is applied only if you tick it. Nothing downloads while a song is being projected.</li>
+              <li>App updates can be installed immediately, when the app closes or at a chosen time. Your library, edits and services are kept.</li>
+              <li><strong>“Raportează o eroare”</strong> (Report an issue): the button in the app sends a report about a problem you noticed, for example a wrong song leader. Without internet, the report is saved and sent automatically when the connection returns.</li>
+              <li><strong>Meniu</strong> (Menu, top right) gathers every command: updates, video folder, rescan, Settings, Library, starting projection and Quit.</li>
+              <li><strong>Light or dark appearance</strong> and an adjustable <strong>operator layout</strong>: drag panels to move them and drag edges to resize.</li>
+            </ul>
+          </div>
+          <div class="func-media">
+            <figure class="shot"><img src="images/report-issue.png" width="2880" height="1744" loading="lazy" alt="Report an issue"><figcaption>“Raportează o eroare” (Report an issue): send a report about a problem you noticed.</figcaption></figure>
+            <figure class="shot"><img src="images/menu-v310.png" width="2880" height="1800" loading="lazy" alt="Menu"><figcaption>Menu: updates, Settings, Library and starting projection.</figcaption></figure>
+          </div>
+        </article>
+      </div>
+
+      <h3>Keyboard shortcuts</h3>
+      <p>Click inside the Operator window first.</p>
+      <div class="table-scroll">
+        <table class="kbd-table">
+          <thead><tr><th>Key</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>Space</kbd></td><td>Play or pause</td></tr>
+            <tr><td><kbd>←</kbd> / <kbd>→</kbd></td><td>Jump 5 seconds back or forward</td></tr>
+            <tr><td><kbd>↑</kbd> / <kbd>↓</kbd></td><td>Previous or next lyric line</td></tr>
+            <tr><td><kbd>B</kbd></td><td>Blank the church screen (press again to bring the lyrics back)</td></tr>
+            <tr><td><kbd>F11</kbd></td><td>Fullscreen on the church or song leader window</td></tr>
+            <tr><td><kbd>Esc</kbd></td><td>Leave fullscreen or close the open dialog</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="banner" style="margin-top: 56px;">
+        <div>
+          <h2>Prepare your next service with Worship Songs Application</h2>
+          <p>Download v3.1.0 for Windows or macOS. The Smart Installer picks the right build by itself.</p>
+        </div>
+        <div class="ctas">
+          <a class="btn btn-gold" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe">Download for Windows</a>
+          <a class="btn btn-ghost" href="https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip">Download for macOS</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Worship Songs Application v3.1.0 · <span data-lang="ro">Windows 10/11 (x64, ARM64) și macOS 13+ (Apple Silicon, Intel)</span><span data-lang="en">Windows 10/11 (x64, ARM64) and macOS 13+ (Apple Silicon, Intel)</span></span>
+    <span>
+      <a href="#install-guide"><span data-lang="ro">Ghid de instalare</span><span data-lang="en">Install guide</span></a> ·
+      <a href="features.html" data-keeplang><span data-lang="ro">Ghid funcții</span><span data-lang="en">Functions guide</span></a> ·
+      <a href="#top"><span data-lang="ro">Sus</span><span data-lang="en">Top</span></a>
+    </span>
+  </div>
+</footer>
 
 <script>
 (function () {
@@ -626,13 +865,20 @@
     try { var s = localStorage.getItem(KEY); if (s === 'en' || s === 'ro') return s; } catch (e) {}
     return 'ro';
   }
+  function visibleTarget(hash) {
+    if (!hash || hash === '#') return null;
+    var id = decodeURIComponent(hash.slice(1));
+    var all = document.querySelectorAll('[id="' + id.replace(/"/g, '') + '"]');
+    for (var i = 0; i < all.length; i++) { if (all[i].offsetParent !== null || all[i] === document.body) return all[i]; }
+    return all[0] || null;
+  }
   function apply(lang, save) {
     document.documentElement.lang = lang;
     document.querySelectorAll('[data-lang]').forEach(function (el) { el.hidden = el.getAttribute('data-lang') !== lang; });
     document.querySelectorAll('[data-set-lang]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set-lang') === lang)); });
     document.title = lang === 'en'
-      ? 'Worship Songs Application v3.1.0 — Install guide'
-      : 'Worship Songs Application v3.1.0 — Ghid de instalare';
+      ? 'Worship Songs Application v3.1.0 — Synced church projection'
+      : 'Worship Songs Application v3.1.0 — Proiecție sincronizată pentru biserică';
     document.querySelectorAll('a[data-keeplang]').forEach(function (a) {
       var u = new URL(a.getAttribute('href'), location.href);
       u.searchParams.set('lang', lang);
@@ -648,8 +894,25 @@
       if (u.searchParams.has('lang')) { u.searchParams.set('lang', lang); history.replaceState(null, '', u); }
     });
   });
+  var nav = document.getElementById('nav');
+  var mb = document.querySelector('.menu-btn');
+  if (mb && nav) {
+    mb.addEventListener('click', function () { var o = nav.classList.toggle('open'); mb.setAttribute('aria-expanded', String(o)); });
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="#"]');
+    if (!a) return;
+    var u = new URL(a.getAttribute('href'), location.href);
+    if (u.pathname !== location.pathname || !u.hash) return;
+    var t = visibleTarget(u.hash);
+    if (!t) return;
+    e.preventDefault();
+    if (nav) nav.classList.remove('open');
+    t.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+    history.replaceState(null, '', u.hash);
+  });
   apply(pick(), new URLSearchParams(location.search).has('lang'));
-
+  if (location.hash) { var t0 = visibleTarget(location.hash); if (t0) setTimeout(function () { t0.scrollIntoView(); }, 50); }
 })();
 </script>
 </body>
