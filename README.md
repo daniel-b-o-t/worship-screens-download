@@ -10,7 +10,7 @@
 
 ## Română
 
-**Nou în v3.1.0:** bara de meniu Windows **Fișier / Vizualizare** a fost scoasă, iar toate comenzile ei sunt acum în **Meniu** (inclusiv Setări, Bibliotecă, pornirea și oprirea proiecției și Ieșire). Serviciu de cântări se salvează online, Actualizare arată progresul descărcării, iar biblioteca inclusă are 151 de melodii (Bibliotecă 2026.12.22-25).
+**Nou în v3.1.0:** bara de meniu Windows **Fișier / Vizualizare** a fost scoasă, iar toate comenzile ei sunt acum în **Meniu** (inclusiv Setări, Bibliotecă, pornirea și oprirea proiecției și Ieșire). Serviciu de cântări se salvează online, Actualizare arată progresul descărcării, iar biblioteca inclusă are 151 de melodii (Bibliotecă 2026.12.23-26).
 
 Ghid pas cu pas pentru instalarea aplicației **Worship Songs Application v3.1.0** pe Windows. Versiunea în engleză se află mai jos; pe pagina web poți schimba limba din butonul **Română | English**.
 
@@ -66,7 +66,7 @@ Pentru o prezentare completă a funcțiilor (cele trei ecrane, versurile sincron
 
 ## English
 
-**New in v3.1.0:** the Windows **File / View** menu bar was removed, and all of its commands are now in **Menu** (**Meniu**), including Settings, Library, starting and stopping projection, and Quit. Song services are saved online, updates show download progress, and the included library has 151 songs (Library 2026.12.22-25).
+**New in v3.1.0:** the Windows **File / View** menu bar was removed, and all of its commands are now in **Menu** (**Meniu**), including Settings, Library, starting and stopping projection, and Quit. Song services are saved online, updates show download progress, and the included library has 151 songs (Library 2026.12.23-26).
 
 Step-by-step guide to installing **Worship Songs Application v3.1.0** on Windows. On the web page you can switch the language with the **Română | English** button ([open in English](https://worship-songs-application.github.io/?lang=en)).
 
@@ -124,7 +124,7 @@ For a complete overview of the features (the three screens, synced lyrics, audio
 - **Smart Installer** Windows (`WorshipScreens-Smart-Installer.exe`, x64 / ARM64) și macOS (`WorshipScreens-Mac-Installer.zip`, Apple Silicon / Intel). Fiecare Smart Installer recunoaște procesorul (x64 / ARM64, Apple Silicon / Intel), descarcă versiunea v3.1.0 potrivită, îi verifică integritatea și o instalează. / Each Smart Installer detects the processor (x64 / ARM64, Apple Silicon / Intel), downloads the matching v3.1.0 build, verifies its integrity and installs it.
 - **Alegerea bisericii la crearea contului** și **servicii de cântări comune** pentru membrii aceleiași biserici. / **Church picker on sign up** and **shared worship services** for members of the same church.
 - **Slide-uri PPTX pentru Predică**, cu butoane mari **← ÎNAPOI** / **URMĂTORUL →**. / **PPTX slides for the Sermon**, with big **← BACK** / **NEXT →** buttons.
-- Biblioteca inclusă / Included library: 151 de melodii / songs (2026.12.22-25).
+- Biblioteca inclusă / Included library: 151 de melodii / songs (2026.12.23-26).
 - macOS Smart Installer: [WorshipScreens-Mac-Installer.zip](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip)
 
 ### Descărcare inteligentă (Smart Installer) / Smart downloading (Smart Installer)
