@@ -20,7 +20,7 @@ Ghid pas cu pas pentru instalarea aplicației **Worship Songs Application v3.1.0
 - **Opțional:** 2–3 ecrane sau proiectoare pentru proiecție (Operator, Congregație și Conducător).
 
 ### Pasul 1 — Descărcare
-Descarcă programul de instalare [WorshipScreens-Smart-Installer.exe](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe). Dacă preferi o versiune care nu necesită instalare, folosește [versiunea portabilă (WorshipScreens-3.1.0-win-x64-portable.exe)](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-3.1.0-win-x64-portable.exe).
+Descarcă programul de instalare [WorshipScreens-Smart-Installer.exe](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe). Pe Mac, descarcă Smart Installer-ul pentru macOS: [WorshipScreens-Mac-Installer.zip](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip).
 Descărcarea este publică și gratuită. Contul este necesar doar pentru folosirea aplicației.
 
 ### Pasul 2 — Instalare și Windows SmartScreen
@@ -76,7 +76,7 @@ Step-by-step guide to installing **Worship Songs Application v3.1.0** on Windows
 - **Optional:** 2–3 displays or projectors for projection (Operator, Congregation and Song Leader).
 
 ### Step 1 — Download
-Download the installer [WorshipScreens-Smart-Installer.exe](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe). If you prefer a version that needs no installation, use the [portable version (WorshipScreens-3.1.0-win-x64-portable.exe)](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-3.1.0-win-x64-portable.exe).
+Download the installer [WorshipScreens-Smart-Installer.exe](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe). On a Mac, download the macOS Smart Installer: [WorshipScreens-Mac-Installer.zip](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip).
 Downloading is public and free. An account is only needed to use the app.
 
 ### Step 2 — Install & Windows SmartScreen
@@ -121,11 +121,17 @@ For a complete overview of the features (the three screens, synced lyrics, audio
 
 ### Noutăți v3.1.0 / What is new in v3.1.0
 
-- **Smart Installer** Windows (`WorshipScreens-Smart-Installer.exe`, x64 / ARM64) și macOS (`WorshipScreens-Mac-Installer.zip`, Apple Silicon / Intel); versiuni separate Windows x64, Windows ARM64, macOS arm64, macOS x64.
+- **Smart Installer** Windows (`WorshipScreens-Smart-Installer.exe`, x64 / ARM64) și macOS (`WorshipScreens-Mac-Installer.zip`, Apple Silicon / Intel). Fiecare Smart Installer recunoaște procesorul (x64 / ARM64, Apple Silicon / Intel), descarcă versiunea v3.1.0 potrivită, îi verifică integritatea și o instalează. / Each Smart Installer detects the processor (x64 / ARM64, Apple Silicon / Intel), downloads the matching v3.1.0 build, verifies its integrity and installs it.
 - **Alegerea bisericii la crearea contului** și **servicii de cântări comune** pentru membrii aceleiași biserici. / **Church picker on sign up** and **shared worship services** for members of the same church.
 - **Slide-uri PPTX pentru Predică**, cu butoane mari **← ÎNAPOI** / **URMĂTORUL →**. / **PPTX slides for the Sermon**, with big **← BACK** / **NEXT →** buttons.
 - Biblioteca inclusă / Included library: 151 de melodii / songs (2026.12.22-25).
 - macOS Smart Installer: [WorshipScreens-Mac-Installer.zip](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip)
+
+### Descărcare inteligentă (Smart Installer) / Smart downloading (Smart Installer)
+
+- **Windows:** [WorshipScreens-Smart-Installer.exe](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe) · **macOS:** [WorshipScreens-Mac-Installer.zip](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip)
+- Smart Installer-ul recunoaște automat procesorul calculatorului (x64 sau ARM64 pe Windows; Apple Silicon sau Intel pe macOS), descarcă exact versiunea v3.1.0 potrivită, îi verifică integritatea și o instalează sau o deschide, așa că nu trebuie să ghicești ce arhitectură să alegi.
+- The Smart Installer automatically detects your computer's processor (x64 or ARM64 on Windows; Apple Silicon or Intel on macOS), downloads the exact matching v3.1.0 build, verifies its integrity and installs or opens it, so you never have to guess which architecture to pick.
 
 ## Sisteme de operare suportate / Supported operating systems (v3.1.0)
 
