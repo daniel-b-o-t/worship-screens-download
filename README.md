@@ -1,4 +1,4 @@
-# Worship Songs Application v3.1.2 — Ghid de instalare · Install guide
+# Worship Songs Application v3.1.5 — Ghid de instalare · Install guide
 
 **🌐 Pagina de instalare / Install landing page: https://worship-songs-application.github.io/**
 
@@ -10,13 +10,15 @@
 
 ## Română
 
+**Nou în v3.1.5:** căutarea din lista de melodii ignoră majusculele și diacriticele și găsește după titlu, număr Crede Numai (de exemplu `4`, `CN 4` sau `Crede Numai 4`, cu numărul exact afișat primul), conducător sau categorie. Meniul **Conducător / Song Leader** filtrează lista după un conducător și se combină cu căutarea și cu butoanele **Toate / Închinare / Laudă**, antetul arată câte melodii se potrivesc, iar **Resetează / Reset** șterge toate filtrele. Fiecare versiune trece prin verificări automate complete înainte de publicare. Biblioteca inclusă are 172 de cântări (Biblioteca 2026.12.24-33).
+
 **Nou în v3.1.2:** pe ecranul de autentificare și în Smart Installer apare **Ai uitat parola? / Forgot password?**, iar la crearea contului biserica este obligatorie. Cântările lipsă se descarcă automat în fundal, conducătorii apar cu numele complet (**Ionut Lehaceanu**, **Gelu Lehaceanu**), **Anunțuri** poate încărca un fișier (PowerPoint, PDF, imagine sau text) ori poate afișa text scris de operator, iar fișierele video vechi care au fost înlocuite sau scoase din bibliotecă sunt curățate automat. Biblioteca inclusă are 172 de cântări (Biblioteca 2026.12.24-33).
 
 **Nou în v3.1.1:** ecranul de autentificare arată versiunea reală a aplicației (v3.1.1), bara de stare își păstrează spațierea și trece corect între română și engleză, iar verificarea actualizărilor din **Meniu** cere autentificare când nu ești conectat. Biblioteca inclusă are 172 de cântări (Biblioteca 2026.12.24-33).
 
 **Nou în v3.1.0:** bara de meniu Windows **Fișier / Vizualizare** a fost scoasă, iar toate comenzile ei sunt acum în **Meniu** (inclusiv Setări, Bibliotecă, pornirea și oprirea proiecției și Ieșire). Serviciu de cântări se salvează online, Actualizare arată progresul descărcării, iar biblioteca inclusă are 166 de cântări (Biblioteca 2026.12.23-29).
 
-Ghid pas cu pas pentru instalarea aplicației **Worship Songs Application v3.1.2** pe Windows. Versiunea în engleză se află mai jos; pe pagina web poți schimba limba din butonul **Română | English**.
+Ghid pas cu pas pentru instalarea aplicației **Worship Songs Application v3.1.5** pe Windows. Versiunea în engleză se află mai jos; pe pagina web poți schimba limba din butonul **Română | English**.
 
 ### Cerințe de sistem
 - **Windows 10 sau Windows 11** (64 de biți).
@@ -70,13 +72,15 @@ Pentru o prezentare completă a funcțiilor (cele trei ecrane, versurile sincron
 
 ## English
 
+**New in v3.1.5:** the song list search ignores capitals and diacritics and matches the title, the Crede Numai number (for example `4`, `CN 4` or `Crede Numai 4`, with the exact number shown first), the song leader or the category. The **Conducător / Song Leader** menu narrows the list to one leader and combines with the search and the **Toate / Închinare / Laudă** buttons, the header shows how many songs match, and **Resetează / Reset** clears every filter. Every release goes through full automated checks before it is published. The included library has 172 songs (Library 2026.12.24-33).
+
 **New in v3.1.2:** the sign-in screen and the Smart Installer offer **Ai uitat parola? / Forgot password?**, and choosing a church is required when creating an account. Missing songs download automatically in the background, song leaders are shown with their full names (**Ionut Lehaceanu**, **Gelu Lehaceanu**), **Anunțuri** can upload a file (PowerPoint, PDF, image or text) or show text typed by the operator, and old video files that were replaced or removed from the library are cleaned up automatically. The included library has 172 songs (Library 2026.12.24-33).
 
 **New in v3.1.1:** the sign-in screen shows the real app version (v3.1.1), the status bar keeps its spacing and switches cleanly between Romanian and English, and the **Meniu** (Menu) update check asks you to sign in when you are signed out. The included library has 172 songs (Library 2026.12.24-33).
 
 **New in v3.1.0:** the Windows **File / View** menu bar was removed, and all of its commands are now in **Menu** (**Meniu**), including Settings, Library, starting and stopping projection, and Quit. Song services are saved online, updates show download progress, and the included library has 166 songs (Library 2026.12.23-29).
 
-Step-by-step guide to installing **Worship Songs Application v3.1.2** on Windows. On the web page you can switch the language with the **Română | English** button ([open in English](https://worship-songs-application.github.io/?lang=en)).
+Step-by-step guide to installing **Worship Songs Application v3.1.5** on Windows. On the web page you can switch the language with the **Română | English** button ([open in English](https://worship-songs-application.github.io/?lang=en)).
 
 ### System requirements
 - **Windows 10 or Windows 11** (64-bit).
@@ -127,9 +131,10 @@ The password must be at least 6 characters long. The login screen can be switche
 For a complete overview of the features (the three screens, synced lyrics, audio tracks, the song service, accounts, updates and keyboard shortcuts), open the **[Features guide](https://worship-songs-application.github.io/features.html?lang=en)**.
 
 
-### Noutăți v3.1.2 / What is new in v3.1.2
+### Noutăți v3.1.5 / What is new in v3.1.5
 
-- **Smart Installer** Windows (`WorshipScreens-Smart-Installer.exe`, x64 / ARM64) și macOS (`WorshipScreens-Mac-Installer.zip`, Apple Silicon / Intel). Fiecare Smart Installer recunoaște procesorul (x64 / ARM64, Apple Silicon / Intel), descarcă versiunea v3.1.2 potrivită, îi verifică integritatea și o instalează. / Each Smart Installer detects the processor (x64 / ARM64, Apple Silicon / Intel), downloads the matching v3.1.2 build, verifies its integrity and installs it.
+- **Căutare inteligentă și filtru după conducător:** căutarea găsește după titlu, număr Crede Numai, conducător sau categorie, fără să țină cont de majuscule ori diacritice, iar numărul Crede Numai exact apare primul. Meniul **Conducător** și butoanele de categorie se combină cu căutarea, iar **Resetează** le șterge pe toate. / **Smart search and song leader filter:** search by title, Crede Numai number, song leader or category, ignoring capitals and diacritics, with the exact Crede Numai number shown first. The **Song Leader** menu and the category buttons combine with the search, and **Reset** clears them all.
+- **Smart Installer** Windows (`WorshipScreens-Smart-Installer.exe`, x64 / ARM64) și macOS (`WorshipScreens-Mac-Installer.zip`, Apple Silicon / Intel). Fiecare Smart Installer recunoaște procesorul (x64 / ARM64, Apple Silicon / Intel), descarcă versiunea v3.1.5 potrivită, îi verifică integritatea și o instalează. / Each Smart Installer detects the processor (x64 / ARM64, Apple Silicon / Intel), downloads the matching v3.1.5 build, verifies its integrity and installs it.
 - **Alegerea bisericii la crearea contului** și **servicii de cântări comune** pentru membrii aceleiași biserici. / **Church picker on sign up** and **shared worship services** for members of the same church.
 - **Slide-uri PPTX pentru Predică**, cu butoane mari **← ÎNAPOI** / **URMĂTORUL →**. / **PPTX slides for the Sermon**, with big **← BACK** / **NEXT →** buttons.
 - Biblioteca inclusă / Included library: 172 de cântări / songs (2026.12.24-33).
@@ -138,10 +143,10 @@ For a complete overview of the features (the three screens, synced lyrics, audio
 ### Descărcare inteligentă (Smart Installer) / Smart downloading (Smart Installer)
 
 - **Windows:** [WorshipScreens-Smart-Installer.exe](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe) · **macOS:** [WorshipScreens-Mac-Installer.zip](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip)
-- Smart Installer-ul recunoaște automat procesorul calculatorului (x64 sau ARM64 pe Windows; Apple Silicon sau Intel pe macOS), descarcă exact versiunea v3.1.2 potrivită, îi verifică integritatea și o instalează sau o deschide, așa că nu trebuie să ghicești ce arhitectură să alegi.
-- The Smart Installer automatically detects your computer's processor (x64 or ARM64 on Windows; Apple Silicon or Intel on macOS), downloads the exact matching v3.1.2 build, verifies its integrity and installs or opens it, so you never have to guess which architecture to pick.
+- Smart Installer-ul recunoaște automat procesorul calculatorului (x64 sau ARM64 pe Windows; Apple Silicon sau Intel pe macOS), descarcă exact versiunea v3.1.5 potrivită, îi verifică integritatea și o instalează sau o deschide, așa că nu trebuie să ghicești ce arhitectură să alegi.
+- The Smart Installer automatically detects your computer's processor (x64 or ARM64 on Windows; Apple Silicon or Intel on macOS), downloads the exact matching v3.1.5 build, verifies its integrity and installs or opens it, so you never have to guess which architecture to pick.
 
-## Sisteme de operare suportate / Supported operating systems (v3.1.2)
+## Sisteme de operare suportate / Supported operating systems (v3.1.5)
 
 | Sistem / OS | Suportat / Supported | Procesor / Processor |
 |---|---|---|
