@@ -255,3 +255,7 @@ footer a { color: var(--lyric); }
   .nav.open { display: flex; }
   .lang { margin-left: auto; }
 }
+
+/* three OS install cards side by side */
+.two.three-os { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+@media (max-width: 980px) { .two.three-os { grid-template-columns: 1fr; } }
