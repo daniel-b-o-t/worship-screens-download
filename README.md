@@ -167,4 +167,6 @@ For a complete overview of the features (the three screens, synced lyrics, audio
 | Windows 7, 8, 8.1 | ✗ | — |
 | Windows pe 32 de biți / 32-bit Windows (x86) | ✗ | — |
 | macOS 12 Monterey și versiunile mai vechi / and older | ✗ | — |
-| Linux, Android, iOS / iPadOS | ✗ | — |
+| Android 6.0 și versiunile mai noi / Android 6.0 and newer (Worship Songs Application pentru Android / for Android v3.1.8) | ✓ | Telefoane și tablete / Phones and tablets (ARM64, ARMv7, x86_64, x86) |
+| Android 5.1 și versiunile mai vechi / Android 5.1 and older | ✗ | — |
+| Linux, iOS / iPadOS | ✗ | — |
