@@ -10,7 +10,7 @@
 
 ## Română
 
-**Nou în v3.1.1:** ecranul de autentificare arată versiunea reală a aplicației (v3.1.1), bara de stare își păstrează spațierea și trece corect între română și engleză, iar verificarea actualizărilor din **Meniu** cere autentificare când nu ești conectat. Biblioteca inclusă are 174 de cântări (Biblioteca 2026.12.24-31).
+**Nou în v3.1.1:** ecranul de autentificare arată versiunea reală a aplicației (v3.1.1), bara de stare își păstrează spațierea și trece corect între română și engleză, iar verificarea actualizărilor din **Meniu** cere autentificare când nu ești conectat. Biblioteca inclusă are 173 de cântări (Biblioteca 2026.12.24-32).
 
 **Nou în v3.1.0:** bara de meniu Windows **Fișier / Vizualizare** a fost scoasă, iar toate comenzile ei sunt acum în **Meniu** (inclusiv Setări, Bibliotecă, pornirea și oprirea proiecției și Ieșire). Serviciu de cântări se salvează online, Actualizare arată progresul descărcării, iar biblioteca inclusă are 166 de cântări (Biblioteca 2026.12.23-29).
 
@@ -68,7 +68,7 @@ Pentru o prezentare completă a funcțiilor (cele trei ecrane, versurile sincron
 
 ## English
 
-**New in v3.1.1:** the sign-in screen shows the real app version (v3.1.1), the status bar keeps its spacing and switches cleanly between Romanian and English, and the **Meniu** (Menu) update check asks you to sign in when you are signed out. The included library has 174 songs (Library 2026.12.24-31).
+**New in v3.1.1:** the sign-in screen shows the real app version (v3.1.1), the status bar keeps its spacing and switches cleanly between Romanian and English, and the **Meniu** (Menu) update check asks you to sign in when you are signed out. The included library has 173 songs (Library 2026.12.24-32).
 
 **New in v3.1.0:** the Windows **File / View** menu bar was removed, and all of its commands are now in **Menu** (**Meniu**), including Settings, Library, starting and stopping projection, and Quit. Song services are saved online, updates show download progress, and the included library has 166 songs (Library 2026.12.23-29).
 
@@ -128,7 +128,7 @@ For a complete overview of the features (the three screens, synced lyrics, audio
 - **Smart Installer** Windows (`WorshipScreens-Smart-Installer.exe`, x64 / ARM64) și macOS (`WorshipScreens-Mac-Installer.zip`, Apple Silicon / Intel). Fiecare Smart Installer recunoaște procesorul (x64 / ARM64, Apple Silicon / Intel), descarcă versiunea v3.1.1 potrivită, îi verifică integritatea și o instalează. / Each Smart Installer detects the processor (x64 / ARM64, Apple Silicon / Intel), downloads the matching v3.1.1 build, verifies its integrity and installs it.
 - **Alegerea bisericii la crearea contului** și **servicii de cântări comune** pentru membrii aceleiași biserici. / **Church picker on sign up** and **shared worship services** for members of the same church.
 - **Slide-uri PPTX pentru Predică**, cu butoane mari **← ÎNAPOI** / **URMĂTORUL →**. / **PPTX slides for the Sermon**, with big **← BACK** / **NEXT →** buttons.
-- Biblioteca inclusă / Included library: 174 de cântări / songs (2026.12.24-31).
+- Biblioteca inclusă / Included library: 173 de cântări / songs (2026.12.24-32).
 - macOS Smart Installer: [WorshipScreens-Mac-Installer.zip](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip)
 
 ### Descărcare inteligentă (Smart Installer) / Smart downloading (Smart Installer)
