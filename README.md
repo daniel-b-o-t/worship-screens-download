@@ -1,4 +1,4 @@
-# Worship Songs Application v3.1.9 — Ghid de instalare · Install guide
+# Worship Songs Application v3.1.10 — Ghid de instalare · Install guide
 
 **🌐 Pagina de instalare / Install landing page: https://worship-songs-application.github.io/**
 
@@ -10,7 +10,7 @@
 
 ## Română
 
-**Nou în v3.1.9:** **Serviciu de cântări** (pe ecranul Operator) și **Ecranul Conducător de Cântare** arată durata totală a serviciului, timpul parcurs, timpul rămas și un inel de progres. Când o cântare se termină singură, **Proiecția pentru biserică** se golește automat și revine când pornește cântarea următoare sau un slide din serviciu. În **Redare curentă**, cele patru butoane de proiecție și de ecran complet sunt așezate sub **Anterior** / **Următor**. Comutatorul **Evidențiere galbenă pe ecranul bisericii** pornește sau oprește evidențierea galbenă a rândului cântat, iar anunțurile de un singur rând rămân pe un singur rând. Pe **Ecranul Conducător de Cântare**, cântarea următoare din ordine se încarcă în pauză, iar alegerea altei cântări cere confirmarea **„Ești sigur că vrei să ieși din ordinea serviciului?”**; **▶ Pornește cântarea** pornește redarea. Biblioteca: 173 de cântări (Biblioteca 2026.12.25-37).
+**Nou în v3.1.10:** Defalcarea în 3 părți (**Înainte de predică**, **Predică**, **După predică**) include toate elementele numărate (cântări, Rugăciune, Anunțuri, slide-uri personalizate) și se adună exact la **Total**, cu timpul vizibil pe fiecare rând în Operator și pe Ecranul Conducătorului; butoanele **În pauză**, **Pornește cântarea** și bara de **Volum** de pe Ecranul Conducătorului sunt acum mai mari și ușor de atins. Include și: **Serviciu de cântări** (pe ecranul Operator) și **Ecranul Conducător de Cântare** arată durata totală a serviciului, timpul parcurs, timpul rămas și un inel de progres. Când o cântare se termină singură, **Proiecția pentru biserică** se golește automat și revine când pornește cântarea următoare sau un slide din serviciu. În **Redare curentă**, cele patru butoane de proiecție și de ecran complet sunt așezate sub **Anterior** / **Următor**. Comutatorul **Evidențiere galbenă pe ecranul bisericii** pornește sau oprește evidențierea galbenă a rândului cântat, iar anunțurile de un singur rând rămân pe un singur rând. Pe **Ecranul Conducător de Cântare**, cântarea următoare din ordine se încarcă în pauză, iar alegerea altei cântări cere confirmarea **„Ești sigur că vrei să ieși din ordinea serviciului?”**; **▶ Pornește cântarea** pornește redarea. Biblioteca: 173 de cântări (Biblioteca 2026.12.25-37).
 
 **Nou în v3.1.7:** lista **Melodii** și **Redare curentă** sunt mai aerisite, **+ Adaugă** este un buton separat, iar în **Serviciu de cântări** meniul **Serviciu ▾** conține **Nou**, **Redenumește** și **Șterge**, iar **+ Slide ▾** conține **Rugăciune**, **Predică**, **Anunțuri** și **Personalizat**.
 
@@ -24,7 +24,7 @@
 
 **Nou în v3.1.0:** bara de meniu Windows **Fișier / Vizualizare** a fost scoasă, iar toate comenzile ei sunt acum în **Meniu** (inclusiv Setări, Bibliotecă, pornirea și oprirea proiecției și Ieșire). Serviciu de cântări se salvează online, Actualizare arată progresul descărcării, iar biblioteca inclusă are 166 de cântări (Biblioteca 2026.12.23-29).
 
-Ghid pas cu pas pentru instalarea aplicației **Worship Songs Application v3.1.9** pe Windows. Versiunea în engleză se află mai jos; pe pagina web poți schimba limba din butonul **Română | English**.
+Ghid pas cu pas pentru instalarea aplicației **Worship Songs Application v3.1.10** pe Windows. Versiunea în engleză se află mai jos; pe pagina web poți schimba limba din butonul **Română | English**.
 
 ### Cerințe de sistem
 - **Windows 10 sau Windows 11** (64 de biți).
@@ -78,7 +78,7 @@ Pentru o prezentare completă a funcțiilor (cele trei ecrane, versurile sincron
 
 ## English
 
-**New in v3.1.9:** **Serviciu de cântări** (Song service, on the Operator screen) and the **Song Leader Screen** show the total service duration, the elapsed and remaining time, and a progress donut. When a song finishes on its own, **Church projection** blanks automatically and comes back when the next song or a service slide starts. In **Redare curentă** (Now playing), the four projection and full-screen buttons sit below **Anterior** / **Următor** (Previous / Next). The switch **Evidențiere galbenă pe ecranul bisericii** (Highlight active line (yellow) on church screen) turns the yellow highlight of the line being sung on or off, and one-line announcements stay on one line. On the **Song Leader Screen**, the next song in order loads paused, and choosing another song asks **“Ești sigur că vrei să ieși din ordinea serviciului?”** (Are you sure you want to jump outside the service order?); **▶ Pornește cântarea** starts playback. Library: 173 songs (Library 2026.12.25-37).
+**New in v3.1.10:** The 3-part time breakdown (**Before sermon**, **Sermon**, **After sermon**) counts all non-Quiet-Time items (songs, Prayer, Announcements, custom slides) and sums identically to **Total**, with visible time badges on every row in Operator and Song Leader; the **Paused**, **Start song**, and **Volume** controls on the Song Leader Screen are now significantly larger for stage use. Also includes: **Serviciu de cântări** (Song service, on the Operator screen) and the **Song Leader Screen** show the total service duration, the elapsed and remaining time, and a progress donut. When a song finishes on its own, **Church projection** blanks automatically and comes back when the next song or a service slide starts. In **Redare curentă** (Now playing), the four projection and full-screen buttons sit below **Anterior** / **Următor** (Previous / Next). The switch **Evidențiere galbenă pe ecranul bisericii** (Highlight active line (yellow) on church screen) turns the yellow highlight of the line being sung on or off, and one-line announcements stay on one line. On the **Song Leader Screen**, the next song in order loads paused, and choosing another song asks **“Ești sigur că vrei să ieși din ordinea serviciului?”** (Are you sure you want to jump outside the service order?); **▶ Pornește cântarea** starts playback. Library: 173 songs (Library 2026.12.25-37).
 
 **New in v3.1.7:** the **Melodii** list and **Redare curentă** are cleaner, **+ Adaugă** is its own button, and in **Serviciu de cântări** the **Serviciu ▾** menu holds **Nou**, **Redenumește** and **Șterge**, while **+ Slide ▾** holds **Rugăciune**, **Predică**, **Anunțuri** and **Personalizat**.
 
@@ -92,7 +92,7 @@ Pentru o prezentare completă a funcțiilor (cele trei ecrane, versurile sincron
 
 **New in v3.1.0:** the Windows **File / View** menu bar was removed, and all of its commands are now in **Menu** (**Meniu**), including Settings, Library, starting and stopping projection, and Quit. Song services are saved online, updates show download progress, and the included library has 166 songs (Library 2026.12.23-29).
 
-Step-by-step guide to installing **Worship Songs Application v3.1.9** on Windows. On the web page you can switch the language with the **Română | English** button ([open in English](https://worship-songs-application.github.io/?lang=en)).
+Step-by-step guide to installing **Worship Songs Application v3.1.10** on Windows. On the web page you can switch the language with the **Română | English** button ([open in English](https://worship-songs-application.github.io/?lang=en)).
 
 ### System requirements
 - **Windows 10 or Windows 11** (64-bit).
@@ -143,7 +143,7 @@ The password must be at least 6 characters long. The login screen can be switche
 For a complete overview of the features (the three screens, synced lyrics, audio tracks, the song service, accounts, updates and keyboard shortcuts), open the **[Features guide](https://worship-songs-application.github.io/features.html?lang=en)**.
 
 
-### Noutăți v3.1.9 / What is new in v3.1.9
+### Noutăți v3.1.10 / What is new in v3.1.10
 
 - **Durata și progresul serviciului** pe ecranul Operator și pe Ecranul Conducător de Cântare. / **Service duration and progress donut** on the Operator screen and the Song Leader Screen.
 - **Ecranul bisericii se golește automat la finalul cântării** și revine la cântarea sau slide-ul următor. / **Church projection blanks automatically when a song ends** and comes back for the next song or slide.
@@ -163,7 +163,7 @@ For a complete overview of the features (the three screens, synced lyrics, audio
 ### Noutăți v3.1.5 / What is new in v3.1.5
 
 - **Căutare inteligentă și filtru după conducător:** căutarea găsește după titlu, număr Crede Numai, conducător sau categorie, fără să țină cont de majuscule ori diacritice, iar numărul Crede Numai exact apare primul. Meniul **Conducător** și butoanele de categorie se combină cu căutarea, iar **Resetează** le șterge pe toate. / **Smart search and song leader filter:** search by title, Crede Numai number, song leader or category, ignoring capitals and diacritics, with the exact Crede Numai number shown first. The **Song Leader** menu and the category buttons combine with the search, and **Reset** clears them all.
-- **Smart Installer** Windows (`WorshipScreens-Smart-Installer.exe`, x64 / ARM64) și macOS (`WorshipScreens-Mac-Installer.zip`, Apple Silicon / Intel). Fiecare Smart Installer recunoaște procesorul (x64 / ARM64, Apple Silicon / Intel), descarcă versiunea v3.1.9 potrivită, îi verifică integritatea și o instalează. / Each Smart Installer detects the processor (x64 / ARM64, Apple Silicon / Intel), downloads the matching v3.1.9 build, verifies its integrity and installs it.
+- **Smart Installer** Windows (`WorshipScreens-Smart-Installer.exe`, x64 / ARM64) și macOS (`WorshipScreens-Mac-Installer.zip`, Apple Silicon / Intel). Fiecare Smart Installer recunoaște procesorul (x64 / ARM64, Apple Silicon / Intel), descarcă versiunea v3.1.10 potrivită, îi verifică integritatea și o instalează. / Each Smart Installer detects the processor (x64 / ARM64, Apple Silicon / Intel), downloads the matching v3.1.10 build, verifies its integrity and installs it.
 - **Alegerea bisericii la crearea contului** și **servicii de cântări comune** pentru membrii aceleiași biserici. / **Church picker on sign up** and **shared worship services** for members of the same church.
 - **Slide-uri PPTX pentru Predică**, cu butoane mari **← ÎNAPOI** / **URMĂTORUL →**. / **PPTX slides for the Sermon**, with big **← BACK** / **NEXT →** buttons.
 - Biblioteca la v3.1.5 / Library at v3.1.5: 172 de cântări / songs (2026.12.24-33).
@@ -172,10 +172,10 @@ For a complete overview of the features (the three screens, synced lyrics, audio
 ### Descărcare inteligentă (Smart Installer) / Smart downloading (Smart Installer)
 
 - **Windows:** [WorshipScreens-Smart-Installer.exe](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe) · **macOS:** [WorshipScreens-Mac-Installer.zip](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip)
-- Smart Installer-ul recunoaște automat procesorul calculatorului (x64 sau ARM64 pe Windows; Apple Silicon sau Intel pe macOS), descarcă exact versiunea v3.1.9 potrivită, îi verifică integritatea și o instalează sau o deschide, așa că nu trebuie să ghicești ce arhitectură să alegi.
-- The Smart Installer automatically detects your computer's processor (x64 or ARM64 on Windows; Apple Silicon or Intel on macOS), downloads the exact matching v3.1.9 build, verifies its integrity and installs or opens it, so you never have to guess which architecture to pick.
+- Smart Installer-ul recunoaște automat procesorul calculatorului (x64 sau ARM64 pe Windows; Apple Silicon sau Intel pe macOS), descarcă exact versiunea v3.1.10 potrivită, îi verifică integritatea și o instalează sau o deschide, așa că nu trebuie să ghicești ce arhitectură să alegi.
+- The Smart Installer automatically detects your computer's processor (x64 or ARM64 on Windows; Apple Silicon or Intel on macOS), downloads the exact matching v3.1.10 build, verifies its integrity and installs or opens it, so you never have to guess which architecture to pick.
 
-## Sisteme de operare suportate / Supported operating systems (v3.1.9)
+## Sisteme de operare suportate / Supported operating systems (v3.1.10)
 
 | Sistem / OS | Suportat / Supported | Procesor / Processor |
 |---|---|---|
