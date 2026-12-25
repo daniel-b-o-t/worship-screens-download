@@ -255,3 +255,11 @@ footer a { color: var(--lyric); }
   .nav.open { display: flex; }
   .lang { margin-left: auto; }
 }
+
+/* v3.1.8 what's new */
+.whats-new { margin: 0 0 28px; padding: 20px 24px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
+.whats-new h3 { margin: 0 0 10px; }
+.whats-new ul { margin: 0 0 10px; padding-left: 22px; }
+.whats-new li { margin: 6px 0; }
+.whats-new p { margin: 0; }
+.os-block { margin-top: 48px; }
