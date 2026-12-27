@@ -1,4 +1,4 @@
-# Worship Songs Application v3.1.19 — Ghid de instalare · Install guide
+# Worship Songs Application v3.1.20 — Ghid de instalare · Install guide
 
 **🌐 Pagina de instalare / Install landing page: https://worship-songs-application.github.io/**
 
@@ -9,6 +9,8 @@
 ---
 
 ## Română
+
+**Nou în v3.1.20:** cronometrele pentru **Rugăciune** și **Predică** pornesc de la timpul setat (de exemplu **10:00** pentru 10 minute) și scad (**10:00** → **09:59** → **09:58**), rămânând verzi cât timp mai este timp. Doar după **00:00** trec în depășire, cu fundal roșu uniform (**-00:01**, **-00:02**, …). Dacă un element nu are o durată salvată, cronometrul folosește timpul implicit din editorul serviciului (**Rugăciune** 10 min, **Predică** 45 min), în loc să numere în sus de la **00:00**.
 
 **Nou în v3.1.19:** ecranul bisericii nu mai afișează titlul **Rugăciune** / **Predică** (inclusiv titluri personalizate, de exemplu **Predică - Gigi**). În aceste segmente, proiectorul bisericii rămâne un ecran negru uniform cât timp nu este proiectat niciun verset biblic și niciun slide PowerPoint, chiar dacă proiecția bisericii este pornită din nou. Versetele biblice și slide-urile PowerPoint apar normal, iar titlurile rămân vizibile pe ecranul Operator, în ordinea serviciului și pe Ecranul Conducător de Cântare.
 
@@ -32,7 +34,7 @@
 
 **Nou în v3.1.0:** bara de meniu Windows **Fișier / Vizualizare** a fost scoasă, iar toate comenzile ei sunt acum în **Meniu** (inclusiv Setări, Bibliotecă, pornirea și oprirea proiecției și Ieșire). Serviciu de cântări se salvează online, Actualizare arată progresul descărcării, iar biblioteca inclusă are 166 de cântări (Biblioteca 2026.12.23-29).
 
-Ghid pas cu pas pentru instalarea aplicației **Worship Songs Application v3.1.19** pe Windows. Versiunea în engleză se află mai jos; pe pagina web poți schimba limba din butonul **Română | English**.
+Ghid pas cu pas pentru instalarea aplicației **Worship Songs Application v3.1.20** pe Windows. Versiunea în engleză se află mai jos; pe pagina web poți schimba limba din butonul **Română | English**.
 
 ### Cerințe de sistem
 - **Windows 10 sau Windows 11** (64 de biți).
@@ -86,6 +88,8 @@ Pentru o prezentare completă a funcțiilor (cele trei ecrane, versurile sincron
 
 ## English
 
+**New in v3.1.20:** the **Rugăciune** / **Prayer** and **Predică** / **Preaching** timers start at the set time (for example **10:00** for 10 minutes) and count down (**10:00** → **09:59** → **09:58**), staying green while time remains. Only after **00:00** do they go into overtime with a solid red background (**-00:01**, **-00:02**, …). If an item has no saved duration, the timer uses the default set time from the service editor (**Rugăciune** 10 min, **Predică** 45 min) instead of counting up from **00:00**.
+
 **New in v3.1.19:** the church display no longer shows the **Rugăciune** / **Prayer** or **Predică** / **Preaching** title (including custom titles such as **Predică - Gigi**). In these segments, the church projector stays a solid black screen whenever no Bible verse and no PowerPoint slide is shown, even after church projection is turned back on. Bible verses and PowerPoint slides appear normally, and the titles stay visible on the Operator screen, in the service order and on the Song Leader Screen.
 
 **New in v3.1.18:** bilingual Bible projection (Romanian on the left, English on the right, with the offline Cornilescu, Fidela and KJV translations, each verse on its own line), embedded PowerPoint audio playback for **Preaching (Predică)**, compact Preaching slide navigation (`1 / 109` and jump to a slide), a synchronized full-screen Song Leader countdown for **Prayer** and **Preaching**, all 4 projection buttons visible in **NOW PLAYING**, and **Prayer** and **Preaching** start with church projection off, showing a solid black screen.
@@ -108,7 +112,7 @@ Pentru o prezentare completă a funcțiilor (cele trei ecrane, versurile sincron
 
 **New in v3.1.0:** the Windows **File / View** menu bar was removed, and all of its commands are now in **Menu** (**Meniu**), including Settings, Library, starting and stopping projection, and Quit. Song services are saved online, updates show download progress, and the included library has 166 songs (Library 2026.12.23-29).
 
-Step-by-step guide to installing **Worship Songs Application v3.1.19** on Windows. On the web page you can switch the language with the **Română | English** button ([open in English](https://worship-songs-application.github.io/?lang=en)).
+Step-by-step guide to installing **Worship Songs Application v3.1.20** on Windows. On the web page you can switch the language with the **Română | English** button ([open in English](https://worship-songs-application.github.io/?lang=en)).
 
 ### System requirements
 - **Windows 10 or Windows 11** (64-bit).
@@ -159,6 +163,12 @@ The password must be at least 6 characters long. The login screen can be switche
 For a complete overview of the features (the three screens, synced lyrics, audio tracks, the song service, accounts, updates and keyboard shortcuts), open the **[Features guide](https://worship-songs-application.github.io/features.html?lang=en)**.
 
 
+### Noutăți v3.1.20 / What is new in v3.1.20
+
+- **Cronometrele pentru Rugăciune și Predică scad de la timpul setat:** în timpul segmentelor **Rugăciune** și **Predică**, cronometrul de pe ecranul Operator și de pe **Ecranul Conducător de Cântare** pornește de la timpul setat (de exemplu **10:00** pentru 10 minute) și scade (**10:00** → **09:59** → **09:58**), rămânând verde cât timp mai este timp. / **Prayer and Preaching timers count down from the set time:** during **Rugăciune** / **Prayer** and **Predică** / **Preaching**, the timer on the Operator screen and on the **Song Leader Screen** starts at the set time (for example **10:00** for 10 minutes) and counts down (**10:00** → **09:59** → **09:58**), staying green while time remains.
+- **Timpul implicit când durata nu este salvată:** dacă un element **Rugăciune** sau **Predică** nu are o durată salvată (de exemplu în serviciile create înainte să fie salvate duratele sau când durata a fost lăsată goală), cronometrul folosește timpul implicit afișat în editorul serviciului (**Rugăciune** 10 min, **Predică** 45 min), în loc să numere în sus de la **00:00**. O durată personalizată este folosită imediat după salvare. / **Default time when no duration is saved:** if a **Rugăciune** or **Predică** item has no saved duration (for example in services created before durations were saved, or when the duration was left empty), the timer uses the default set time shown in the service editor (**Rugăciune** 10 min, **Predică** 45 min) instead of counting up from **00:00**. A custom duration is used as soon as it is saved.
+- **Depășirea timpului rămâne neschimbată:** doar după **00:00** cronometrul trece în depășire, cu fundal roșu uniform (**-00:01**, **-00:02**, …). Ambele ecrane rămân sincronizate. / **Overtime is unchanged:** only after **00:00** does the timer go into overtime with a solid red background (**-00:01**, **-00:02**, …). Both screens stay synchronized.
+
 ### Noutăți v3.1.19 / What is new in v3.1.19
 
 - **Ecranul bisericii nu mai afișează titlul Rugăciune / Predică:** în timpul segmentelor **Rugăciune** și **Predică** (inclusiv titluri personalizate, de exemplu **Predică - Gigi**), proiectorul bisericii rămâne un ecran negru uniform cât timp nu este proiectat niciun verset biblic și niciun slide PowerPoint, chiar dacă proiecția bisericii este pornită din nou. / **The church display no longer shows the Prayer / Preaching title:** during **Rugăciune** / **Prayer** and **Predică** / **Preaching** (including custom titles such as **Predică - Gigi**), the church projector stays a solid black screen whenever no Bible verse and no PowerPoint slide is shown, even after church projection is turned back on.
@@ -197,7 +207,7 @@ For a complete overview of the features (the three screens, synced lyrics, audio
 ### Noutăți v3.1.5 / What is new in v3.1.5
 
 - **Căutare inteligentă și filtru după conducător:** căutarea găsește după titlu, număr Crede Numai, conducător sau categorie, fără să țină cont de majuscule ori diacritice, iar numărul Crede Numai exact apare primul. Meniul **Conducător** și butoanele de categorie se combină cu căutarea, iar **Resetează** le șterge pe toate. / **Smart search and song leader filter:** search by title, Crede Numai number, song leader or category, ignoring capitals and diacritics, with the exact Crede Numai number shown first. The **Song Leader** menu and the category buttons combine with the search, and **Reset** clears them all.
-- **Smart Installer** Windows (`WorshipScreens-Smart-Installer.exe`, x64 / ARM64) și macOS (`WorshipScreens-Mac-Installer.zip`, Apple Silicon / Intel). Fiecare Smart Installer recunoaște procesorul (x64 / ARM64, Apple Silicon / Intel), descarcă versiunea v3.1.19 potrivită, îi verifică integritatea și o instalează. / Each Smart Installer detects the processor (x64 / ARM64, Apple Silicon / Intel), downloads the matching v3.1.19 build, verifies its integrity and installs it.
+- **Smart Installer** Windows (`WorshipScreens-Smart-Installer.exe`, x64 / ARM64) și macOS (`WorshipScreens-Mac-Installer.zip`, Apple Silicon / Intel). Fiecare Smart Installer recunoaște procesorul (x64 / ARM64, Apple Silicon / Intel), descarcă versiunea v3.1.20 potrivită, îi verifică integritatea și o instalează. / Each Smart Installer detects the processor (x64 / ARM64, Apple Silicon / Intel), downloads the matching v3.1.20 build, verifies its integrity and installs it.
 - **Alegerea bisericii la crearea contului** și **servicii de cântări comune** pentru membrii aceleiași biserici. / **Church picker on sign up** and **shared worship services** for members of the same church.
 - **Slide-uri PPTX pentru Predică**, cu butoane mari **← ÎNAPOI** / **URMĂTORUL →**. / **PPTX slides for the Sermon**, with big **← BACK** / **NEXT →** buttons.
 - Biblioteca la v3.1.5 / Library at v3.1.5: 172 de cântări / songs (2026.12.24-33).
@@ -206,10 +216,10 @@ For a complete overview of the features (the three screens, synced lyrics, audio
 ### Descărcare inteligentă (Smart Installer) / Smart downloading (Smart Installer)
 
 - **Windows:** [WorshipScreens-Smart-Installer.exe](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe) · **macOS:** [WorshipScreens-Mac-Installer.zip](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip)
-- Smart Installer-ul recunoaște automat procesorul calculatorului (x64 sau ARM64 pe Windows; Apple Silicon sau Intel pe macOS), descarcă exact versiunea v3.1.19 potrivită, îi verifică integritatea și o instalează sau o deschide, așa că nu trebuie să ghicești ce arhitectură să alegi.
-- The Smart Installer automatically detects your computer's processor (x64 or ARM64 on Windows; Apple Silicon or Intel on macOS), downloads the exact matching v3.1.19 build, verifies its integrity and installs or opens it, so you never have to guess which architecture to pick.
+- Smart Installer-ul recunoaște automat procesorul calculatorului (x64 sau ARM64 pe Windows; Apple Silicon sau Intel pe macOS), descarcă exact versiunea v3.1.20 potrivită, îi verifică integritatea și o instalează sau o deschide, așa că nu trebuie să ghicești ce arhitectură să alegi.
+- The Smart Installer automatically detects your computer's processor (x64 or ARM64 on Windows; Apple Silicon or Intel on macOS), downloads the exact matching v3.1.20 build, verifies its integrity and installs or opens it, so you never have to guess which architecture to pick.
 
-## Sisteme de operare suportate / Supported operating systems (v3.1.19)
+## Sisteme de operare suportate / Supported operating systems (v3.1.20)
 
 | Sistem / OS | Suportat / Supported | Procesor / Processor |
 |---|---|---|
