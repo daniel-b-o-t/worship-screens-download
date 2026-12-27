@@ -1,4 +1,4 @@
-# Worship Songs Application v3.1.14 — Ghid de instalare · Install guide
+# Worship Songs Application v3.1.18 — Ghid de instalare · Install guide
 
 **🌐 Pagina de instalare / Install landing page: https://worship-songs-application.github.io/**
 
@@ -9,6 +9,8 @@
 ---
 
 ## Română
+
+**Nou în v3.1.18:** proiecție Biblie bilingvă (română în stânga, engleză în dreapta, cu traducerile Cornilescu, Fidela și KJV offline, fiecare verset pe un rând nou), redarea sunetului încorporat în prezentările PowerPoint pentru **Predică**, navigare compactă între slide-urile din **Predică** (`1 / 109` și salt direct la un slide), cronometru sincronizat pe tot ecranul pentru conducătorul de cântare la **Rugăciune** și **Predică**, toate cele 4 butoane de proiecție vizibile în **Redare curentă**, iar **Rugăciune** și **Predică** pornesc cu proiecția bisericii oprită, pe un ecran negru uniform.
 
 **Nou în v3.1.14:** Durata fiecărui element din serviciu (melodii, Rugăciune, Anunțuri, Predică, Custom și Timp de liniște) se aliniază exact pe aceeași coloană în **Operator** și pe **Ecranul Conducător de Cântare**, și am adăugat opțiunea rapidă de **75 min** în fereastra **Editează segmentul**, în română și în engleză.
 
@@ -28,7 +30,7 @@
 
 **Nou în v3.1.0:** bara de meniu Windows **Fișier / Vizualizare** a fost scoasă, iar toate comenzile ei sunt acum în **Meniu** (inclusiv Setări, Bibliotecă, pornirea și oprirea proiecției și Ieșire). Serviciu de cântări se salvează online, Actualizare arată progresul descărcării, iar biblioteca inclusă are 166 de cântări (Biblioteca 2026.12.23-29).
 
-Ghid pas cu pas pentru instalarea aplicației **Worship Songs Application v3.1.14** pe Windows. Versiunea în engleză se află mai jos; pe pagina web poți schimba limba din butonul **Română | English**.
+Ghid pas cu pas pentru instalarea aplicației **Worship Songs Application v3.1.18** pe Windows. Versiunea în engleză se află mai jos; pe pagina web poți schimba limba din butonul **Română | English**.
 
 ### Cerințe de sistem
 - **Windows 10 sau Windows 11** (64 de biți).
@@ -82,6 +84,8 @@ Pentru o prezentare completă a funcțiilor (cele trei ecrane, versurile sincron
 
 ## English
 
+**New in v3.1.18:** bilingual Bible projection (Romanian on the left, English on the right, with the offline Cornilescu, Fidela and KJV translations, each verse on its own line), embedded PowerPoint audio playback for **Preaching (Predică)**, compact Preaching slide navigation (`1 / 109` and jump to a slide), a synchronized full-screen Song Leader countdown for **Prayer** and **Preaching**, all 4 projection buttons visible in **NOW PLAYING**, and **Prayer** and **Preaching** start with church projection off, showing a solid black screen.
+
 **New in v3.1.14:** Every service row duration badge (songs, Prayer, Announcements, Preaching, Custom, and Quiet Time) now aligns cleanly in a single right-aligned column in **Operator** and on the **Song Leader Screen**, and a **75 min** quick-pick button has been added to **Edit Segment**, in Romanian and English.
 
 **New in v3.1.12:** In a **Cântare specială** (Special Song) item in the service you can add a YouTube link, played directly on **Church projection** with sound, and/or the song lyrics, split into slides. You control them from **Operator** and from the **Song Leader Screen**, in Romanian and English.
@@ -100,7 +104,7 @@ Pentru o prezentare completă a funcțiilor (cele trei ecrane, versurile sincron
 
 **New in v3.1.0:** the Windows **File / View** menu bar was removed, and all of its commands are now in **Menu** (**Meniu**), including Settings, Library, starting and stopping projection, and Quit. Song services are saved online, updates show download progress, and the included library has 166 songs (Library 2026.12.23-29).
 
-Step-by-step guide to installing **Worship Songs Application v3.1.14** on Windows. On the web page you can switch the language with the **Română | English** button ([open in English](https://worship-songs-application.github.io/?lang=en)).
+Step-by-step guide to installing **Worship Songs Application v3.1.18** on Windows. On the web page you can switch the language with the **Română | English** button ([open in English](https://worship-songs-application.github.io/?lang=en)).
 
 ### System requirements
 - **Windows 10 or Windows 11** (64-bit).
@@ -151,6 +155,17 @@ The password must be at least 6 characters long. The login screen can be switche
 For a complete overview of the features (the three screens, synced lyrics, audio tracks, the song service, accounts, updates and keyboard shortcuts), open the **[Features guide](https://worship-songs-application.github.io/features.html?lang=en)**.
 
 
+### Noutăți v3.1.18 / What is new in v3.1.18
+
+- **Proiecție Biblie bilingvă:** noua filă **Biblie** afișează textul românesc în stânga și cel englezesc în dreapta, folosind traducerile **Cornilescu**, **Fidela** și **KJV** disponibile offline. Fiecare verset apare pe un rând nou, cu spațiere generoasă, iar **Ecranul Conducător de Cântare** folosește aceeași așezare. Versetele se pot proiecta atât în timpul segmentului **Rugăciune**, cât și separat, din fila **Biblie**. / **Bilingual Bible projection:** the new **Biblie** / **Bible** tab shows Romanian on the left and English on the right, using the offline **Cornilescu**, **Fidela** and **KJV** translations. Each verse is on its own line with generous spacing, and the **Song Leader Screen** uses the same layout. Verses can be projected inside the **Rugăciune** / **Prayer** segment or on their own from the Bible tab.
+- **Sunetul încorporat în prezentările PowerPoint pentru Predică:** aplicația redă fișierele audio din slide-uri și respectă setarea PowerPoint **Automatic** sau **On Click**. Sunetul configurat pentru mai multe slide-uri se oprește automat după ultimul slide din intervalul stabilit. / **Embedded PowerPoint audio for Preaching (Predică):** audio clips stored in the slides play back and follow PowerPoint's own **Automatic** or **On Click** setting. Audio set to span several slides stops automatically after the last slide in its range.
+- **Navigare compactă între slide-urile din Predică:** un contor `1 / 109`, un câmp pentru saltul direct la un anumit slide și un indicator pentru slide-ul al cărui sunet rulează. / **Compact Preaching slide navigation:** a `1 / 109` counter, a jump-to-slide field, and an indicator for the slide whose audio is playing.
+- **Cronometru sincronizat pentru conducătorul de cântare, la Rugăciune și Predică:** cronometrul pornește pe tot ecranul, cu fundal verde cât timp mai este timp și roșu la depășire. Un dublu clic sau tasta **Esc** trece la versetele biblice ori la slide-urile din Predică. / **Synchronized Song Leader countdown for Prayer and Preaching:** the countdown starts full-screen, solid green while time remains and solid red in overtime. Double-clicking it or pressing **Esc** switches to the Bible verses or the Preaching slides.
+- **Toate cele 4 butoane de proiecție rămân vizibile în Redare curentă:** inclusiv la **Predică** fără prezentare PPTX încărcată și la **Rugăciune**. / **All 4 projection buttons always visible in NOW PLAYING (Redare curentă):** including **Predică** without a PPTX uploaded and **Rugăciune**.
+- **Rugăciune și Predică pornesc cu proiecția bisericii oprită:** proiectorul bisericii afișează un ecran negru uniform. Proiecția bisericii revine când apăsați **Pornește proiecția bisericii** sau când proiectați un verset biblic. / **Prayer and Preaching start with church projection OFF:** the church projector shows a solid black screen. Church projection turns back on when you click **Pornește proiecția bisericii** (**Start church projection**) or project a Bible verse.
+- **Eticheta `Timp de liniște — I Give Myself Away`** și insignele **LIVE** afișate la fel în română și în engleză. / **`Timp de liniște — I Give Myself Away` label** and **LIVE** badges shown consistently in Romanian and English.
+- **Biblioteca 2026.12.27-52:** biblioteca inclusă are **174 de cântări**, dintre care **27 cu Versiune lungă**. / **Library 2026.12.27-52:** the bundled library has **174 songs**, **27 of them with a Long Version**.
+
 ### Noutăți v3.1.14 / What is new in v3.1.14
 
 - **Cântări speciale cu link YouTube și versuri**, controlate din Operator și de pe Ecranul Conducător de Cântare. / **Special Songs with a YouTube link and lyrics**, controlled from Operator and the Song Leader Screen.
@@ -172,7 +187,7 @@ For a complete overview of the features (the three screens, synced lyrics, audio
 ### Noutăți v3.1.5 / What is new in v3.1.5
 
 - **Căutare inteligentă și filtru după conducător:** căutarea găsește după titlu, număr Crede Numai, conducător sau categorie, fără să țină cont de majuscule ori diacritice, iar numărul Crede Numai exact apare primul. Meniul **Conducător** și butoanele de categorie se combină cu căutarea, iar **Resetează** le șterge pe toate. / **Smart search and song leader filter:** search by title, Crede Numai number, song leader or category, ignoring capitals and diacritics, with the exact Crede Numai number shown first. The **Song Leader** menu and the category buttons combine with the search, and **Reset** clears them all.
-- **Smart Installer** Windows (`WorshipScreens-Smart-Installer.exe`, x64 / ARM64) și macOS (`WorshipScreens-Mac-Installer.zip`, Apple Silicon / Intel). Fiecare Smart Installer recunoaște procesorul (x64 / ARM64, Apple Silicon / Intel), descarcă versiunea v3.1.14 potrivită, îi verifică integritatea și o instalează. / Each Smart Installer detects the processor (x64 / ARM64, Apple Silicon / Intel), downloads the matching v3.1.14 build, verifies its integrity and installs it.
+- **Smart Installer** Windows (`WorshipScreens-Smart-Installer.exe`, x64 / ARM64) și macOS (`WorshipScreens-Mac-Installer.zip`, Apple Silicon / Intel). Fiecare Smart Installer recunoaște procesorul (x64 / ARM64, Apple Silicon / Intel), descarcă versiunea v3.1.18 potrivită, îi verifică integritatea și o instalează. / Each Smart Installer detects the processor (x64 / ARM64, Apple Silicon / Intel), downloads the matching v3.1.18 build, verifies its integrity and installs it.
 - **Alegerea bisericii la crearea contului** și **servicii de cântări comune** pentru membrii aceleiași biserici. / **Church picker on sign up** and **shared worship services** for members of the same church.
 - **Slide-uri PPTX pentru Predică**, cu butoane mari **← ÎNAPOI** / **URMĂTORUL →**. / **PPTX slides for the Sermon**, with big **← BACK** / **NEXT →** buttons.
 - Biblioteca la v3.1.5 / Library at v3.1.5: 172 de cântări / songs (2026.12.24-33).
@@ -181,10 +196,10 @@ For a complete overview of the features (the three screens, synced lyrics, audio
 ### Descărcare inteligentă (Smart Installer) / Smart downloading (Smart Installer)
 
 - **Windows:** [WorshipScreens-Smart-Installer.exe](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe) · **macOS:** [WorshipScreens-Mac-Installer.zip](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip)
-- Smart Installer-ul recunoaște automat procesorul calculatorului (x64 sau ARM64 pe Windows; Apple Silicon sau Intel pe macOS), descarcă exact versiunea v3.1.14 potrivită, îi verifică integritatea și o instalează sau o deschide, așa că nu trebuie să ghicești ce arhitectură să alegi.
-- The Smart Installer automatically detects your computer's processor (x64 or ARM64 on Windows; Apple Silicon or Intel on macOS), downloads the exact matching v3.1.14 build, verifies its integrity and installs or opens it, so you never have to guess which architecture to pick.
+- Smart Installer-ul recunoaște automat procesorul calculatorului (x64 sau ARM64 pe Windows; Apple Silicon sau Intel pe macOS), descarcă exact versiunea v3.1.18 potrivită, îi verifică integritatea și o instalează sau o deschide, așa că nu trebuie să ghicești ce arhitectură să alegi.
+- The Smart Installer automatically detects your computer's processor (x64 or ARM64 on Windows; Apple Silicon or Intel on macOS), downloads the exact matching v3.1.18 build, verifies its integrity and installs or opens it, so you never have to guess which architecture to pick.
 
-## Sisteme de operare suportate / Supported operating systems (v3.1.14)
+## Sisteme de operare suportate / Supported operating systems (v3.1.18)
 
 | Sistem / OS | Suportat / Supported | Procesor / Processor |
 |---|---|---|
