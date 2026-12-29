@@ -1,4 +1,4 @@
-# Worship Songs Application v3.1.21 — Ghid de instalare · Install guide
+# Worship Songs Application v3.1.22 — Ghid de instalare · Install guide
 
 **🌐 Pagina de instalare / Install landing page: https://worship-songs-application.github.io/**
 
@@ -6,9 +6,13 @@
 
 **⬇ Descărcare / Download (Windows): [WorshipScreens-Smart-Installer.exe](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe)**
 
+**⬇ Descărcare / Download (macOS): [WorshipScreens-Mac-Installer.zip](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip)**
+
 ---
 
 ## Română
+
+**Nou în v3.1.22:** sincronizarea prezentărilor PowerPoint în cloud. Adaugă o prezentare PowerPoint (.pptx) la **Predică** sau un fișier la **Anunțuri** (PPTX, PDF, imagine ori text). Fișierele sunt salvate în cloud privat și le poți deschide pe alt calculator, după autentificarea în același cont. Un alt membru al bisericii poate accesa fișierele numai după aprobarea unui administrator pentru biserica respectivă. Doar proprietarul poate șterge sau înlocui propriile fișiere. Fișierele rămân în cloud timp de 30 de zile de la încărcare. Fiecare fișier poate avea cel mult 100 MB, iar fiecare cont are o limită de 500 MB. Copiile deja salvate pe calculator rămân disponibile după expirare. Descarcă v3.1.22: [Windows](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe) · [macOS](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip).
 
 **Nou în v3.1.21:** proiecția YouTube pe ecranul bisericii este reparată. Când apeși **Redă YouTube** la un element **Cântare specială**, videoclipul apare acum pe tot ecranul **Proiecției pentru biserică**, cu sunet, în locul ecranului negru. **Oprește YouTube**, ecranul gol (Blank) sau trecerea la o cântare, la un verset biblic, la **Rugăciune**, la **Predică** ori la un slide PowerPoint oprește imediat sunetul și închide videoclipul.
 
@@ -36,7 +40,7 @@
 
 **Nou în v3.1.0:** bara de meniu Windows **Fișier / Vizualizare** a fost scoasă, iar toate comenzile ei sunt acum în **Meniu** (inclusiv Setări, Bibliotecă, pornirea și oprirea proiecției și Ieșire). Serviciu de cântări se salvează online, Actualizare arată progresul descărcării, iar biblioteca inclusă are 166 de cântări (Biblioteca 2026.12.23-29).
 
-Ghid pas cu pas pentru instalarea aplicației **Worship Songs Application v3.1.21** pe Windows. Versiunea în engleză se află mai jos; pe pagina web poți schimba limba din butonul **Română | English**.
+Ghid pas cu pas pentru instalarea aplicației **Worship Songs Application v3.1.22** pe Windows. Versiunea în engleză se află mai jos; pe pagina web poți schimba limba din butonul **Română | English**.
 
 ### Cerințe de sistem
 - **Windows 10 sau Windows 11** (64 de biți).
@@ -90,6 +94,8 @@ Pentru o prezentare completă a funcțiilor (cele trei ecrane, versurile sincron
 
 ## English
 
+**New in v3.1.22:** PowerPoint cloud sync between computers. Add a PowerPoint presentation (.pptx) to **Predică** / Preaching or a file to **Anunțuri** / Announcements (PPTX, PDF, image or text). Files are saved in private cloud storage, and you can open them on another computer after signing in to the same account. Another church member can access the files only after an administrator approves that member for the specific church. Only the owner can delete or replace their files. Files stay in the cloud for 30 days after upload. Each file can be up to 100 MB, and each account has a 500 MB limit. Copies already saved on a computer remain available after expiry. Download v3.1.22: [Windows](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe) · [macOS](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip).
+
 **New in v3.1.21:** YouTube projection on the church screen is fixed. When you click **Redă YouTube** (Play YouTube) on a **Cântare specială** (Special Song) item, the video now fills the whole **Church projection** screen, with sound, instead of showing a black screen. **Oprește YouTube** (Stop YouTube), blanking the screen, or switching to a song, a Bible verse, **Rugăciune** / **Prayer**, **Predică** / **Preaching** or a PowerPoint slide immediately stops the sound and closes the video.
 
 **New in v3.1.20:** the **Rugăciune** / **Prayer** and **Predică** / **Preaching** timers start at the set time (for example **10:00** for 10 minutes) and count down (**10:00** → **09:59** → **09:58**), staying green while time remains. Only after **00:00** do they go into overtime with a solid red background (**-00:01**, **-00:02**, …). If an item has no saved duration, the timer uses the default set time from the service editor (**Rugăciune** 10 min, **Predică** 45 min) instead of counting up from **00:00**.
@@ -116,7 +122,7 @@ Pentru o prezentare completă a funcțiilor (cele trei ecrane, versurile sincron
 
 **New in v3.1.0:** the Windows **File / View** menu bar was removed, and all of its commands are now in **Menu** (**Meniu**), including Settings, Library, starting and stopping projection, and Quit. Song services are saved online, updates show download progress, and the included library has 166 songs (Library 2026.12.23-29).
 
-Step-by-step guide to installing **Worship Songs Application v3.1.21** on Windows. On the web page you can switch the language with the **Română | English** button ([open in English](https://worship-songs-application.github.io/?lang=en)).
+Step-by-step guide to installing **Worship Songs Application v3.1.22** on Windows. On the web page you can switch the language with the **Română | English** button ([open in English](https://worship-songs-application.github.io/?lang=en)).
 
 ### System requirements
 - **Windows 10 or Windows 11** (64-bit).
@@ -167,6 +173,12 @@ The password must be at least 6 characters long. The login screen can be switche
 For a complete overview of the features (the three screens, synced lyrics, audio tracks, the song service, accounts, updates and keyboard shortcuts), open the **[Features guide](https://worship-songs-application.github.io/features.html?lang=en)**.
 
 
+### Noutăți v3.1.22 / What is new in v3.1.22
+
+- **Sincronizarea prezentărilor PowerPoint în cloud:** Adaugă o prezentare PowerPoint (.pptx) la **Predică** sau un fișier la **Anunțuri** (PPTX, PDF, imagine ori text). Fișierele sunt salvate în cloud privat și le poți deschide pe alt calculator, după autentificarea în același cont. / **PowerPoint cloud sync between computers:** Add a PowerPoint presentation (.pptx) to **Predică** / Preaching or a file to **Anunțuri** / Announcements (PPTX, PDF, image or text). Files are saved in private cloud storage, and you can open them on another computer after signing in to the same account.
+- **Acces doar pentru membrii aprobați:** Un alt membru al bisericii poate accesa fișierele numai după aprobarea unui administrator pentru biserica respectivă. Doar proprietarul poate șterge sau înlocui propriile fișiere. / **Access only for approved members:** Another church member can access the files only after an administrator approves that member for the specific church. Only the owner can delete or replace their files.
+- **Păstrare timp de 30 de zile:** Fișierele rămân în cloud timp de 30 de zile de la încărcare. Fiecare fișier poate avea cel mult 100 MB, iar fiecare cont are o limită de 500 MB. Copiile deja salvate pe calculator rămân disponibile după expirare. / **Kept for 30 days:** Files stay in the cloud for 30 days after upload. Each file can be up to 100 MB, and each account has a 500 MB limit. Copies already saved on a computer remain available after expiry.
+
 ### Noutăți v3.1.21 / What is new in v3.1.21
 
 - **Proiecția YouTube pe ecranul bisericii este reparată:** când apeși **Redă YouTube** la un element **Cântare specială**, videoclipul YouTube apare acum pe tot ecranul **Proiecției pentru biserică**, cu sunet, în locul ecranului negru. / **YouTube projection on the church screen is fixed:** when you click **Redă YouTube** (Play YouTube) on a **Cântare specială** (Special Song) item, the YouTube video now fills the whole **Church projection** screen, with sound, instead of showing a black screen.
@@ -216,7 +228,7 @@ For a complete overview of the features (the three screens, synced lyrics, audio
 ### Noutăți v3.1.5 / What is new in v3.1.5
 
 - **Căutare inteligentă și filtru după conducător:** căutarea găsește după titlu, număr Crede Numai, conducător sau categorie, fără să țină cont de majuscule ori diacritice, iar numărul Crede Numai exact apare primul. Meniul **Conducător** și butoanele de categorie se combină cu căutarea, iar **Resetează** le șterge pe toate. / **Smart search and song leader filter:** search by title, Crede Numai number, song leader or category, ignoring capitals and diacritics, with the exact Crede Numai number shown first. The **Song Leader** menu and the category buttons combine with the search, and **Reset** clears them all.
-- **Smart Installer** Windows (`WorshipScreens-Smart-Installer.exe`, x64 / ARM64) și macOS (`WorshipScreens-Mac-Installer.zip`, Apple Silicon / Intel). Fiecare Smart Installer recunoaște procesorul (x64 / ARM64, Apple Silicon / Intel), descarcă versiunea v3.1.21 potrivită, îi verifică integritatea și o instalează. / Each Smart Installer detects the processor (x64 / ARM64, Apple Silicon / Intel), downloads the matching v3.1.21 build, verifies its integrity and installs it.
+- **Smart Installer** Windows (`WorshipScreens-Smart-Installer.exe`, x64 / ARM64) și macOS (`WorshipScreens-Mac-Installer.zip`, Apple Silicon / Intel). Fiecare Smart Installer recunoaște procesorul (x64 / ARM64, Apple Silicon / Intel), descarcă versiunea v3.1.22 potrivită, îi verifică integritatea și o instalează. / Each Smart Installer detects the processor (x64 / ARM64, Apple Silicon / Intel), downloads the matching v3.1.22 build, verifies its integrity and installs it.
 - **Alegerea bisericii la crearea contului** și **servicii de cântări comune** pentru membrii aceleiași biserici. / **Church picker on sign up** and **shared worship services** for members of the same church.
 - **Slide-uri PPTX pentru Predică**, cu butoane mari **← ÎNAPOI** / **URMĂTORUL →**. / **PPTX slides for the Sermon**, with big **← BACK** / **NEXT →** buttons.
 - Biblioteca la v3.1.5 / Library at v3.1.5: 172 de cântări / songs (2026.12.24-33).
@@ -225,10 +237,10 @@ For a complete overview of the features (the three screens, synced lyrics, audio
 ### Descărcare inteligentă (Smart Installer) / Smart downloading (Smart Installer)
 
 - **Windows:** [WorshipScreens-Smart-Installer.exe](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe) · **macOS:** [WorshipScreens-Mac-Installer.zip](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip)
-- Smart Installer-ul recunoaște automat procesorul calculatorului (x64 sau ARM64 pe Windows; Apple Silicon sau Intel pe macOS), descarcă exact versiunea v3.1.21 potrivită, îi verifică integritatea și o instalează sau o deschide, așa că nu trebuie să ghicești ce arhitectură să alegi.
-- The Smart Installer automatically detects your computer's processor (x64 or ARM64 on Windows; Apple Silicon or Intel on macOS), downloads the exact matching v3.1.21 build, verifies its integrity and installs or opens it, so you never have to guess which architecture to pick.
+- Smart Installer-ul recunoaște automat procesorul calculatorului (x64 sau ARM64 pe Windows; Apple Silicon sau Intel pe macOS), descarcă exact versiunea v3.1.22 potrivită, îi verifică integritatea și o instalează sau o deschide, așa că nu trebuie să ghicești ce arhitectură să alegi.
+- The Smart Installer automatically detects your computer's processor (x64 or ARM64 on Windows; Apple Silicon or Intel on macOS), downloads the exact matching v3.1.22 build, verifies its integrity and installs or opens it, so you never have to guess which architecture to pick.
 
-## Sisteme de operare suportate / Supported operating systems (v3.1.21)
+## Sisteme de operare suportate / Supported operating systems (v3.1.22)
 
 | Sistem / OS | Suportat / Supported | Procesor / Processor |
 |---|---|---|
