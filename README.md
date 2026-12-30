@@ -1,4 +1,4 @@
-# Worship Songs Application v3.1.23 — Ghid de instalare · Install guide
+# Worship Songs Application v3.1.24 — Ghid de instalare · Install guide
 
 **🌐 Pagina de instalare / Install landing page: https://worship-songs-application.github.io/**
 
@@ -11,6 +11,8 @@
 ---
 
 ## Română
+
+**Nou în v3.1.24:** **Semn „În verificare”.** Cântările care încă sunt în verificare apar cu un semn mic **În verificare** în lista de cântări a operatorului, în **Redare curentă**, în lista serviciului și pe Ecranul Conducătorului de Cântare. Semnul nu apare pe proiecția pentru biserică. **Fereastră îngustă a operatorului.** Într-o fereastră îngustă, comenzile Bibliei și butoanele de redare se așază pe rânduri separate, astfel încât etichetele și butoanele rămân lizibile în tema luminoasă și în tema întunecată. Descarcă v3.1.24: [Windows](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe) · [macOS](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip).
 
 **Nou în v3.1.23:** **Starea prezentării PowerPoint.** Panoul **Redare curentă** afișează **Online** lângă numele prezentării PowerPoint salvate în cloud și **Offline** când fișierul există numai pe acel calculator. În timpul încărcării, indicatorul afișează **Se încarcă…**. **Fonturi pentru textul biblic.** Implicit, textele Cornilescu și Fidela folosesc același font, aceeași grosime și același stil precum textul KJV. Din **Setări**, la **Fonturi Biblie**, puteți alege **Noto Sans** sau **Noto Serif** separat pentru română și engleză. Alegerea rămâne salvată, iar butonul **Resetează fonturile Bibliei** restabilește aspectul inițial. Descarcă v3.1.23: [Windows](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe) · [macOS](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip).
 
@@ -42,7 +44,7 @@
 
 **Nou în v3.1.0:** bara de meniu Windows **Fișier / Vizualizare** a fost scoasă, iar toate comenzile ei sunt acum în **Meniu** (inclusiv Setări, Bibliotecă, pornirea și oprirea proiecției și Ieșire). Serviciu de cântări se salvează online, Actualizare arată progresul descărcării, iar biblioteca actuală are 166 de cântări (Biblioteca 2026.12.23-29).
 
-Ghid pas cu pas pentru instalarea aplicației **Worship Songs Application v3.1.23** pe Windows. Versiunea în engleză se află mai jos; pe pagina web poți schimba limba din butonul **Română | English**.
+Ghid pas cu pas pentru instalarea aplicației **Worship Songs Application v3.1.24** pe Windows. Versiunea în engleză se află mai jos; pe pagina web poți schimba limba din butonul **Română | English**.
 
 ### Cerințe de sistem
 - **Windows 10 sau Windows 11** (64 de biți).
@@ -96,6 +98,8 @@ Pentru o prezentare completă a funcțiilor (cele trei ecrane, versurile sincron
 
 ## English
 
+**New in v3.1.24:** **Needs review badge.** Songs that are still being checked show a small **În verificare / Needs review** badge in the operator song list, in **Redare curentă**, in the service list and on the Song Leader Screen. The badge does not appear on the church projection. **Narrow operator window.** In a narrow window, the Bible controls and playback buttons move onto separate rows, so labels and buttons stay readable in Light and Dark. Download v3.1.24: [Windows](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe) · [macOS](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip).
+
 **New in v3.1.23:** **PowerPoint status.** The **Redare curentă** panel shows **Online** beside a PowerPoint file saved in the cloud and **Offline** when the file is only on that computer. While the file uploads, the badge shows **Uploading…**. **Bible fonts.** By default, Cornilescu and Fidela text use the same font, weight, and style as the KJV text. In **Setări** / Settings, under **Fonturi Biblie** / Bible fonts, you can choose **Noto Sans** or **Noto Serif** separately for Romanian and English. Your choice is saved, and **Reset Bible fonts** restores the default. Download v3.1.23: [Windows](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe) · [macOS](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip).
 
 **New in v3.1.22:** PowerPoint cloud sync between computers. Add a PowerPoint presentation (.pptx) to **Predică** / Preaching or a file to **Anunțuri** / Announcements (PPTX, PDF, image or text). Files are saved in private cloud storage, and you can open them on another computer after signing in to the same account. Another church member can access the files only after an administrator approves that member for the specific church. Only the owner can delete or replace their files. Files stay in the cloud for 30 days after upload. Each file can be up to 100 MB, and each account has a 500 MB limit. Copies already saved on a computer remain available after expiry.
@@ -126,7 +130,7 @@ Pentru o prezentare completă a funcțiilor (cele trei ecrane, versurile sincron
 
 **New in v3.1.0:** the Windows **File / View** menu bar was removed, and all of its commands are now in **Menu** (**Meniu**), including Settings, Library, starting and stopping projection, and Quit. Song services are saved online, updates show download progress, and the included library has 166 songs (Library 2026.12.23-29).
 
-Step-by-step guide to installing **Worship Songs Application v3.1.23** on Windows. On the web page you can switch the language with the **Română | English** button ([open in English](https://worship-songs-application.github.io/?lang=en)).
+Step-by-step guide to installing **Worship Songs Application v3.1.24** on Windows. On the web page you can switch the language with the **Română | English** button ([open in English](https://worship-songs-application.github.io/?lang=en)).
 
 ### System requirements
 - **Windows 10 or Windows 11** (64-bit).
@@ -176,6 +180,11 @@ The password must be at least 6 characters long. The login screen can be switche
 ### More information about every feature
 For a complete overview of the features (the three screens, synced lyrics, audio tracks, the song service, accounts, updates and keyboard shortcuts), open the **[Features guide](https://worship-songs-application.github.io/features.html?lang=en)**.
 
+
+### Noutăți v3.1.24 / What is new in v3.1.24
+
+- **Semn „În verificare”:** Cântările care încă sunt în verificare apar cu un semn mic **În verificare** în lista de cântări a operatorului, în **Redare curentă**, în lista serviciului și pe Ecranul Conducătorului de Cântare. Semnul nu apare pe proiecția pentru biserică. / **Needs review badge:** Songs that are still being checked show a small **În verificare / Needs review** badge in the operator song list, in **Redare curentă**, in the service list and on the Song Leader Screen. The badge does not appear on the church projection.
+- **Fereastră îngustă a operatorului:** Într-o fereastră îngustă, comenzile Bibliei și butoanele de redare se așază pe rânduri separate, astfel încât etichetele și butoanele rămân lizibile în tema luminoasă și în tema întunecată. / **Narrow operator window:** In a narrow window, the Bible controls and playback buttons move onto separate rows, so labels and buttons stay readable in Light and Dark.
 
 ### Noutăți v3.1.23 / What is new in v3.1.23
 
@@ -246,10 +255,10 @@ For a complete overview of the features (the three screens, synced lyrics, audio
 ### Descărcare inteligentă (Smart Installer) / Smart downloading (Smart Installer)
 
 - **Windows:** [WorshipScreens-Smart-Installer.exe](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe) · **macOS:** [WorshipScreens-Mac-Installer.zip](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip)
-- Smart Installer-ul recunoaște automat procesorul calculatorului (x64 sau ARM64 pe Windows; Apple Silicon sau Intel pe macOS), descarcă exact versiunea v3.1.23 potrivită, îi verifică integritatea și o instalează sau o deschide, așa că nu trebuie să ghicești ce arhitectură să alegi.
-- The Smart Installer automatically detects your computer's processor (x64 or ARM64 on Windows; Apple Silicon or Intel on macOS), downloads the exact matching v3.1.23 build, verifies its integrity and installs or opens it, so you never have to guess which architecture to pick.
+- Smart Installer-ul recunoaște automat procesorul calculatorului (x64 sau ARM64 pe Windows; Apple Silicon sau Intel pe macOS), descarcă exact versiunea v3.1.24 potrivită, îi verifică integritatea și o instalează sau o deschide, așa că nu trebuie să ghicești ce arhitectură să alegi.
+- The Smart Installer automatically detects your computer's processor (x64 or ARM64 on Windows; Apple Silicon or Intel on macOS), downloads the exact matching v3.1.24 build, verifies its integrity and installs or opens it, so you never have to guess which architecture to pick.
 
-## Sisteme de operare suportate / Supported operating systems (v3.1.23)
+## Sisteme de operare suportate / Supported operating systems (v3.1.24)
 
 | Sistem / OS | Suportat / Supported | Procesor / Processor |
 |---|---|---|
