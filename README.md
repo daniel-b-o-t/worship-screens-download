@@ -1,4 +1,4 @@
-# Worship Songs Application v3.1.24 — Ghid de instalare · Install guide
+# Worship Songs Application v3.1.25 — Ghid de instalare · Install guide
 
 **🌐 Pagina de instalare / Install landing page: https://worship-songs-application.github.io/**
 
@@ -11,6 +11,8 @@
 ---
 
 ## Română
+
+**Nou în v3.1.25:** **Cronometre pentru Predică și Rugăciune.** Pe Ecranul Conducătorului de Cântare, ambele cronometre se deschid pe tot ecranul și au aceleași butoane. **✕ Ieșire** ascunde complet cronometrul de pe acest ecran. **Micșorează** sau tasta **Esc** mută cronometrul în bara de sus. Din această bară, îl poți deschide din nou pe tot ecranul. **Biblioteca de cântări inclusă.** Versiunea 3.1.25 include biblioteca library-2026.12.31-64, cu 247 de cântări. Descarcă v3.1.25: [Windows](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe) · [macOS](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip).
 
 **Nou în v3.1.24:** **Semn „În verificare”.** Cântările care încă sunt în verificare apar cu un semn mic **În verificare** în lista de cântări a operatorului, în **Redare curentă**, în lista serviciului și pe Ecranul Conducătorului de Cântare. Semnul nu apare pe proiecția pentru biserică. **Fereastră îngustă a operatorului.** Într-o fereastră îngustă, comenzile Bibliei și butoanele de redare se așază pe rânduri separate, astfel încât etichetele și butoanele rămân lizibile în tema luminoasă și în tema întunecată. Descarcă v3.1.24: [Windows](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe) · [macOS](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip).
 
@@ -44,7 +46,7 @@
 
 **Nou în v3.1.0:** bara de meniu Windows **Fișier / Vizualizare** a fost scoasă, iar toate comenzile ei sunt acum în **Meniu** (inclusiv Setări, Bibliotecă, pornirea și oprirea proiecției și Ieșire). Serviciu de cântări se salvează online, Actualizare arată progresul descărcării, iar biblioteca actuală are 166 de cântări (Biblioteca 2026.12.23-29).
 
-Ghid pas cu pas pentru instalarea aplicației **Worship Songs Application v3.1.24** pe Windows. Versiunea în engleză se află mai jos; pe pagina web poți schimba limba din butonul **Română | English**.
+Ghid pas cu pas pentru instalarea aplicației **Worship Songs Application v3.1.25** pe Windows. Versiunea în engleză se află mai jos; pe pagina web poți schimba limba din butonul **Română | English**.
 
 ### Cerințe de sistem
 - **Windows 10 sau Windows 11** (64 de biți).
@@ -98,6 +100,8 @@ Pentru o prezentare completă a funcțiilor (cele trei ecrane, versurile sincron
 
 ## English
 
+**New in v3.1.25:** **Preaching and Prayer timers.** On the Song Leader Screen, both timers open full screen with the same buttons. **✕ Exit** completely hides the timer on this screen. **Minimize** or **Esc** moves the timer to the top bar, from which you can expand it back to full screen. **Included song library.** Version 3.1.25 includes library-2026.12.31-64 with 247 songs. Download v3.1.25: [Windows](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe) · [macOS](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip).
+
 **New in v3.1.24:** **Needs review badge.** Songs that are still being checked show a small **În verificare / Needs review** badge in the operator song list, in **Redare curentă**, in the service list and on the Song Leader Screen. The badge does not appear on the church projection. **Narrow operator window.** In a narrow window, the Bible controls and playback buttons move onto separate rows, so labels and buttons stay readable in Light and Dark. Download v3.1.24: [Windows](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe) · [macOS](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip).
 
 **New in v3.1.23:** **PowerPoint status.** The **Redare curentă** panel shows **Online** beside a PowerPoint file saved in the cloud and **Offline** when the file is only on that computer. While the file uploads, the badge shows **Uploading…**. **Bible fonts.** By default, Cornilescu and Fidela text use the same font, weight, and style as the KJV text. In **Setări** / Settings, under **Fonturi Biblie** / Bible fonts, you can choose **Noto Sans** or **Noto Serif** separately for Romanian and English. Your choice is saved, and **Reset Bible fonts** restores the default. Download v3.1.23: [Windows](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe) · [macOS](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip).
@@ -130,7 +134,7 @@ Pentru o prezentare completă a funcțiilor (cele trei ecrane, versurile sincron
 
 **New in v3.1.0:** the Windows **File / View** menu bar was removed, and all of its commands are now in **Menu** (**Meniu**), including Settings, Library, starting and stopping projection, and Quit. Song services are saved online, updates show download progress, and the included library has 166 songs (Library 2026.12.23-29).
 
-Step-by-step guide to installing **Worship Songs Application v3.1.24** on Windows. On the web page you can switch the language with the **Română | English** button ([open in English](https://worship-songs-application.github.io/?lang=en)).
+Step-by-step guide to installing **Worship Songs Application v3.1.25** on Windows. On the web page you can switch the language with the **Română | English** button ([open in English](https://worship-songs-application.github.io/?lang=en)).
 
 ### System requirements
 - **Windows 10 or Windows 11** (64-bit).
@@ -181,6 +185,11 @@ The password must be at least 6 characters long. The login screen can be switche
 For a complete overview of the features (the three screens, synced lyrics, audio tracks, the song service, accounts, updates and keyboard shortcuts), open the **[Features guide](https://worship-songs-application.github.io/features.html?lang=en)**.
 
 
+### Noutăți v3.1.25 / What is new in v3.1.25
+
+- **Cronometre pentru Predică și Rugăciune:** Pe Ecranul Conducătorului de Cântare, ambele cronometre se deschid pe tot ecranul și au aceleași butoane. **✕ Ieșire** ascunde complet cronometrul de pe acest ecran. **Micșorează** sau tasta **Esc** mută cronometrul în bara de sus. Din această bară, îl poți deschide din nou pe tot ecranul. / **Preaching and Prayer timers:** On the Song Leader Screen, both timers open full screen with the same buttons. **✕ Exit** completely hides the timer on this screen. **Minimize** or **Esc** moves the timer to the top bar, from which you can expand it back to full screen.
+- **Biblioteca de cântări inclusă:** Versiunea 3.1.25 include biblioteca library-2026.12.31-64, cu 247 de cântări. / **Included song library:** Version 3.1.25 includes library-2026.12.31-64 with 247 songs.
+
 ### Noutăți v3.1.24 / What is new in v3.1.24
 
 - **Semn „În verificare”:** Cântările care încă sunt în verificare apar cu un semn mic **În verificare** în lista de cântări a operatorului, în **Redare curentă**, în lista serviciului și pe Ecranul Conducătorului de Cântare. Semnul nu apare pe proiecția pentru biserică. / **Needs review badge:** Songs that are still being checked show a small **În verificare / Needs review** badge in the operator song list, in **Redare curentă**, in the service list and on the Song Leader Screen. The badge does not appear on the church projection.
@@ -219,7 +228,7 @@ For a complete overview of the features (the three screens, synced lyrics, audio
 - **Proiecție Biblie bilingvă:** noua filă **Biblie** afișează textul românesc în stânga și cel englezesc în dreapta, folosind traducerile **Cornilescu**, **Fidela** și **KJV** disponibile offline. Fiecare verset apare pe un rând nou, cu spațiere generoasă, iar **Ecranul Conducător de Cântare** folosește aceeași așezare. Versetele se pot proiecta atât în timpul segmentului **Rugăciune**, cât și separat, din fila **Biblie**. / **Bilingual Bible projection:** the new **Biblie** / **Bible** tab shows Romanian on the left and English on the right, using the offline **Cornilescu**, **Fidela** and **KJV** translations. Each verse is on its own line with generous spacing, and the **Song Leader Screen** uses the same layout. Verses can be projected inside the **Rugăciune** / **Prayer** segment or on their own from the Bible tab.
 - **Sunetul încorporat în prezentările PowerPoint pentru Predică:** aplicația redă fișierele audio din slide-uri și respectă setarea PowerPoint **Automatic** sau **On Click**. Sunetul configurat pentru mai multe slide-uri se oprește automat după ultimul slide din intervalul stabilit. / **Embedded PowerPoint audio for Preaching (Predică):** audio clips stored in the slides play back and follow PowerPoint's own **Automatic** or **On Click** setting. Audio set to span several slides stops automatically after the last slide in its range.
 - **Navigare compactă între slide-urile din Predică:** un contor `1 / 109`, un câmp pentru saltul direct la un anumit slide și un indicator pentru slide-ul al cărui sunet rulează. / **Compact Preaching slide navigation:** a `1 / 109` counter, a jump-to-slide field, and an indicator for the slide whose audio is playing.
-- **Cronometru sincronizat pentru conducătorul de cântare, la Rugăciune și Predică:** cronometrul pornește pe tot ecranul, cu fundal verde cât timp mai este timp și roșu la depășire. Un dublu clic sau tasta **Esc** trece la versetele biblice ori la slide-urile din Predică. / **Synchronized Song Leader countdown for Prayer and Preaching:** the countdown starts full-screen, solid green while time remains and solid red in overtime. Double-clicking it or pressing **Esc** switches to the Bible verses or the Preaching slides.
+- **Cronometru sincronizat pentru conducătorul de cântare, la Rugăciune și Predică:** cronometrul pornește pe tot ecranul, cu fundal verde cât timp mai este timp și roșu la depășire. **✕ Ieșire** ascunde complet cronometrul de pe acest ecran. **Micșorează** sau tasta **Esc** mută cronometrul în bara de sus. Din această bară, îl poți deschide din nou pe tot ecranul. / **Synchronized Song Leader countdown for Prayer and Preaching:** the countdown starts full-screen, solid green while time remains and solid red in overtime. **✕ Exit** completely hides the timer on this screen. **Minimize** or **Esc** moves the timer to the top bar, from which you can expand it back to full screen.
 - **Toate cele 4 butoane de proiecție rămân vizibile în Redare curentă:** inclusiv la **Predică** fără prezentare PPTX încărcată și la **Rugăciune**. / **All 4 projection buttons always visible in NOW PLAYING (Redare curentă):** including **Predică** without a PPTX uploaded and **Rugăciune**.
 - **Rugăciune și Predică pornesc cu proiecția bisericii oprită:** proiectorul bisericii afișează un ecran negru uniform. Proiecția bisericii revine când apăsați **Pornește proiecția bisericii** sau când proiectați un verset biblic. / **Prayer and Preaching start with church projection OFF:** the church projector shows a solid black screen. Church projection turns back on when you click **Pornește proiecția bisericii** (**Start church projection**) or project a Bible verse.
 - **Eticheta `Timp de liniște — I Give Myself Away`** și insignele **LIVE** afișate la fel în română și în engleză. / **`Timp de liniște — I Give Myself Away` label** and **LIVE** badges shown consistently in Romanian and English.
@@ -255,10 +264,10 @@ For a complete overview of the features (the three screens, synced lyrics, audio
 ### Descărcare inteligentă (Smart Installer) / Smart downloading (Smart Installer)
 
 - **Windows:** [WorshipScreens-Smart-Installer.exe](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Smart-Installer.exe) · **macOS:** [WorshipScreens-Mac-Installer.zip](https://qpanlkirpwjncbhqmclw.supabase.co/storage/v1/object/public/public-releases/WorshipScreens-Mac-Installer.zip)
-- Smart Installer-ul recunoaște automat procesorul calculatorului (x64 sau ARM64 pe Windows; Apple Silicon sau Intel pe macOS), descarcă exact versiunea v3.1.24 potrivită, îi verifică integritatea și o instalează sau o deschide, așa că nu trebuie să ghicești ce arhitectură să alegi.
-- The Smart Installer automatically detects your computer's processor (x64 or ARM64 on Windows; Apple Silicon or Intel on macOS), downloads the exact matching v3.1.24 build, verifies its integrity and installs or opens it, so you never have to guess which architecture to pick.
+- Smart Installer-ul recunoaște automat procesorul calculatorului (x64 sau ARM64 pe Windows; Apple Silicon sau Intel pe macOS), descarcă exact versiunea v3.1.25 potrivită, îi verifică integritatea și o instalează sau o deschide, așa că nu trebuie să ghicești ce arhitectură să alegi.
+- The Smart Installer automatically detects your computer's processor (x64 or ARM64 on Windows; Apple Silicon or Intel on macOS), downloads the exact matching v3.1.25 build, verifies its integrity and installs or opens it, so you never have to guess which architecture to pick.
 
-## Sisteme de operare suportate / Supported operating systems (v3.1.24)
+## Sisteme de operare suportate / Supported operating systems (v3.1.25)
 
 | Sistem / OS | Suportat / Supported | Procesor / Processor |
 |---|---|---|
